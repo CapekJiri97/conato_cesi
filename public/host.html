@@ -25,7 +25,6 @@
         <div class="matonoha-modal-hint">[Mezerník / klikni kamkoliv pro zavření]</div>
       </div>
       <div id="matonohaGeminiBox" class="matonoha-gemini-box hidden">
-        <div class="matonoha-gemini-head">🧠 GEMINI ROZHODČÍ — PROČ NEUZNÁNO</div>
         <div id="matonohaGeminiText" class="matonoha-gemini-text"></div>
       </div>
     </div>
@@ -66,7 +65,7 @@
         ▸ V týmech se při rozdílných návrzích losuje <strong>váženě podle hlasů</strong> (např. 3:2:1) a o power-upech tým hlasuje <strong>Ano / Ne</strong>.
       </div>
       <div class="kbd-legend" style="margin: 0 0 14px;">
-        Zkratky: <kbd>Mezerník</kbd> Další • <kbd>F</kbd> Fullscreen • <kbd>P</kbd> Pauza • <kbd>R</kbd> Odhalit zbytek • <kbd>V</kbd> Hlas • <kbd>M</kbd> Zvuk • <kbd>?</kbd> Pravidla
+        Zkratky: <kbd>Mezerník</kbd> Další • <kbd>F</kbd> Fullscreen • <kbd>P</kbd> Pauza • <kbd>V</kbd> Hlas • <kbd>M</kbd> Zvuk • <kbd>?</kbd> Pravidla
       </div>
       <button id="closeRulesBtn" class="btn btn-gold btn-lg btn-block" type="button">★ ROZUMÍM, JDEME HRÁT!</button>
     </div>
@@ -74,11 +73,12 @@
 
   <header class="topbar">
     <div class="brand">
-      <span class="brand-badge">HOST</span>
+      <span id="hostBrandBadge" class="brand-badge">HOST</span>
       <span>CO NA TO ČEŠI</span>
     </div>
     <div class="topbar-actions">
       <span id="topUrlBadge" class="url-chip">Načítám adresu…</span>
+      <a id="backToMobileBtn" class="btn btn-sm hidden" href="/" data-tooltip="Vrátit se na obrazovku pro hráče na mobilu">📱 Mobilní režim</a>
       <button id="fullscreenBtn" class="btn btn-sm" type="button" data-tooltip="Přepnout na celou obrazovku (klávesa F)">⛶ Fullscreen</button>
       <button id="rulesBtn" class="btn btn-sm" type="button" data-tooltip="Zobrazí přehled pravidel hry (klávesa ?)">📖 Pravidla</button>
       <button id="pauseBtn" class="btn btn-sm hidden" type="button" data-tooltip="Pozastaví nebo spustí odpočet času (klávesa P)">⏸ Pauza</button>
@@ -132,7 +132,7 @@
         </aside>
 
         <div class="lobby-right">
-          <section class="card lobby-settings-card">
+          <section id="lobbySettingsCard" class="card lobby-settings-card">
             <div class="card-title">▸ NASTAVENÍ HRY</div>
 
             <div class="preset-bar">
@@ -144,7 +144,7 @@
                 <button type="button" class="preset-btn" data-preset="quick" data-tooltip="6 kol, 25 s, 2 pokusy, bonusy zapnuty, finále 2×">⚡ Rychlá párty</button>
                 <button type="button" class="preset-btn active" data-preset="classic" data-tooltip="10 kol, 30 s, 3 pokusy, bonusy zapnuty, vyvážený standard">🏆 Klasika</button>
                 <button type="button" class="preset-btn" data-preset="family" data-tooltip="Rodinný režim bez 18+, 8 kol, 35 s, obě nápovědy detailu, finále 2×">👨‍👩‍👧‍👦 Rodina</button>
-                <button type="button" class="preset-btn" data-preset="tvshow" data-tooltip="12 kol, 30 s, závěr 2×/3×, Tomi Paci pořád, otázky s hláškami, max 1 bonus">📺 TV Show</button>
+                <button type="button" class="preset-btn" data-preset="tvshow" data-tooltip="12 kol, 30 s, závěr 2×/3×, Tomi Paci pořád, max 1 bonus">📺 TV Show</button>
                 <button type="button" class="preset-btn" data-preset="hardcore" data-tooltip="10 kol, 20 s, 2 pokusy, bez bonusů, bez nápovědy detailu, závěr 2×/3×">💀 Hardcore</button>
               </div>
             </div>
@@ -216,8 +216,8 @@
 
                   <div class="setting-group" id="endgameMultGroup">
                     <div class="setting-label">
-                      <span data-tooltip="Násobič bodů pro závěrečné otázky. Žolík ×2 se s násobičem nesčítá (v 2×/3× kole je Žolík vypnutý).">Násobič závěrečných kol</span>
-                      <span id="endgameMultNote" class="setting-val" style="font-size: 0.76rem; color: var(--muted);">Žolík ×2 se nenásobí</span>
+                      <span data-tooltip="Násobič bodů pro závěrečné otázky. Žolík ×2 se s násobičem sčítá (+1×: v 2× kole dává ×3, v 3× kole dává ×4).">Násobič závěrečných kol</span>
+                      <span id="endgameMultNote" class="setting-val" style="font-size: 0.76rem; color: var(--muted);">Žolík ×2 přidá +1× (2×→3×, 3×→4×)</span>
                     </div>
                     <div class="segmented" role="group" aria-label="Předvolby násobičů závěrečných kol" style="margin-bottom: 6px;">
                       <button type="button" data-mult-preset="1-1" class="active">1× Vypnuto</button>
@@ -267,20 +267,10 @@
                     <div id="sourceChips" class="topic-row"></div>
                   </div>
 
-                  <div>
-                    <div class="setting-label" style="margin-bottom: 4px;">
-                      <span data-tooltip="Filtr podle toho, jestli má otázka vlastní speciální hlášku Tomiho Paciho">Balíček otázek</span>
-                    </div>
-                    <div id="questionPackGroup" class="segmented" role="group" aria-label="Balíček otázek">
-                      <button id="packAllBtn" type="button" class="active" data-tooltip="Všech 500 otázek (původních 300 + nových 200)">★ Vše (500)</button>
-                      <button id="packWithQuipsBtn" type="button" data-tooltip="Jen původních 300 otázek se speciálními hláškami">🎙️ S hláškami (300)</button>
-                      <button id="packWithoutQuipsBtn" type="button" data-tooltip="Jen 200 nových otázek (Tomi Paci MP3 + obecné Comeback hlášky)">🆕 Nové (200)</button>
-                    </div>
-                  </div>
-
                   <div class="toggle-row">
                     <button id="familyOnlyBtn" class="toggle-chip" type="button" data-tooltip="Odfiltruje peprnější / hospodské / 18+ otázky">👨‍👩‍👧‍👦 Rodinný režim</button>
                     <button id="noRepeatBtn" class="toggle-chip active" type="button" data-tooltip="Čte data/played_questions.json a vynechává otázky, které už zazněly (přežije i restart serveru)">🆕 Jen otázky, co ještě nezazněly</button>
+                    <button id="playedOnlyBtn" class="toggle-chip" type="button" data-tooltip="Hraje jen otázky, které už dříve zazněly — ideální na testování bez prozrazení nových otázek">🔁 Jen už odehrané (test)</button>
                     <button id="testModeBtn" class="toggle-chip" type="button" data-tooltip="Spustí vždy jen 2 testovací otázky — neprozradí ani neodehraje ostré otázky ze sady 500">🧪 Testovací režim (2 otázky)</button>
                     <button id="resetHistoryBtn" class="btn btn-sm" type="button" data-tooltip="Smaže historii odehraných otázek">↺ Reset historie</button>
                   </div>
@@ -443,7 +433,6 @@
             <strong style="font-size: 1.1rem;">Čeká se na odpovědi</strong>
             <span id="submissionCounter" class="pill" style="margin-left: 8px;">0 / 0</span>
           </div>
-          <button id="forceEndAnswerBtn" class="btn btn-primary" type="button">Ukončit čas hned ▸</button>
         </div>
         <div id="submissionPills" class="status-pills"></div>
       </div>
@@ -454,7 +443,6 @@
           <div>
             <strong style="font-size: 1.1rem;">Týmové hlasování na telefonech</strong>
           </div>
-          <button id="forceEndVoteBtn" class="btn btn-primary" type="button">Ukončit hlasování hned ▸</button>
         </div>
         <div id="votingTeamsGrid" class="team-columns"></div>
       </div>
@@ -479,9 +467,6 @@
               <div id="stealDecideCards" class="steal-decide-cards hidden"></div>
             </div>
             <div class="steal-action-controls">
-              <button id="stealPlayBtn" class="btn btn-primary hidden" type="button">🎯 HRÁT</button>
-              <button id="stealPassBtn" class="btn btn-gold hidden" type="button">🤝 PŘENECHAT</button>
-              <button id="stealForceBtn" class="btn btn-sm hidden" type="button">⏭ Přeskočit krok</button>
               <span id="stealContinueVotePill" class="pill continue-vote-pill hidden"></span>
               <button id="stealAutoPauseBtn" class="btn btn-sm hidden" type="button">⏸ Zastavit odpočet</button>
               <button id="stealAdvanceBtn" class="btn btn-gold btn-lg hidden" type="button">Další kolo ▸</button>
@@ -491,11 +476,6 @@
         <div id="stealLastActionBar" class="card steal-last-action hidden">
           <div style="flex:1; min-width:220px;">
             <div id="stealLastActionText" class="steal-last-action-text"></div>
-          </div>
-          <div id="stealOverrideBar" class="steal-override-bar hidden">
-            <span class="steal-override-label">⚖️ Rozhodčí: uznat jako</span>
-            <select id="stealOverrideSelect" class="ip-select" aria-label="Vybrat odpověď pro uznání"></select>
-            <button id="stealOverrideBtn" class="btn btn-sm btn-gold" type="button">✓ Uznat</button>
           </div>
         </div>
       </div>
@@ -526,7 +506,6 @@
           </div>
         </div>
         <div id="spotGeminiRejectCard" class="matonoha-gemini-box spot-gemini-reject hidden">
-          <div class="matonoha-gemini-head">🧠 GEMINI ROZHODČÍ — PROČ NEUZNÁNO</div>
           <div id="spotGeminiRejectText" class="matonoha-gemini-text"></div>
         </div>
 
@@ -538,8 +517,6 @@
           <div class="recap-actions">
             <div style="display:flex; gap:8px; flex-wrap:wrap;">
               <button id="replaySpotlightBtn" class="btn btn-ghost btn-sm" type="button" data-tooltip="Přehrát postupné odhalování znovu">↻ Přehrát</button>
-              <button id="revealRemainingBtn" class="btn btn-ghost btn-sm" type="button" data-tooltip="Odhalí všechny zbývající skryté odpovědi (klávesa R)">Odhalit zbytek</button>
-              <button id="endQuestionBtn" class="btn btn-ghost btn-sm" type="button">Přeskočit otázku</button>
             </div>
             <div class="auto-next-row">
               <span id="hostContinueVotePill" class="pill continue-vote-pill hidden"></span>
@@ -604,8 +581,7 @@
       <div id="stealModalActor" class="steal-modal-actor"></div>
       <div id="stealModalTyped" class="steal-modal-typed"></div>
       <div id="stealModalVerdict" class="steal-modal-verdict"></div>
-      <div id="stealModalGemini" class="matonoha-gemini-box hidden" style="margin-top: 14px; text-align: left;"></div>
-      <button id="stealModalCloseBtn" class="btn btn-sm" type="button" style="margin-top: 14px;">Zavřít</button>
+      <div id="stealModalGemini" class="matonoha-gemini-box hidden" style="margin-top: 12px;"></div>
     </div>
   </div>
 

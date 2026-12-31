@@ -158,7 +158,7 @@ function formatQuestionHintHtml(question, mode = 'text') {
   const dots = '●'.repeat(lvl) + '○'.repeat(5 - lvl);
   const text = String(question.answerHint || '').trim();
   const scaleHtml = `<span class="question-hint-scale"><span class="detail-dots">${dots}</span> ${lvl}/5</span>`;
-  const textHtml = text ? `<span>🎯 ${escapeHtml(text)}</span>` : '';
+  const textHtml = text ? `<span>${escapeHtml(text)}</span>` : '';
 
   if (mode === 'scale') return scaleHtml;
   if (mode === 'both') {
@@ -1122,9 +1122,8 @@ function render(state) {
       Boolean(player.shieldActive) ||
       Boolean(player.hintUsedThisTurn);
 
-    // Joker ×2 button
+    // Joker ×2 button (additive with round multiplier: 2× + Žolík = ×3, 3× + Žolík = ×4)
     const jBtn = el('jokerBtn');
-    const jokerBlockedByMult = roundMult > 1 && !player.jokerActive;
     const jokerBlockedBySingle =
       singlePuMode && anyPuUsedThisTurn && !player.jokerActive;
     const jokerShow = powerUpsOn && Boolean(player.jokerAvailable || player.jokerActive);
@@ -1132,17 +1131,17 @@ function render(state) {
     jBtn.disabled =
       !powerUpsOn ||
       !player.jokerAvailable ||
-      jokerBlockedByMult ||
       jokerBlockedBySingle ||
       paused;
     jBtn.classList.toggle('active', Boolean(player.jokerActive));
     jBtn.classList.toggle('spent', !player.jokerAvailable);
     if (!player.jokerAvailable) el('jokerState').textContent = 'VYČERPÁN';
-    else if (player.jokerActive) el('jokerState').textContent = '✓ AKTIVNÍ';
-    else if (jokerBlockedByMult) el('jokerState').textContent = `V ${roundMult}× KOLE VYPNUTO`;
+    else if (player.jokerActive)
+      el('jokerState').textContent =
+        roundMult > 1 ? `✓ AKTIVNÍ (→ ×${roundMult + 1})` : '✓ AKTIVNÍ';
     else if (jokerBlockedBySingle) el('jokerState').textContent = 'MAX 1 BONUS';
     else if (pendingPuTypes.has('joker')) el('jokerState').textContent = '🗳 HLASUJE SE';
-    else el('jokerState').textContent = '1× ZA HRU';
+    else el('jokerState').textContent = roundMult > 1 ? `+1× (→ ×${roundMult + 1})` : '1× ZA HRU';
 
     // Hint button
     const hBtn = el('hintBtn');
@@ -1335,9 +1334,10 @@ function render(state) {
       el('resultEmoji').textContent = '💨';
       el('resultTitle').textContent = 'Mimo tabuli';
       el('resultBig').textContent = '0 b.';
+      const missExplain = String(evaluation.aiReason || evaluation.missReason || '').trim();
       el('resultDetail').textContent = evaluation.rawText
-        ? evaluation.missReason
-          ? `„${evaluation.rawText}“ — ${evaluation.missReason}.`
+        ? missExplain
+          ? `„${evaluation.rawText}“ — ${/[.!?…]$/.test(missExplain) ? missExplain : `${missExplain}.`}`
           : `„${evaluation.rawText}“ se nedostalo do žebříčku.`
         : 'Nebyla odeslána žádná odpověď.';
     }
@@ -1702,14 +1702,24 @@ function renderKingDock(state) {
   applyKingDockCollapse();
 }
 
-function applyBuzzLightState(isGreen) {
+function applyBuzzLightState(mode) {
   const btn = el('sBuzzBtn');
   if (!btn) return;
-  btn.classList.toggle('is-green', Boolean(isGreen));
-  btn.classList.toggle('is-waiting', !isGreen);
-  btn.innerHTML = isGreen
-    ? '<span>🟢 TEĎ! BZUČ!</span><span class="buzz-btn-sub">Zmáčkni co nejrychleji!</span>'
-    : '<span>🔴 PŘIPRAV SE…</span><span class="buzz-btn-sub">Čekej na zelenou! (Předčasný klik = výhoda soupeře)</span>';
+  const normalized = mode === true ? 'green' : mode === false ? 'red' : mode;
+  btn.classList.toggle('is-green', normalized === 'green');
+  btn.classList.toggle('is-waiting', normalized === 'red');
+  btn.classList.toggle('is-speech', normalized === 'speech');
+  if (normalized === 'speech') {
+    btn.disabled = true;
+    btn.innerHTML =
+      '<span>🎙️ POSLOUCHEJ…</span><span class="buzz-btn-sub">Bzučák se odemkne, až Tomi Paci dočte otázku</span>';
+  } else if (normalized === 'green') {
+    btn.innerHTML =
+      '<span>🟢 TEĎ! BZUČ!</span><span class="buzz-btn-sub">Zmáčkni co nejrychleji!</span>';
+  } else {
+    btn.innerHTML =
+      '<span>🔴 PŘIPRAV SE…</span><span class="buzz-btn-sub">Čekej na zelenou! (Předčasný klik = výhoda soupeře)</span>';
+  }
 }
 
 function clearBuzzGreenTimer() {
@@ -1784,26 +1794,30 @@ function renderStealPhone(state) {
     clearBuzzGreenTimer();
 
     if (canBuzz) {
-      const remainingMs =
-        s.buzzReadyAt && s.serverNow ? Math.max(0, s.buzzReadyAt - s.serverNow) : 0;
-      const roundKey = `${round.current}-buzz`;
-      if (remainingMs <= 0 || s.buzzReady) {
-        applyBuzzLightState(true);
-        if (lastBuzzGreenRoundKey !== roundKey) {
-          lastBuzzGreenRoundKey = roundKey;
-          vibrate(30);
-        }
+      if (s.awaitingSpeech) {
+        applyBuzzLightState('speech');
       } else {
-        applyBuzzLightState(false);
-        if (!paused) {
-          buzzGreenTimer = setTimeout(() => {
-            buzzGreenTimer = null;
-            applyBuzzLightState(true);
-            if (lastBuzzGreenRoundKey !== roundKey) {
-              lastBuzzGreenRoundKey = roundKey;
-              vibrate(30);
-            }
-          }, remainingMs);
+        const remainingMs =
+          s.buzzReadyAt && s.serverNow ? Math.max(0, s.buzzReadyAt - s.serverNow) : 0;
+        const roundKey = `${round.current}-buzz`;
+        if (remainingMs <= 0 || s.buzzReady) {
+          applyBuzzLightState('green');
+          if (lastBuzzGreenRoundKey !== roundKey) {
+            lastBuzzGreenRoundKey = roundKey;
+            vibrate(30);
+          }
+        } else {
+          applyBuzzLightState('red');
+          if (!paused) {
+            buzzGreenTimer = setTimeout(() => {
+              buzzGreenTimer = null;
+              applyBuzzLightState('green');
+              if (lastBuzzGreenRoundKey !== roundKey) {
+                lastBuzzGreenRoundKey = roundKey;
+                vibrate(30);
+              }
+            }, remainingMs);
+          }
         }
       }
     }
@@ -1812,9 +1826,11 @@ function renderStealPhone(state) {
     waitCard.classList.toggle('hidden', canBuzz);
     if (!canBuzz) {
       const [blue, red] = s.teams || [];
-      waitCard.innerHTML = s.buzzReady
-        ? `<strong>🟢 ZELENÁ! Rozstřel kapitánů</strong><div style="color:var(--muted); margin-top:4px;">${escapeHtml(blue?.emoji || '')} ${escapeHtml(blue?.captainName || '—')} vs ${escapeHtml(red?.emoji || '')} ${escapeHtml(red?.captainName || '—')}</div>`
-        : `<strong>🔴 Připravit… Rozstřel kapitánů</strong><div style="color:var(--muted); margin-top:4px;">${escapeHtml(blue?.emoji || '')} ${escapeHtml(blue?.captainName || '—')} vs ${escapeHtml(red?.emoji || '')} ${escapeHtml(red?.captainName || '—')}</div>`;
+      waitCard.innerHTML = s.awaitingSpeech
+        ? '<strong>🎙️ Tomi Paci čte otázku…</strong><div style="color:var(--muted); margin-top:4px;">Rozstřel kapitánů odstartuje po dočtení</div>'
+        : s.buzzReady
+          ? `<strong>🟢 ZELENÁ! Rozstřel kapitánů</strong><div style="color:var(--muted); margin-top:4px;">${escapeHtml(blue?.emoji || '')} ${escapeHtml(blue?.captainName || '—')} vs ${escapeHtml(red?.emoji || '')} ${escapeHtml(red?.captainName || '—')}</div>`
+          : `<strong>🔴 Připravit… Rozstřel kapitánů</strong><div style="color:var(--muted); margin-top:4px;">${escapeHtml(blue?.emoji || '')} ${escapeHtml(blue?.captainName || '—')} vs ${escapeHtml(red?.emoji || '')} ${escapeHtml(red?.captainName || '—')}</div>`;
     }
   } else {
     clearBuzzGreenTimer();

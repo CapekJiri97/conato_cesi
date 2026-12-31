@@ -10,13 +10,20 @@ const RULES_KEY = 'cntc_rules_seen';
 const SPOTLIGHT_DURATION_MS = 3400; // Snappy per-player/miss reveal
 const SPOTLIGHT_COLLISION_MS = 5400; // Grouped collision reveal
 const AUTO_ADVANCE_SEC = 10;
+const _params = new URLSearchParams(window.location.search);
+const IS_SPECTATOR_TV = _params.get('tv') === '1' || _params.get('spectator') === '1';
 const socket = io();
+
+tts.onSpeakingChange = (speaking) => sound.setMusicDucking(speaking);
 
 let currentState = null;
 let lastPhase = null;
+let lastRoundNum = 0;
 let lastPlayerCount = 0;
 let lastTickSec = null;
 let timerInterval = null;
+let lastStealScores = { 'team-blue': 0, 'team-red': 0 };
+let lastStealLeadAnnouncedRound = null;
 
 // Spotlight step-by-step evaluation reveal state
 let spotlightKey = null;
@@ -42,7 +49,47 @@ let autoAdvanceMode = null; // 'recap' | 'standings' | 'steal_end' | null
 let lastSyncedRemainingKey = null;
 let lastStealActionSeq = 0;
 let stealModalTimer = null;
+let faceoffSpeechSafetyTimer = null;
 let lastBuzzGreenKey = null;
+
+function isHostSpeechActive() {
+  return Boolean(tts.enabled && !sound.muted && tts.isSupported());
+}
+
+function syncHostTtsActive() {
+  if (IS_SPECTATOR_TV) return;
+  if (socket && socket.connected) {
+    socket.emit('host:setTtsActive', { active: isHostSpeechActive() });
+  }
+}
+
+let gameOverOutroTimer = null;
+
+function clearGameOverOutroTimer() {
+  if (gameOverOutroTimer) {
+    clearTimeout(gameOverOutroTimer);
+    gameOverOutroTimer = null;
+  }
+}
+
+function clearFaceoffSpeechSafetyTimer() {
+  if (faceoffSpeechSafetyTimer) {
+    clearTimeout(faceoffSpeechSafetyTimer);
+    faceoffSpeechSafetyTimer = null;
+  }
+}
+
+function computeReadingDurationMs(
+  texts,
+  { baseMs = 2000, charsPerSec = 16, minMs = 4200, maxMs = 22000 } = {}
+) {
+  const combined = (Array.isArray(texts) ? texts : [texts])
+    .map((t) => String(t || '').replace(/\s+/g, ' ').trim())
+    .filter(Boolean)
+    .join(' ');
+  const ms = baseMs + Math.round((combined.length / charsPerSec) * 1000);
+  return Math.max(minMs, Math.min(maxMs, ms));
+}
 
 const STEAL_PHASES = new Set([
   'FACEOFF_BUZZ',
@@ -88,6 +135,7 @@ function isAnyModalOpen() {
   return (
     !el('matonohaModal').classList.contains('hidden') ||
     !el('rulesModal').classList.contains('hidden') ||
+    Boolean(el('stealEventModal') && !el('stealEventModal').classList.contains('hidden')) ||
     Boolean(popupDelayTimer)
   );
 }
@@ -111,7 +159,13 @@ document.addEventListener('fullscreenchange', () => {
   el('fullscreenBtn').textContent = document.fullscreenElement ? '⛶ Ukončit FS' : '⛶ Fullscreen';
 });
 
-if (localStorage.getItem(RULES_KEY) !== '1') {
+if (IS_SPECTATOR_TV) {
+  document.body.classList.add('spectator-tv');
+  document.title = 'Co na to Češi — TV režim';
+  const badge = el('hostBrandBadge');
+  if (badge) badge.textContent = '📺 TV';
+  el('backToMobileBtn')?.classList.remove('hidden');
+} else if (localStorage.getItem(RULES_KEY) !== '1') {
   openRules();
 }
 
@@ -142,6 +196,10 @@ function buildAnswerContextForStep(step) {
         </span>`
       )
       .join('');
+    const leadHtml =
+      Array.isArray(step.tookLeadActors) && step.tookLeadActors.length > 0
+        ? `<div class="lead-callout">👑 ${escapeHtml(step.tookLeadActors[0])} jde do vedení!</div>`
+        : '';
     return {
       kind: 'collision',
       accentColor: '#ffcc00',
@@ -155,6 +213,7 @@ function buildAnswerContextForStep(step) {
           <span>${escapeHtml(step.text || '')}</span>
         </div>
         <div class="matonoha-ctx-chips">${chips}</div>
+        ${leadHtml}
       `,
     };
   }
@@ -195,7 +254,7 @@ function buildAnswerContextForStep(step) {
           isRepeat
             ? `Již odhaleno na tabuli: ${escapeHtml(item.matchedText || '')}`
             : item.rawText
-              ? item.missReason
+              ? item.missReason && !(item.resolvedByGemini && item.aiReason)
                 ? `Mimo tabuli • ${escapeHtml(item.missReason)}`
                 : 'Mimo tabuli • 0 bodů'
               : 'Nebyla odeslána odpověď • 0 bodů'
@@ -204,6 +263,10 @@ function buildAnswerContextForStep(step) {
     };
   }
 
+  const leadHtml =
+    Array.isArray(step.tookLeadActors) && step.tookLeadActors.length > 0
+      ? `<div class="lead-callout">👑 ${escapeHtml(step.tookLeadActors[0])} jde do vedení!</div>`
+      : '';
   return {
     kind: step.collision ? 'collision' : 'hit',
     accentColor: color,
@@ -221,6 +284,7 @@ function buildAnswerContextForStep(step) {
         <span>${escapeHtml(step.text || '')}</span>
       </div>
       ${item.rawText ? `<div class="matonoha-ctx-sub">Napsal(a): „${escapeHtml(item.rawText)}“</div>` : ''}
+      ${leadHtml}
     `,
   };
 }
@@ -348,6 +412,21 @@ function showMatonohaPopup(
       }, ms);
     };
 
+    const ctxPlain = String(context?.html || '')
+      .replace(/<[^>]+>/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+    const readingMs = computeReadingDurationMs([ctxPlain, quip.text, geminiRejectReason], {
+      baseMs: 2200,
+      charsPerSec: 16,
+      minMs: 4500,
+      maxMs: 24000,
+    });
+    const postSpeechTailMs = geminiRejectReason
+      ? Math.max(3000, Math.round((geminiRejectReason.length / 17) * 1000))
+      : 1800;
+    const openedAt = Date.now();
+
     if (speak && tts.enabled && !sound.muted && tts.isSupported()) {
       const speechOpts = {
         isMuted: sound.muted,
@@ -363,7 +442,8 @@ function showMatonohaPopup(
         },
         onEnd: () => {
           box.classList.remove('is-speaking');
-          scheduleClose(1800);
+          const elapsed = Date.now() - openedAt;
+          scheduleClose(Math.max(postSpeechTailMs, readingMs - elapsed));
           notifySpeechDone();
         },
       };
@@ -375,7 +455,7 @@ function showMatonohaPopup(
       // Safety timeout only while waiting for audio to load/start (never cuts off normal speech)
       scheduleClose(18000, { callOnSpeechDone: true });
     } else {
-      scheduleClose(autoHideMs);
+      scheduleClose(Math.max(autoHideMs || 0, readingMs));
       notifySpeechDone();
     }
   };
@@ -411,21 +491,32 @@ function cancelPendingOrOpenSpeechPopup() {
 el('ttsBtn').addEventListener('click', () => {
   tts.toggle();
   updateTtsButton();
+  syncHostTtsActive();
   if (!tts.enabled) {
     cancelPendingOrOpenSpeechPopup();
+    if (currentState?.phase === 'FACEOFF_BUZZ' && currentState?.steal?.awaitingSpeech) {
+      clearFaceoffSpeechSafetyTimer();
+      socket.emit('host:faceoffSpeechDone');
+    }
   }
 });
 updateTtsButton();
 
 el('muteBtn').addEventListener('click', () => {
   sound.toggleMute();
+  syncHostTtsActive();
   if (sound.muted) {
     tts.stop();
     cancelPendingOrOpenSpeechPopup();
+    if (currentState?.phase === 'FACEOFF_BUZZ' && currentState?.steal?.awaitingSpeech) {
+      clearFaceoffSpeechSafetyTimer();
+      socket.emit('host:faceoffSpeechDone');
+    }
   }
   updateMuteButton();
 });
 updateMuteButton();
+tts.ensureStatusReady?.().then(() => syncHostTtsActive());
 
 // ==================== NETWORK INFO / QR ====================
 async function loadNetworkInfo(ip = '') {
@@ -534,6 +625,7 @@ const LOBBY_PRESETS = {
       penultimateMultiplier: 1,
       finalMultiplier: 2,
       familyOnly: false,
+      playedOnly: false,
       testMode: false,
       quipFrequency: 'normal',
       detailHintMode: 'text',
@@ -553,6 +645,7 @@ const LOBBY_PRESETS = {
       penultimateMultiplier: 1,
       finalMultiplier: 1,
       familyOnly: false,
+      playedOnly: false,
       testMode: false,
       quipFrequency: 'normal',
       detailHintMode: 'text',
@@ -572,6 +665,7 @@ const LOBBY_PRESETS = {
       penultimateMultiplier: 1,
       finalMultiplier: 2,
       familyOnly: true,
+      playedOnly: false,
       testMode: false,
       quipFrequency: 'normal',
       detailHintMode: 'both',
@@ -591,12 +685,13 @@ const LOBBY_PRESETS = {
       penultimateMultiplier: 2,
       finalMultiplier: 3,
       familyOnly: false,
+      playedOnly: false,
       testMode: false,
       quipFrequency: 'always',
       detailHintMode: 'text',
       selectedTags: [],
       selectedSources: [],
-      questionPack: 'with_quips',
+      questionPack: 'all',
     },
   },
   hardcore: {
@@ -610,6 +705,7 @@ const LOBBY_PRESETS = {
       penultimateMultiplier: 2,
       finalMultiplier: 3,
       familyOnly: false,
+      playedOnly: false,
       testMode: false,
       quipFrequency: 'low',
       detailHintMode: 'off',
@@ -659,6 +755,7 @@ function matchesPreset(settings, preset, poolStats) {
   if ((Number(settings.penultimateMultiplier) || 1) !== p.penultimateMultiplier) return false;
   if ((Number(settings.finalMultiplier) || 1) !== p.finalMultiplier) return false;
   if (Boolean(settings.familyOnly) !== p.familyOnly) return false;
+  if (Boolean(settings.playedOnly) !== Boolean(p.playedOnly)) return false;
   if (Boolean(settings.testMode) !== p.testMode) return false;
   if ((settings.quipFrequency || 'normal') !== p.quipFrequency) return false;
   if ((settings.detailHintMode || 'text') !== p.detailHintMode) return false;
@@ -728,10 +825,8 @@ function updateAccordionSummaries(state) {
     if (settings.testMode) {
       parts.push('Test (2)');
     } else {
+      if (settings.playedOnly) parts.push('Jen odehrané');
       if (settings.familyOnly) parts.push('Rodina');
-      const pack = settings.questionPack || 'all';
-      if (pack === 'with_quips') parts.push('S hláškami');
-      else if (pack === 'without_quips') parts.push('Nové');
       const tagCount = Array.isArray(settings.selectedTags) ? settings.selectedTags.length : 0;
       const srcCount = Array.isArray(settings.selectedSources) ? settings.selectedSources.length : 0;
       if (tagCount > 0) parts.push(`${tagCount} tém.`);
@@ -739,9 +834,10 @@ function updateAccordionSummaries(state) {
       if (parts.length === 0) parts.push('Vše');
     }
     if (poolStats) {
-      const countText = settings.noRepeat
-        ? `${poolStats.unplayed}/${poolStats.available}`
-        : `${poolStats.available} ot.`;
+      const countText =
+        settings.playedOnly || !settings.noRepeat
+          ? `${poolStats.available} ot.`
+          : `${poolStats.unplayed}/${poolStats.available}`;
       parts.push(countText);
     }
     questionsEl.textContent = parts.join(' • ');
@@ -751,6 +847,7 @@ function updateAccordionSummaries(state) {
 }
 
 function sendSettings(patch) {
+  if (IS_SPECTATOR_TV) return;
   socket.emit('host:updateSettings', patch, (res) => {
     el('lobbyError').textContent = res && !res.ok ? res.error || '' : '';
   });
@@ -824,9 +921,8 @@ el('singlePowerUpBtn')?.addEventListener('click', () => {
   if (!currentState) return;
   sendSettings({ singlePowerUpPerTurn: !currentState.settings.singlePowerUpPerTurn });
 });
-el('stealModalCloseBtn')?.addEventListener('click', () => hideStealEventModal());
-el('stealEventModal')?.addEventListener('click', (e) => {
-  if (e.target === el('stealEventModal')) hideStealEventModal();
+el('stealEventModal')?.addEventListener('click', () => {
+  dismissStealEventModal();
 });
 
 el('teamCountRange').addEventListener('input', (e) => {
@@ -896,16 +992,6 @@ el('sourceChips')?.addEventListener('click', (e) => {
   sendSettings({ selectedSources: Array.from(current) });
 });
 
-el('packAllBtn')?.addEventListener('click', () => {
-  sendSettings({ questionPack: 'all' });
-});
-el('packWithQuipsBtn')?.addEventListener('click', () => {
-  sendSettings({ questionPack: 'with_quips' });
-});
-el('packWithoutQuipsBtn')?.addEventListener('click', () => {
-  sendSettings({ questionPack: 'without_quips' });
-});
-
 el('familyOnlyBtn').addEventListener('click', () => {
   if (!currentState) return;
   sendSettings({ familyOnly: !currentState.settings.familyOnly });
@@ -916,17 +1002,24 @@ el('noRepeatBtn').addEventListener('click', () => {
   sendSettings({ noRepeat: !currentState.settings.noRepeat });
 });
 
+el('playedOnlyBtn')?.addEventListener('click', () => {
+  if (!currentState) return;
+  sendSettings({ playedOnly: !currentState.settings.playedOnly });
+});
+
 el('testModeBtn')?.addEventListener('click', () => {
   if (!currentState) return;
   sendSettings({ testMode: !currentState.settings.testMode });
 });
 
 el('resetHistoryBtn').addEventListener('click', () => {
+  if (IS_SPECTATOR_TV) return;
   if (!window.confirm('Opravdu smazat historii odehraných otázek?')) return;
   socket.emit('host:resetHistory');
 });
 
 el('startGameBtn').addEventListener('click', () => {
+  if (IS_SPECTATOR_TV) return;
   sound.ensureContext();
   clearSpotlightTimers();
   hideMatonohaPopup();
@@ -938,7 +1031,9 @@ el('startGameBtn').addEventListener('click', () => {
 });
 
 // ==================== GAME CONTROLS ====================
-el('pauseBtn').addEventListener('click', () => socket.emit('host:togglePause'));
+el('pauseBtn').addEventListener('click', () => {
+  if (!IS_SPECTATOR_TV) socket.emit('host:togglePause');
+});
 el('nextQuipBtn').addEventListener('click', () => {
   socket.emit('host:nextQuip', (res) => {
     if (res && res.ok && res.quip) {
@@ -955,6 +1050,7 @@ el('standingsNextQuipBtn').addEventListener('click', () => {
 });
 
 el('startNextQuestionBtn').addEventListener('click', () => {
+  if (IS_SPECTATOR_TV) return;
   sound.ensureContext();
   stopAutoAdvance();
   autoAdvancePaused = false;
@@ -979,23 +1075,16 @@ el('autoAdvanceToggleBtn').addEventListener('click', toggleAutoAdvancePause);
 el('standingsAutoPauseBtn').addEventListener('click', toggleAutoAdvancePause);
 el('stealAutoPauseBtn')?.addEventListener('click', toggleAutoAdvancePause);
 
-el('stealForceBtn')?.addEventListener('click', () => socket.emit('host:forceEndPhase'));
-el('stealPlayBtn')?.addEventListener('click', () => socket.emit('host:stealDecision', { choice: 'play' }));
-el('stealPassBtn')?.addEventListener('click', () => socket.emit('host:stealDecision', { choice: 'pass' }));
 el('stealAdvanceBtn')?.addEventListener('click', () => {
+  if (IS_SPECTATOR_TV) return;
   stopAutoAdvance();
   autoAdvancePaused = false;
   socket.emit('host:advance');
 });
-el('stealOverrideBtn')?.addEventListener('click', () => {
-  const sel = el('stealOverrideSelect');
-  if (!sel || sel.value === '') return;
-  socket.emit('host:stealOverride', { answerIndex: Number(sel.value) });
-});
 
-el('forceEndAnswerBtn').addEventListener('click', () => socket.emit('host:forceEndPhase'));
-el('forceEndVoteBtn').addEventListener('click', () => socket.emit('host:forceEndPhase'));
-el('revealRemainingBtn').addEventListener('click', () => socket.emit('host:revealRemaining'));
+el('forceEndAnswerBtn')?.addEventListener('click', () => socket.emit('host:forceEndPhase'));
+el('forceEndVoteBtn')?.addEventListener('click', () => socket.emit('host:forceEndPhase'));
+el('revealRemainingBtn')?.addEventListener('click', () => socket.emit('host:revealRemaining'));
 
 el('spotNextBtn').addEventListener('click', advanceSpotlightStep);
 el('spotSkipBtn').addEventListener('click', finishSpotlight);
@@ -1006,7 +1095,7 @@ el('replaySpotlightBtn').addEventListener('click', () => {
   renderGame(currentState);
 });
 
-el('endQuestionBtn').addEventListener('click', () => {
+el('endQuestionBtn')?.addEventListener('click', () => {
   stopAutoAdvance();
   autoAdvancePaused = false;
   clearSpotlightTimers();
@@ -1014,6 +1103,7 @@ el('endQuestionBtn').addEventListener('click', () => {
 });
 
 el('advanceBtn').addEventListener('click', () => {
+  if (IS_SPECTATOR_TV) return;
   stopAutoAdvance();
   autoAdvancePaused = false;
   clearSpotlightTimers();
@@ -1089,6 +1179,7 @@ el('playAgainBtn').addEventListener('click', () => {
 });
 
 el('lobbyRoster').addEventListener('click', (e) => {
+  if (IS_SPECTATOR_TV) return;
   const kingBtn = e.target.closest('[data-set-king]');
   if (kingBtn) {
     socket.emit('host:setKing', { playerId: kingBtn.dataset.setKing });
@@ -1099,6 +1190,7 @@ el('lobbyRoster').addEventListener('click', (e) => {
 });
 
 el('lobbyRoster').addEventListener('change', (e) => {
+  if (IS_SPECTATOR_TV) return;
   const moveSelect = e.target.closest('[data-move-player]');
   if (moveSelect) {
     socket.emit('host:movePlayerTeam', {
@@ -1136,16 +1228,26 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'v' || e.key === 'V') {
     tts.toggle();
     updateTtsButton();
+    syncHostTtsActive();
     if (!tts.enabled) {
       cancelPendingOrOpenSpeechPopup();
+      if (!IS_SPECTATOR_TV && currentState?.phase === 'FACEOFF_BUZZ' && currentState?.steal?.awaitingSpeech) {
+        clearFaceoffSpeechSafetyTimer();
+        socket.emit('host:faceoffSpeechDone');
+      }
     }
     return;
   }
   if (e.key === 'm' || e.key === 'M') {
     sound.toggleMute();
+    syncHostTtsActive();
     if (sound.muted) {
       tts.stop();
       cancelPendingOrOpenSpeechPopup();
+      if (!IS_SPECTATOR_TV && currentState?.phase === 'FACEOFF_BUZZ' && currentState?.steal?.awaitingSpeech) {
+        clearFaceoffSpeechSafetyTimer();
+        socket.emit('host:faceoffSpeechDone');
+      }
     }
     updateMuteButton();
     return;
@@ -1156,12 +1258,14 @@ document.addEventListener('keydown', (e) => {
     return;
   }
   if (e.key === 'Escape') {
-    if (!el('matonohaModal').classList.contains('hidden')) dismissMatonohaPopup();
+    if (!el('stealEventModal')?.classList.contains('hidden')) dismissStealEventModal();
+    else if (!el('matonohaModal').classList.contains('hidden')) dismissMatonohaPopup();
     else if (!el('rulesModal').classList.contains('hidden')) closeRules();
     return;
   }
   if (!currentState) return;
   if (e.key === 'p' || e.key === 'P') {
+    if (IS_SPECTATOR_TV) return;
     if (
       currentState.phase === 'ANSWERING' ||
       currentState.phase === 'TEAM_VOTING' ||
@@ -1171,22 +1275,21 @@ document.addEventListener('keydown', (e) => {
     }
     return;
   }
-  if (e.key === 'r' || e.key === 'R') {
-    if (currentState.phase === 'EVALUATION') {
-      socket.emit('host:revealRemaining');
-    }
-    return;
-  }
   if (
     e.code === 'Space' &&
     tag !== 'BUTTON' &&
     el('rulesModal').classList.contains('hidden')
   ) {
     e.preventDefault();
+    if (!el('stealEventModal')?.classList.contains('hidden')) {
+      dismissStealEventModal();
+      return;
+    }
     if (!el('matonohaModal').classList.contains('hidden')) {
       dismissMatonohaPopup();
       return;
     }
+    if (IS_SPECTATOR_TV) return;
     if (currentState.phase === 'STANDINGS' || currentState.phase === 'STEAL_ROUND_END') {
       socket.emit('host:advance');
     } else if (currentState.phase === 'EVALUATION') {
@@ -1462,19 +1565,95 @@ function buildSpotlightSteps(state) {
   }
 
   hitSteps.sort((a, b) => a.boardPoints - b.boardPoints || a.rank - b.rank);
-  return [...missSteps, ...hitSteps];
+  const steps = [...missSteps, ...hitSteps];
+
+  // Track running scores across spotlight steps to detect lead changes ("jde do vedení")
+  const runningScores = new Map();
+  const isTeamMode = state.settings?.mode === 'teams';
+  if (isTeamMode && Array.isArray(state.teams)) {
+    for (const t of state.teams) {
+      runningScores.set(t.id, Number(t.score) || 0);
+    }
+  } else if (Array.isArray(state.players)) {
+    for (const p of state.players) {
+      if (p && p.connected !== false) {
+        runningScores.set(p.id, Number(p.score) || 0);
+      }
+    }
+  }
+  for (const it of evaluation.items || []) {
+    if (it && it.actorId !== undefined && typeof it.committedScore === 'number') {
+      runningScores.set(it.actorId, it.committedScore);
+    }
+  }
+  if (runningScores.size >= 2) {
+    const getMaxStats = () => {
+      let max = -Infinity;
+      let count = 0;
+      for (const val of runningScores.values()) {
+        if (val > max) {
+          max = val;
+          count = 1;
+        } else if (val === max) {
+          count += 1;
+        }
+      }
+      return { max, count };
+    };
+    for (const step of steps) {
+      step.tookLeadActors = [];
+      if (step.kind !== 'answer') continue;
+      const before = getMaxStats();
+      const wasSoleLeader = new Map();
+      for (const it of step.items || []) {
+        const prev = runningScores.get(it.actorId) || 0;
+        wasSoleLeader.set(it.actorId, prev > 0 && prev === before.max && before.count === 1);
+      }
+      for (const it of step.items || []) {
+        const prev = runningScores.get(it.actorId) || 0;
+        runningScores.set(it.actorId, prev + (Number(it.points) || 0));
+      }
+      const after = getMaxStats();
+      if (after.max <= 0 || after.count !== 1) continue;
+      for (const it of step.items || []) {
+        const next = runningScores.get(it.actorId) || 0;
+        if ((Number(it.points) || 0) > 0 && !wasSoleLeader.get(it.actorId) && next === after.max) {
+          it.tookLead = true;
+          step.tookLeadActors.push(it.label);
+        }
+      }
+    }
+  } else {
+    for (const step of steps) step.tookLeadActors = [];
+  }
+
+  return steps;
 }
 
 function playStepSound(step) {
   if (!step) return;
   if (step.kind === 'misses') {
     sound.playMiss();
+    const actors = currentState?.settings?.mode === 'teams' ? currentState?.teams : currentState?.players;
+    const hasColdStreak =
+      Array.isArray(actors) &&
+      step.items.some((it) => {
+        const match = actors.find((a) => a && a.id === it.actorId);
+        return match && (match.coldStreak || 0) >= 2;
+      });
+    if (hasColdStreak) sound.playEventMusic('three_strikes');
     return;
   }
-  if (step.items.some((i) => i.streakBonus > 0)) {
+  if (Array.isArray(step.tookLeadActors) && step.tookLeadActors.length > 0) {
+    sound.playLeadChange();
+    sound.playEventMusic('lead_change');
+  } else if (step.items.some((i) => i.streakBonus > 0)) {
     sound.playStreak();
+    sound.playEventMusic('big_streak');
   } else if (step.collision) {
     sound.playCollision();
+  } else if (step.rank === 1) {
+    sound.playTopAnswer();
   } else {
     sound.playFlip();
   }
@@ -1499,6 +1678,7 @@ function scheduleSpotlightAutoAdvance(durationMs = SPOTLIGHT_DURATION_MS) {
 }
 
 function emitSpotlightSync(state, popupQuip = null) {
+  if (IS_SPECTATOR_TV) return;
   if (!state || state.phase !== 'EVALUATION') return;
   const key = `${state.round.current}-${state.round.subRound}`;
   const revealedAnswerIndices = [];
@@ -1731,6 +1911,16 @@ function finishSpotlight() {
   hideMatonohaPopup();
   spotlightDone = true;
   if (currentState) {
+    if (
+      Array.isArray(currentState.board) &&
+      currentState.board.length > 0 &&
+      currentState.board.every((s) => s.revealed) &&
+      !currentState.evaluation?.skippedByVote
+    ) {
+      sound.playEventMusic('board_cleared');
+    } else if (currentState.evaluation?.newlyRevealedIndices?.length === 0) {
+      sound.playEventMusic('all_missed');
+    }
     if (currentState.evaluation?.endedByStrikes) {
       sound.playStrike();
     }
@@ -1933,28 +2123,24 @@ function renderLobby(state) {
   }
 
   if (poolStats) {
-    el('poolCounter').textContent = settings.noRepeat
-      ? poolStats.playedTotal > 0
-        ? `${poolStats.unplayed} / ${poolStats.available} nehraných (${poolStats.playedTotal} odehráno)`
-        : `${poolStats.unplayed} / ${poolStats.available} nehraných`
-      : `${poolStats.available} dostupných`;
+    el('poolCounter').textContent = settings.playedOnly
+      ? `${poolStats.available} odehraných k dispozici`
+      : settings.noRepeat
+        ? poolStats.playedTotal > 0
+          ? `${poolStats.unplayed} / ${poolStats.available} nehraných (${poolStats.playedTotal} odehráno)`
+          : `${poolStats.unplayed} / ${poolStats.available} nehraných`
+        : `${poolStats.available} dostupných`;
     el('resetHistoryBtn').classList.toggle('hidden', poolStats.playedTotal === 0);
     el('startGameBtn').disabled = poolStats.available === 0;
-    if (poolStats.packCounts) {
-      const pc = poolStats.packCounts;
-      if (el('packAllBtn')) el('packAllBtn').textContent = `★ Vše (${pc.all})`;
-      if (el('packWithQuipsBtn')) el('packWithQuipsBtn').textContent = `🎙️ S hláškami (${pc.with_quips})`;
-      if (el('packWithoutQuipsBtn')) el('packWithoutQuipsBtn').textContent = `🆕 Nové (${pc.without_quips})`;
-    }
   }
-
-  const pack = settings.questionPack || 'all';
-  el('packAllBtn')?.classList.toggle('active', pack === 'all');
-  el('packWithQuipsBtn')?.classList.toggle('active', pack === 'with_quips');
-  el('packWithoutQuipsBtn')?.classList.toggle('active', pack === 'without_quips');
 
   el('familyOnlyBtn').classList.toggle('active', Boolean(settings.familyOnly));
   el('noRepeatBtn').classList.toggle('active', Boolean(settings.noRepeat));
+  const playedOnlyBtn = el('playedOnlyBtn');
+  if (playedOnlyBtn) {
+    playedOnlyBtn.classList.toggle('active', Boolean(settings.playedOnly));
+    playedOnlyBtn.disabled = Boolean(poolStats && poolStats.playedTotal === 0 && !settings.playedOnly);
+  }
   el('testModeBtn')?.classList.toggle('active', Boolean(settings.testMode));
 
   updatePresetUI(settings, poolStats);
@@ -2209,9 +2395,14 @@ function renderSpotlightCard(step, stepNum, totalSteps) {
 
   if (isGroupedCollision) {
     const pct = item.collisionPercent || 75;
+    const leadBadge =
+      Array.isArray(step.tookLeadActors) && step.tookLeadActors.length > 0
+        ? `<span class="lead-badge">👑 ${escapeHtml(step.tookLeadActors[0])} JDE DO VEDENÍ!</span>`
+        : '';
     el('spotHeroPlayer').innerHTML = `
       <span style="color:var(--gold);">⚡ SRÁŽKA!</span>
       <span class="pill" style="border-color:var(--gold); color:var(--gold);">${step.collisionCount}× • ${pct} %</span>
+      ${leadBadge}
     `;
     card.classList.add('kind-collision');
     el('spotRank').textContent = `${step.rank}.`;
@@ -2235,12 +2426,17 @@ function renderSpotlightCard(step, stepNum, totalSteps) {
       )
       .join('');
   } else {
+    const leadBadge =
+      Array.isArray(step.tookLeadActors) && step.tookLeadActors.length > 0
+        ? '<span class="lead-badge">👑 JDE DO VEDENÍ!</span>'
+        : '';
     el('spotHeroPlayer').innerHTML = `
       <span class="actor-dot" style="--actor-color:${escapeHtml(item.color || '#22d3ee')}; width:18px; height:18px;"></span>
       <span>${escapeHtml(item.label)}</span>
       ${item.jokerUsed ? '<span class="joker-badge">🃏 ŽOLÍK ×2</span>' : ''}
       ${item.shieldSavedStreak ? '<span class="shield-badge">🛡️ SÉRIE ZACHRÁNĚNA</span>' : item.shieldSavedCollision ? '<span class="shield-badge">🛡️ ŠTÍT 100 %</span>' : item.shieldUsed ? '<span class="shield-badge">🛡️ ŠTÍT</span>' : ''}
       ${item.streakBonus > 0 ? `<span class="streak-badge">🔥 SÉRIE +${item.streakBonus}</span>` : item.streak >= 2 ? `<span class="streak-badge">🔥 ${item.streak}×</span>` : ''}
+      ${leadBadge}
     `;
 
     if (step.kind === 'misses') {
@@ -2253,9 +2449,10 @@ function renderSpotlightCard(step, stepNum, totalSteps) {
         el('spotRank').textContent = 'MIMO';
         el('spotAnswer').textContent = item.rawText ? `„${item.rawText}“` : '— bez odpovědi —';
       if (item.rawText) {
-        el('spotTyped').textContent = item.missReason
-          ? `Mimo tabuli • ${item.missReason}`
-          : 'Mimo tabuli • 0 bodů';
+        el('spotTyped').textContent =
+          item.missReason && !(item.resolvedByGemini && item.aiReason)
+            ? `Mimo tabuli • ${item.missReason}`
+            : 'Mimo tabuli • 0 bodů';
       } else {
         el('spotTyped').textContent = 'Nebyla odeslána odpověď • 0 bodů';
       }
@@ -2320,6 +2517,12 @@ function hideStealEventModal() {
     stealModalTimer = null;
   }
   el('stealEventModal')?.classList.add('hidden');
+  if (currentState) syncAutoAdvance(currentState);
+}
+
+function dismissStealEventModal() {
+  if (tts.speaking) tts.stop();
+  hideStealEventModal();
 }
 
 function showStealEventModal(action) {
@@ -2363,10 +2566,15 @@ function showStealEventModal(action) {
   }
   verdictEl.textContent = action.text;
   const modalGemEl = el('stealModalGemini');
+  const isReject = type === 'miss' || type === 'strike' || type === 'steal_miss';
+  const rawGeminiText =
+    isReject && action.resolvedByGemini && action.aiReason ? String(action.aiReason).trim() : '';
+  const verdictNorm = String(verdictEl.textContent || '').trim();
+  const geminiText =
+    rawGeminiText && !verdictNorm.includes(rawGeminiText) ? rawGeminiText : '';
   if (modalGemEl) {
-    const isReject = type === 'miss' || type === 'strike' || type === 'steal_miss';
-    if (isReject && action.resolvedByGemini && action.aiReason) {
-      modalGemEl.innerHTML = `<div class="matonoha-gemini-head">🧠 GEMINI ROZHODČÍ — PROČ NEUZNÁNO</div><div class="matonoha-gemini-text">${escapeHtml(action.aiReason)}</div>`;
+    if (geminiText) {
+      modalGemEl.innerHTML = `<div class="matonoha-gemini-text">${escapeHtml(geminiText)}</div>`;
       modalGemEl.classList.remove('hidden');
     } else {
       modalGemEl.classList.add('hidden');
@@ -2376,7 +2584,44 @@ function showStealEventModal(action) {
 
   modal.classList.remove('hidden');
   if (stealModalTimer) clearTimeout(stealModalTimer);
-  stealModalTimer = setTimeout(() => hideStealEventModal(), 3600);
+
+  const readingMs = computeReadingDurationMs(
+    [
+      badgeEl.textContent,
+      actorEl.textContent,
+      typedEl.textContent,
+      verdictEl.textContent,
+      geminiText,
+      action.popupQuip?.text,
+    ],
+    { baseMs: 2000, charsPerSec: 16, minMs: 4200, maxMs: 22000 }
+  );
+  const postSpeechTailMs = geminiText
+    ? Math.max(3000, Math.round((geminiText.length / 17) * 1000))
+    : 1800;
+  const openedAt = Date.now();
+
+  if (action.popupQuip?.text && isHostSpeechActive()) {
+    const qp = action.popupQuip;
+    const parts = Array.isArray(qp.speechParts) && qp.speechParts.length > 0 ? qp.speechParts : [qp.text];
+    const armSafetyCap = () => {
+      if (stealModalTimer) clearTimeout(stealModalTimer);
+      stealModalTimer = setTimeout(() => dismissStealEventModal(), 32000);
+    };
+    armSafetyCap();
+    tts.speakSequence(parts, {
+      isMuted: sound.muted,
+      onStart: armSafetyCap,
+      onPartStart: armSafetyCap,
+      onEnd: () => {
+        if (stealModalTimer) clearTimeout(stealModalTimer);
+        const rem = Math.max(postSpeechTailMs, readingMs - (Date.now() - openedAt));
+        stealModalTimer = setTimeout(() => hideStealEventModal(), rem);
+      },
+    });
+  } else {
+    stealModalTimer = setTimeout(() => hideStealEventModal(), readingMs);
+  }
 }
 
 function renderStealPanel(state) {
@@ -2413,20 +2658,50 @@ function renderStealPanel(state) {
   if (s.lastAction && s.lastAction.seq && s.lastAction.seq !== lastStealActionSeq) {
     lastStealActionSeq = s.lastAction.seq;
     const t = s.lastAction.type;
-    if (t === 'buzz') sound.playBuzz();
-    else if (t === 'hit') sound.playFlip();
-    else if (t === 'strike' || t === 'miss' || t === 'timeout' || t === 'false_start') sound.playStrike();
-    else if (t === 'steal_hit') sound.playFanfare();
-    else if (t === 'steal_miss') sound.playMiss();
-    showStealEventModal(s.lastAction);
-    if (s.lastAction.popupQuip?.text && tts.enabled && !sound.muted && tts.isSupported()) {
-      const qp = s.lastAction.popupQuip;
-      const parts = Array.isArray(qp.speechParts) && qp.speechParts.length > 0 ? qp.speechParts : [qp.text];
-      tts.speakSequence(parts, { isMuted: sound.muted });
+    if (t === 'buzz') {
+      sound.stopMusic({ fadeMs: 250 });
+      sound.playBuzz();
+    } else if (t === 'hit') {
+      sound.playFlip();
+    } else if (t === 'strike' || t === 'miss' || t === 'timeout' || t === 'false_start') {
+      sound.playStrike();
+      if (t === 'strike' && s.lastAction.strikes >= (s.maxStrikes || 3)) {
+        sound.playEventMusic('three_strikes');
+      }
+    } else if (t === 'steal_hit') {
+      sound.playStealSuccess();
+      sound.playEventMusic('board_cleared');
+    } else if (t === 'steal_miss') {
+      sound.playStealFail();
+      sound.playEventMusic('all_missed');
     }
+    showStealEventModal(s.lastAction);
   }
 
   const [blue, red] = s.teams || [];
+  const prevBlue = lastStealScores['team-blue'] ?? 0;
+  const prevRed = lastStealScores['team-red'] ?? 0;
+  const curBlue = blue?.score ?? 0;
+  const curRed = red?.score ?? 0;
+  let stealLeadNote = '';
+  if (state.phase === 'STEAL_ROUND_END' && s.roundWinnerTeamId) {
+    const winId = s.roundWinnerTeamId;
+    const wasAhead =
+      (winId === 'team-blue' && prevBlue > prevRed) ||
+      (winId === 'team-red' && prevRed > prevBlue);
+    const isNowAhead =
+      (winId === 'team-blue' && curBlue > curRed) ||
+      (winId === 'team-red' && curRed > curBlue);
+    if (!wasAhead && isNowAhead) {
+      stealLeadNote = ` 👑 ${s.roundWinnerTeamName} jdou do vedení!`;
+      if (lastStealLeadAnnouncedRound !== state.round.current) {
+        lastStealLeadAnnouncedRound = state.round.current;
+        sound.playLeadChange();
+      }
+    }
+  } else {
+    lastStealScores = { 'team-blue': curBlue, 'team-red': curRed };
+  }
   const strikeIcons = Array.from({ length: s.maxStrikes || 3 }, (_, i) =>
     `<span class="steal-strike-x ${i < s.strikes ? 'is-on' : ''}">${i < s.strikes ? '✕' : '·'}</span>`
   ).join('');
@@ -2450,16 +2725,10 @@ function renderStealPanel(state) {
 
   const titleEl = el('stealActionTitle');
   const subEl = el('stealActionSub');
-  const playBtn = el('stealPlayBtn');
-  const passBtn = el('stealPassBtn');
-  const forceBtn = el('stealForceBtn');
   const advBtn = el('stealAdvanceBtn');
   const banner = el('stealActionBanner');
 
-  playBtn.classList.add('hidden');
-  passBtn.classList.add('hidden');
-  forceBtn.classList.add('hidden');
-  advBtn.classList.add('hidden');
+  advBtn?.classList.add('hidden');
   const decideCardsEl = el('stealDecideCards');
   if (decideCardsEl) {
     decideCardsEl.classList.add('hidden');
@@ -2469,7 +2738,11 @@ function renderStealPanel(state) {
 
   if (state.phase === 'FACEOFF_BUZZ') {
     const isGreen = Boolean(s.buzzReady);
-    if (isGreen) {
+    if (s.awaitingSpeech) {
+      banner.classList.add('is-wait-green');
+      titleEl.textContent = '🎙️ Tomi Paci čte otázku…';
+      subEl.textContent = `Rozstřel kapitánů: ${blue?.captainName || '—'} vs ${red?.captainName || '—'}`;
+    } else if (isGreen) {
       const greenKey = `${state.round.current}-go`;
       if (greenKey !== lastBuzzGreenKey) {
         lastBuzzGreenKey = greenKey;
@@ -2477,14 +2750,12 @@ function renderStealPanel(state) {
       }
       banner.classList.add('is-green-go');
       titleEl.textContent = '🟢 TEĎ! BZUČTE!';
-      subEl.textContent = `Kapitáni ${blue?.captainName || '—'} vs ${red?.captainName || '—'} — kdo zareaguje první?`;
+      subEl.textContent = `${blue?.captainName || '—'} vs ${red?.captainName || '—'}`;
     } else {
       banner.classList.add('is-wait-green');
-      titleEl.textContent = '🔴 ROZSTŘEL — PŘIPRAVIT… (čekejte na zelenou!)';
-      subEl.textContent = `Kapitáni ${blue?.captainName || '—'} vs ${red?.captainName || '—'} — předčasný klik = výhoda soupeře!`;
+      titleEl.textContent = '🔴 PŘIPRAVIT… ČEKEJTE NA ZELENOU!';
+      subEl.textContent = `${blue?.captainName || '—'} vs ${red?.captainName || '—'} — předčasný klik = výhoda soupeře`;
     }
-    forceBtn.classList.remove('hidden');
-    forceBtn.textContent = '🎲 Vybrat náhodně';
   } else if (state.phase === 'FACEOFF_ANSWER') {
     banner.style.setProperty('--team-color', s.activeTeamColor || '#22d3ee');
     if (s.faceoffStage === 'second_rebuttal' && s.faceoffFirstHit) {
@@ -2500,31 +2771,24 @@ function renderStealPanel(state) {
       titleEl.textContent = `${s.activeTeamEmoji || ''} ${s.activeTeamName}: odpovídá ${s.activePlayerName}`;
       subEl.textContent = 'Když trefí #1, vyhrává rozstřel okamžitě!';
     }
-    forceBtn.classList.remove('hidden');
-    forceBtn.textContent = '⏱ Ukončit tah';
   } else if (state.phase === 'PLAY_OR_PASS') {
     const pp = s.playPassSummary;
     titleEl.textContent = `🏆 ${s.faceoffWinnerTeamName} vyhráli rozstřel — HRÁT nebo PŘENECHAT?`;
     subEl.textContent = pp
       ? `Hlasování týmu: 🎯 Hrát (${pp.playCount}) • 🤝 Přenechat (${pp.passCount}) — potřeba ${pp.needed} z ${pp.totalVoters}`
       : 'Rozhodněte se na telefonech!';
-    playBtn.classList.remove('hidden');
-    passBtn.classList.remove('hidden');
     banner.classList.add('is-gold');
   } else if (state.phase === 'TEAM_PLAY') {
+    banner.style.setProperty('--team-color', s.activeTeamColor || '#22d3ee');
     if (s.isMultiSubmit) {
-      titleEl.textContent = `${s.activeTeamEmoji || ''} ${s.activeTeamName} píší návrhy (${s.submittedCount}/${s.teamMemberCount})`;
+      titleEl.textContent = `${s.activeTeamEmoji || ''} ${s.activeTeamName} hrají (${s.submittedCount}/${s.teamMemberCount})`;
       subEl.textContent =
         s.stealAnswerMode === 'captain_pick'
-          ? `Všichni pošlete tip — pak vybírá ${s.activePlayerName}! • Křížky: ${s.strikes}/${s.maxStrikes}`
-          : `Všichni pošlete tip — pak se bude hlasovat! • Křížky: ${s.strikes}/${s.maxStrikes}`;
-      forceBtn.classList.remove('hidden');
-      forceBtn.textContent = '⏱ Ukončit sběr';
+          ? `Finální tip vybírá: ${s.activePlayerName}`
+          : 'Týmové hlasování na telefonech';
     } else {
       titleEl.textContent = `${s.activeTeamEmoji || ''} ${s.activeTeamName} hrají — na tahu: ${s.activePlayerName}`;
-      subEl.textContent = `Najděte zbývající odpovědi! Křížky: ${s.strikes} / ${s.maxStrikes}`;
-      forceBtn.classList.remove('hidden');
-      forceBtn.textContent = '❌ Zapsat křížek';
+      subEl.textContent = '';
     }
   } else if (state.phase === 'STEAL_TEAM_DECIDE') {
     const opts = Array.isArray(s.decideOptions) ? s.decideOptions : [];
@@ -2550,25 +2814,21 @@ function renderStealPanel(state) {
       decideCardsEl.classList.remove('hidden');
     }
     banner.classList.add('is-gold');
-    forceBtn.classList.remove('hidden');
-    forceBtn.textContent = '⏱ Ukončit výběr';
   } else if (state.phase === 'STEAL_ATTEMPT') {
     banner.classList.add('is-steal');
     titleEl.textContent = `🚨 ŠANCE NA KRÁDEŽ! ${s.activeTeamEmoji || ''} ${s.activeTeamName}`;
     subEl.textContent = s.isMultiSubmit
       ? `Všichni pošlete tip (${s.submittedCount}/${s.teamMemberCount}) — stačí 1 skrytá odpověď a berete ${s.roundBank} b.!`
       : `Kapitán ${s.activePlayerName} má 1 pokus — stačí jakákoliv skrytá odpověď a berou celý bank ${s.roundBank} b.!`;
-    forceBtn.classList.remove('hidden');
-    forceBtn.textContent = '⏱ Vypršel čas';
   } else if (state.phase === 'STEAL_ROUND_END') {
     if (s.roundOutcome === 'steal_success') {
       banner.classList.add('is-steal');
       titleEl.textContent = `🚨 ${s.roundWinnerTeamEmoji || ''} ${s.roundWinnerTeamName} UKRADLI ${s.roundAwardedPoints} b.!`;
-      subEl.textContent = 'Druhý tým bere za toto kolo 0 bodů.';
+      subEl.textContent = `Druhý tým bere za toto kolo 0 bodů.${stealLeadNote}`;
     } else if (s.roundOutcome === 'steal_failed') {
       banner.classList.add('is-win');
       titleEl.textContent = `🛡️ ${s.roundWinnerTeamEmoji || ''} ${s.roundWinnerTeamName} ubránili ${s.roundAwardedPoints} b.!`;
-      subEl.textContent = 'Pokus o krádež nevyšel.';
+      subEl.textContent = `Pokus o krádež nevyšel.${stealLeadNote}`;
     } else if (s.roundOutcome === 'skipped') {
       titleEl.textContent = '⏭ Kolo přeskočeno hlasováním';
       subEl.textContent = state.evaluation?.skipRefunded || state.round?.skipRefunded
@@ -2577,32 +2837,18 @@ function renderStealPanel(state) {
     } else {
       banner.classList.add('is-win');
       titleEl.textContent = `🎉 ${s.roundWinnerTeamEmoji || ''} ${s.roundWinnerTeamName} berou celý bank ${s.roundAwardedPoints} b.!`;
-      subEl.textContent = 'Tabule odhalena!';
+      subEl.textContent = `Tabule odhalena!${stealLeadNote}`;
     }
-    advBtn.classList.remove('hidden');
-    advBtn.textContent = getBaseAdvanceLabel(state);
+    advBtn?.classList.remove('hidden');
+    if (advBtn) advBtn.textContent = getBaseAdvanceLabel(state);
   }
 
   const lastBar = el('stealLastActionBar');
-  const overrideBar = el('stealOverrideBar');
-  if (s.lastAction && s.lastAction.text) {
-    lastBar.classList.remove('hidden');
-    el('stealLastActionText').textContent = s.lastAction.text;
-    const choices = Array.isArray(s.overrideChoices) ? s.overrideChoices : [];
-    if (s.lastAction.canOverride && choices.length > 0) {
-      overrideBar.classList.remove('hidden');
-      const sel = el('stealOverrideSelect');
-      const prevVal = sel.value;
-      sel.innerHTML = choices
-        .map((c) => `<option value="${c.index}">${escapeHtml(c.label)}</option>`)
-        .join('');
-      if (choices.some((c) => String(c.index) === prevVal)) sel.value = prevVal;
-    } else {
-      overrideBar.classList.add('hidden');
-    }
+  if (state.phase !== 'STEAL_ROUND_END' && s.lastAction && s.lastAction.text) {
+    lastBar?.classList.remove('hidden');
+    if (el('stealLastActionText')) el('stealLastActionText').textContent = s.lastAction.text;
   } else {
-    lastBar.classList.add('hidden');
-    overrideBar.classList.add('hidden');
+    lastBar?.classList.add('hidden');
   }
 }
 
@@ -2644,16 +2890,9 @@ function renderGame(state) {
   el('questionText').textContent = question ? question.text : '';
   const qHintEl = el('questionHint');
   if (qHintEl) {
-    const hintHtml = formatQuestionHintHtml(question, state.settings?.detailHintMode || 'text', {
-      prefix: 'Tip na formát: ',
-    });
-    if (hintHtml) {
-      qHintEl.innerHTML = hintHtml;
-      qHintEl.classList.remove('hidden');
-    } else {
-      qHintEl.innerHTML = '';
-      qHintEl.classList.add('hidden');
-    }
+    // Format hint stays only on player phones to keep TV clean and uncluttered
+    qHintEl.innerHTML = '';
+    qHintEl.classList.add('hidden');
   }
 
   const srcPill = el('questionSourcePill');
@@ -2785,19 +3024,21 @@ function renderGame(state) {
           )
           .join('');
 
-      el('replaySpotlightBtn').classList.toggle('hidden', spotlightSteps.length === 0);
-      el('revealRemainingBtn').classList.toggle('hidden', state.showingRemaining);
+      el('replaySpotlightBtn')?.classList.toggle('hidden', spotlightSteps.length === 0);
+      el('revealRemainingBtn')?.classList.toggle('hidden', state.showingRemaining);
 
       const advBtn = el('advanceBtn');
       if (evaluation.skipRefunded) {
-        el('endQuestionBtn').classList.add('hidden');
+        el('endQuestionBtn')?.classList.add('hidden');
       } else if (evaluation.questionDone) {
-        el('endQuestionBtn').classList.add('hidden');
+        el('endQuestionBtn')?.classList.add('hidden');
       } else {
-        el('endQuestionBtn').classList.remove('hidden');
-        el('endQuestionBtn').textContent = evaluation.hasMoreQuestions
-          ? 'Ukončit otázku'
-          : 'Ukončit hru';
+        el('endQuestionBtn')?.classList.remove('hidden');
+        if (el('endQuestionBtn')) {
+          el('endQuestionBtn').textContent = evaluation.hasMoreQuestions
+            ? 'Ukončit otázku'
+            : 'Ukončit hru';
+        }
       }
       advBtn.textContent = getBaseAdvanceLabel(state);
       syncAutoAdvance(state);
@@ -2906,24 +3147,73 @@ function handlePhaseTransition(state) {
   }
 
   if (state.phase !== lastPhase) {
+    clearGameOverOutroTimer();
+    const curRound = state.round?.current || 0;
+    const totalRounds = state.round?.total || 0;
+    const isFinalRound = totalRounds > 1 && curRound === totalRounds;
+
+    if (state.phase === 'LOBBY') {
+      sound.stopMusic({ fadeMs: 300 });
+    } else if (lastPhase === 'LOBBY' && state.phase !== 'LOBBY') {
+      sound.playIntro();
+      if (state.phase === 'FACEOFF_BUZZ') {
+        sound.playEventMusic('faceoff');
+      } else {
+        sound.playEventMusic('game_start');
+      }
+    } else if (state.phase === 'FACEOFF_BUZZ') {
+      sound.playEventMusic('faceoff');
+    } else if (state.phase === 'STEAL_ATTEMPT') {
+      sound.playEventMusic('steal_attempt');
+    } else if (state.phase === 'ANSWERING') {
+      const board = Array.isArray(state.board) ? state.board : [];
+      const revealedCount = board.filter((s) => s.revealed).length;
+      const unrevealedCount = board.length - revealedCount;
+      const subRound = state.round?.subRound || 1;
+      const maxSub = state.round?.maxSubRounds || 3;
+      if (subRound === 1 && isFinalRound) {
+        sound.playEventMusic('final_round');
+      } else if (unrevealedCount === 1 || (subRound === maxSub && subRound > 1 && revealedCount > 0)) {
+        sound.playEventMusic('last_chance');
+      } else if (curRound > lastRoundNum) {
+        sound.playRoundStart();
+      }
+    } else if (state.phase === 'STANDINGS') {
+      if (state.banter?.status === 'asking') {
+        sound.playEventMusic('banter');
+      } else {
+        sound.playEventMusic('standings');
+      }
+    } else if (state.phase === 'STEAL_ROUND_END' && state.steal?.roundOutcome === 'board_cleared') {
+      sound.playEventMusic('board_cleared');
+    }
+    if (curRound > 0) lastRoundNum = curRound;
     stopAutoAdvance();
     autoAdvancePaused = false;
     autoAdvanceKey = null;
     if (lastPhase === 'EVALUATION') {
       clearSpotlightTimers();
     }
+    if (lastPhase === 'FACEOFF_BUZZ') {
+      clearFaceoffSpeechSafetyTimer();
+    }
     if (state.phase === 'LOBBY') {
+      lastRoundNum = 0;
+      lastStealScores = { 'team-blue': 0, 'team-red': 0 };
+      lastStealLeadAnnouncedRound = null;
       lastSpokenQuestionKey = null;
       lastSpokenBanterAskKey = null;
       lastSpokenBanterReactionKey = null;
       lastSkippedBanterKey = null;
       spotlightKey = null;
+      clearFaceoffSpeechSafetyTimer();
       hideMatonohaPopup();
       stopConfetti();
     } else if (state.phase === 'ANSWERING' || state.phase === 'FACEOFF_BUZZ') {
       spotlightKey = null;
       lastStealActionSeq = 0;
       lastBuzzGreenKey = null;
+      clearFaceoffSpeechSafetyTimer();
       hideMatonohaPopup();
       stopConfetti();
       if ((state.phase === 'FACEOFF_BUZZ' || state.round.subRound === 1) && state.question) {
@@ -2938,18 +3228,52 @@ function handlePhaseTransition(state) {
                 ? [state.quip?.text].filter(Boolean)
                 : [];
           const parts = [state.question.text, ...quipParts].filter(Boolean);
-          setTimeout(() => {
-            if (
-              currentState?.phase === 'ANSWERING' ||
-              currentState?.phase === 'FACEOFF_BUZZ'
-            ) {
-              tts.speakSequence(parts, { isMuted: sound.muted });
+          if (state.phase === 'FACEOFF_BUZZ') {
+            if (isHostSpeechActive()) {
+              let doneEmitted = false;
+              const emitFaceoffDone = () => {
+                if (doneEmitted) return;
+                doneEmitted = true;
+                clearFaceoffSpeechSafetyTimer();
+                if (
+                  !IS_SPECTATOR_TV &&
+                  currentState?.phase === 'FACEOFF_BUZZ' &&
+                  currentState?.steal?.awaitingSpeech
+                ) {
+                  socket.emit('host:faceoffSpeechDone');
+                }
+              };
+              faceoffSpeechSafetyTimer = setTimeout(emitFaceoffDone, 26000);
+              setTimeout(() => {
+                if (currentState?.phase === 'FACEOFF_BUZZ' && isHostSpeechActive()) {
+                  tts.speakSequence(parts, {
+                    isMuted: sound.muted,
+                    onEnd: emitFaceoffDone,
+                  });
+                } else {
+                  emitFaceoffDone();
+                }
+              }, 200);
+            } else if (!IS_SPECTATOR_TV && state.steal?.awaitingSpeech) {
+              socket.emit('host:faceoffSpeechDone');
             }
-          }, 250);
+          } else {
+            setTimeout(() => {
+              if (currentState?.phase === 'ANSWERING') {
+                tts.speakSequence(parts, { isMuted: sound.muted });
+              }
+            }, 250);
+          }
         }
       }
     } else if (state.phase === 'GAME_OVER') {
       sound.playFanfare();
+      sound.playEventMusic('board_cleared');
+      gameOverOutroTimer = setTimeout(() => {
+        if (currentState?.phase === 'GAME_OVER') {
+          sound.playEventMusic('game_over');
+        }
+      }, 11500);
       startConfetti(el('confettiCanvas'));
       if (state.quip?.text) {
         if (tts.enabled && !sound.muted) {
@@ -3052,7 +3376,12 @@ function render(state) {
 }
 
 socket.on('connect', () => {
-  socket.emit('host:join');
+  if (IS_SPECTATOR_TV) {
+    socket.emit('tv:join');
+  } else {
+    socket.emit('host:join');
+    syncHostTtsActive();
+  }
 });
 
 socket.on('host:state', (state) => {

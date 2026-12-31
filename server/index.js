@@ -68,6 +68,10 @@ function createAppServer(options = {}) {
   }
 
   app.use(express.static(PUBLIC_DIR));
+  const MUSIC_DIR = path.join(__dirname, '..', 'music');
+  if (fs.existsSync(MUSIC_DIR)) {
+    app.use('/music', express.static(MUSIC_DIR));
+  }
 
   app.get(['/', '/play'], (_req, res) => {
     res.sendFile(path.join(PUBLIC_DIR, 'play.html'));
@@ -236,6 +240,38 @@ function createAppServer(options = {}) {
     } catch {
       res.status(500).json({ error: 'Syntéza řeči selhala.' });
     }
+  });
+
+  app.get('/api/audio-manifest', (_req, res) => {
+    const audioDir = path.join(__dirname, '..', 'public', 'audio');
+    const files = {};
+    const music = {};
+    try {
+      if (fs.existsSync(audioDir)) {
+        const entries = fs.readdirSync(audioDir, { withFileTypes: true });
+        for (const entry of entries) {
+          if (!entry.isFile()) continue;
+          const ext = path.extname(entry.name).toLowerCase();
+          if (!['.mp3', '.wav', '.ogg', '.m4a', '.webm'].includes(ext)) continue;
+          const base = path.basename(entry.name, ext).toLowerCase();
+          if (base && !files[base]) {
+            files[base] = `/audio/${encodeURIComponent(entry.name)}`;
+          }
+        }
+      }
+      if (fs.existsSync(MUSIC_DIR)) {
+        const entries = fs.readdirSync(MUSIC_DIR, { withFileTypes: true });
+        for (const entry of entries) {
+          if (!entry.isFile()) continue;
+          const ext = path.extname(entry.name).toLowerCase();
+          if (!['.mp3', '.wav', '.ogg', '.m4a', '.webm'].includes(ext)) continue;
+          music[entry.name] = `/music/${encodeURIComponent(entry.name)}`;
+        }
+      }
+    } catch {
+      // Non-fatal: return empty manifest
+    }
+    res.json({ ok: true, files, music });
   });
 
   const TIMED_PHASES = new Set([
@@ -464,7 +500,9 @@ function createAppServer(options = {}) {
   }
 
   function broadcastState() {
-    io.to('host').emit('host:state', engine.getHostState());
+    const hostState = engine.getHostState();
+    io.to('host').emit('host:state', hostState);
+    io.to('tv').emit('host:state', hostState);
     const hostConnected = isHostConnected();
     for (const player of engine.players.values()) {
       if (player.connected && player.socketId) {
@@ -482,6 +520,14 @@ function createAppServer(options = {}) {
     socket.on('host:join', (ack) => {
       socket.data.role = 'host';
       socket.join('host');
+      const state = engine.getHostState();
+      socket.emit('host:state', state);
+      if (typeof ack === 'function') ack({ ok: true, state });
+    });
+
+    socket.on('tv:join', (ack) => {
+      socket.data.role = 'tv';
+      socket.join('tv');
       const state = engine.getHostState();
       socket.emit('host:state', state);
       if (typeof ack === 'function') ack({ ok: true, state });
@@ -562,6 +608,27 @@ function createAppServer(options = {}) {
         else schedulePhaseTimer();
       }
       broadcastState();
+      if (typeof ack === 'function') ack(res);
+    });
+
+    socket.on('host:setTtsActive', ({ active } = {}, ack) => {
+      if (socket.data.role !== 'host') return;
+      const wasWaiting = Boolean(engine.steal?.awaitingSpeech);
+      engine.setHostTtsActive(Boolean(active));
+      if (wasWaiting && !engine.steal?.awaitingSpeech) {
+        schedulePhaseTimer();
+        broadcastState();
+      }
+      if (typeof ack === 'function') ack({ ok: true });
+    });
+
+    socket.on('host:faceoffSpeechDone', (_payload, ack) => {
+      if (socket.data.role !== 'host') return;
+      const res = engine.releaseFaceoffBuzzAfterSpeech();
+      if (res.ok) {
+        schedulePhaseTimer();
+        broadcastState();
+      }
       if (typeof ack === 'function') ack(res);
     });
 
@@ -1219,6 +1286,13 @@ function createAppServer(options = {}) {
       if (socket.data.role === 'player' && socket.data.playerId) {
         engine.disconnectSocket(socket.id);
         broadcastState();
+      } else if (socket.data.role === 'host' && !isHostConnected()) {
+        const wasWaiting = Boolean(engine.steal?.awaitingSpeech);
+        engine.setHostTtsActive(false);
+        if (wasWaiting && engine.phase === PHASES.FACEOFF_BUZZ) {
+          schedulePhaseTimer();
+          broadcastState();
+        }
       }
     });
   });

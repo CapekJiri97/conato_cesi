@@ -243,6 +243,7 @@ class GameEngine {
       maxSubRounds: MAX_SUB_ROUNDS,
       teamCount: 2,
       noRepeat: true,
+      playedOnly: false,
       familyOnly: false,
       testMode: false,
       selectedTags: [], // [] = all topics
@@ -332,8 +333,37 @@ class GameEngine {
     // Official "Krádež" (steal) mode state
     this.steal = null;
     this.stealCaptainOffsets = { 'team-blue': 0, 'team-red': 0 };
+    this.hostTtsActive = false;
     this.buzzDelayMsOverride =
       typeof options.buzzDelayMs === 'number' ? Math.max(0, options.buzzDelayMs) : null;
+  }
+
+  setHostTtsActive(active) {
+    this.hostTtsActive = Boolean(active);
+    if (!this.hostTtsActive && this.phase === PHASES.FACEOFF_BUZZ && this.steal?.awaitingSpeech) {
+      this.releaseFaceoffBuzzAfterSpeech();
+    }
+  }
+
+  getFaceoffAnswerSeconds() {
+    return Math.max(10, (Number(this.settings.answerSeconds) || 30) - 5);
+  }
+
+  releaseFaceoffBuzzAfterSpeech() {
+    if (this.phase !== PHASES.FACEOFF_BUZZ || !this.steal || !this.steal.awaitingSpeech) {
+      return { ok: false };
+    }
+    this.steal.awaitingSpeech = false;
+    if (this.paused) {
+      this.steal.pausedBuzzRemainingMs = this.steal.buzzDelayMs;
+      this.pausedRemainingMs = this.steal.buzzDelayMs + 20 * 1000;
+      this.steal.buzzReadyAt = null;
+    } else {
+      const nowMs = Date.now();
+      this.steal.buzzReadyAt = nowMs + this.steal.buzzDelayMs;
+      this.timerEndsAt = this.steal.buzzReadyAt + 20 * 1000;
+    }
+    return { ok: true };
   }
 
   isTeamBasedMode() {
@@ -394,6 +424,9 @@ class GameEngine {
     if (Array.isArray(this.settings.selectedSources) && this.settings.selectedSources.length > 0) {
       const selectedSrc = new Set(this.settings.selectedSources);
       pool = pool.filter((q) => selectedSrc.has(getQuestionSourceTag(q)));
+    }
+    if (this.settings.playedOnly && packOverride === undefined) {
+      pool = pool.filter((q) => this.playedQuestionIds.has(q.id));
     }
     return pool;
   }
@@ -635,6 +668,7 @@ class GameEngine {
         ...def,
         score: state ? state.score : 0,
         streak: state ? state.streak : 0,
+        coldStreak: state ? state.coldStreak || 0 : 0,
         jokerAvailable: state ? state.jokerAvailable : true,
         shieldAvailable: state ? state.shieldAvailable : true,
         hintAvailable: state ? state.hintAvailable : true,
@@ -965,6 +999,7 @@ class GameEngine {
     }
     if (patch.noRepeat !== undefined) {
       this.settings.noRepeat = Boolean(patch.noRepeat);
+      if (this.settings.noRepeat) this.settings.playedOnly = false;
     }
     if (patch.familyOnly !== undefined) {
       this.settings.familyOnly = Boolean(patch.familyOnly);
@@ -1031,11 +1066,24 @@ class GameEngine {
       const wasTest = Boolean(this.settings.testMode);
       this.settings.testMode = nextTest;
       if (nextTest && !wasTest) {
+        this.settings.playedOnly = false;
         this._roundsBeforeTestMode = this.settings.totalRounds;
         this.settings.totalRounds = TEST_QUESTIONS.length;
       } else if (!nextTest && wasTest && patch.totalRounds === undefined) {
         const restore = this._roundsBeforeTestMode || Math.min(10, this.allQuestions.length);
         this.settings.totalRounds = restore;
+      }
+    }
+    if (patch.playedOnly !== undefined) {
+      this.settings.playedOnly = Boolean(patch.playedOnly);
+      if (this.settings.playedOnly) {
+        this.settings.noRepeat = false;
+        if (this.settings.testMode) {
+          this.settings.testMode = false;
+          if (patch.totalRounds === undefined && this._roundsBeforeTestMode) {
+            this.settings.totalRounds = this._roundsBeforeTestMode;
+          }
+        }
       }
     }
 
@@ -1756,9 +1804,6 @@ class GameEngine {
     if (!this.settings.powerUpsEnabled) {
       return { ok: false, error: 'Bonusy jsou v této hře vypnuté.' };
     }
-    if (this.getCurrentRoundMultiplier() > 1) {
-      return { ok: false, error: 'V kole s násobičem (2×/3×) nelze použít Žolíka ×2.' };
-    }
     if (this.phase !== PHASES.ANSWERING && this.phase !== PHASES.TEAM_VOTING) {
       return { ok: false, error: 'Žolíka lze aktivovat jen před vyhodnocením.' };
     }
@@ -2369,7 +2414,7 @@ class GameEngine {
         item.streakBonus = item.streak >= STREAK_BONUS_INTERVAL ? STREAK_BONUS_POINTS : 0;
         const shieldSaves = k > 1 && item.shieldUsed;
         const effectiveBase = shieldSaves ? basePts : ptsEach;
-        const totalMult = finalMultiplier > 1 ? finalMultiplier : item.jokerUsed ? 2 : 1;
+        const totalMult = finalMultiplier + (item.jokerUsed ? 1 : 0);
         item.basePoints = effectiveBase;
         item.points = effectiveBase * totalMult + item.streakBonus;
         item.previewTotalScore = item.committedScore + item.points;
@@ -2571,8 +2616,13 @@ class GameEngine {
     const buzzDelayMs =
       this.buzzDelayMsOverride !== null
         ? this.buzzDelayMsOverride
-        : Math.round(1500 + this.rng() * 1300);
+        : Math.round(3200 + this.rng() * 2800);
+    const holdForSpeech = Boolean(this.hostTtsActive && this.buzzDelayMsOverride === null);
+    const speechCapMs = 35000;
     const nowMs = Date.now();
+    const initialReadyAt = holdForSpeech
+      ? nowMs + speechCapMs + buzzDelayMs
+      : nowMs + buzzDelayMs;
 
     this.steal = {
       roundBank: 0,
@@ -2582,8 +2632,9 @@ class GameEngine {
         'team-blue': blueCap ? blueCap.id : null,
         'team-red': redCap ? redCap.id : null,
       },
+      awaitingSpeech: holdForSpeech,
       buzzDelayMs,
-      buzzReadyAt: nowMs + buzzDelayMs,
+      buzzReadyAt: initialReadyAt,
       pausedBuzzRemainingMs: 0,
       firstBuzzerTeamId: null,
       secondTeamId: null,
@@ -2613,7 +2664,7 @@ class GameEngine {
     };
 
     this.timerDurationSec = 20;
-    this.timerEndsAt = nowMs + buzzDelayMs + 20 * 1000;
+    this.timerEndsAt = initialReadyAt + 20 * 1000;
     this.refreshQuip();
   }
 
@@ -2632,6 +2683,9 @@ class GameEngine {
     }
     if (this.paused) {
       return { ok: false, error: 'Hra je pozastavená hostem.' };
+    }
+    if (this.steal.awaitingSpeech) {
+      return { ok: false, error: 'Počkej, až Tomi Paci dočte otázku!' };
     }
     this.ensureStealActivePlayers();
     const player = this.players.get(playerId);
@@ -2690,8 +2744,9 @@ class GameEngine {
     }
 
     this.phase = PHASES.FACEOFF_ANSWER;
-    this.timerDurationSec = this.settings.answerSeconds;
-    this.timerEndsAt = Date.now() + this.settings.answerSeconds * 1000;
+    const faceoffSec = this.getFaceoffAnswerSeconds();
+    this.timerDurationSec = faceoffSec;
+    this.timerEndsAt = Date.now() + faceoffSec * 1000;
     return isFalseStart
       ? { ok: true, falseStart: true, teamId: firstTeamId, offenderTeamId: player.teamId }
       : { ok: true, falseStart: false, reactionMs, teamId: firstTeamId, playerName: player.name };
@@ -2724,8 +2779,9 @@ class GameEngine {
     });
 
     this.phase = PHASES.FACEOFF_ANSWER;
-    this.timerDurationSec = this.settings.answerSeconds;
-    this.timerEndsAt = Date.now() + this.settings.answerSeconds * 1000;
+    const faceoffSec = this.getFaceoffAnswerSeconds();
+    this.timerDurationSec = faceoffSec;
+    this.timerEndsAt = Date.now() + faceoffSec * 1000;
     return { ok: true, teamId: firstTeamId };
   }
 
@@ -2812,6 +2868,9 @@ class GameEngine {
     if (this.paused) {
       return { ok: false, error: 'Hra je pozastavená hostem.' };
     }
+    if (this.steal.awaitingSpeech) {
+      return { ok: false, error: 'Počkej, až Tomi Paci dočte otázku!' };
+    }
     this.ensureStealActivePlayers();
     const player = this.players.get(playerId);
     if (!player || !player.connected) {
@@ -2885,6 +2944,9 @@ class GameEngine {
     }
     if (this.paused) {
       return { ok: false, error: 'Hra je pozastavená hostem.' };
+    }
+    if (this.steal.awaitingSpeech) {
+      return { ok: false, error: 'Počkej, až Tomi Paci dočte otázku!' };
     }
     this.ensureStealActivePlayers();
     const player = this.players.get(playerId);
@@ -3244,8 +3306,9 @@ class GameEngine {
             this.steal.activeTeamId = this.steal.secondTeamId;
             this.ensureStealActivePlayers();
             this.steal.activePlayerId = this.steal.captains[this.steal.secondTeamId];
-            this.timerDurationSec = this.settings.answerSeconds;
-            this.timerEndsAt = Date.now() + this.settings.answerSeconds * 1000;
+            const faceoffSec = this.getFaceoffAnswerSeconds();
+            this.timerDurationSec = faceoffSec;
+            this.timerEndsAt = Date.now() + faceoffSec * 1000;
             this.recordStealAction({
               type: 'hit',
               teamId: pg.teamId,
@@ -3317,14 +3380,22 @@ class GameEngine {
           : isAlreadyRevealed
             ? 'už bylo odhaleno'
             : missReason || 'mimo tabuli';
+        const shortReason = pg.isTimeout
+          ? 'vypršel čas'
+          : isAlreadyRevealed
+            ? 'už bylo odhaleno'
+            : aiReason
+              ? 'mimo tabuli'
+              : missReason || 'mimo tabuli';
 
         if (stage === 'first_answer') {
           this.steal.faceoffStage = 'second_after_miss';
           this.steal.activeTeamId = this.steal.secondTeamId;
           this.ensureStealActivePlayers();
           this.steal.activePlayerId = this.steal.captains[this.steal.secondTeamId];
-          this.timerDurationSec = this.settings.answerSeconds;
-          this.timerEndsAt = Date.now() + this.settings.answerSeconds * 1000;
+          const faceoffSec = this.getFaceoffAnswerSeconds();
+          this.timerDurationSec = faceoffSec;
+          this.timerEndsAt = Date.now() + faceoffSec * 1000;
           this.recordStealAction({
             type: pg.isTimeout ? 'timeout' : 'miss',
             teamId: pg.teamId,
@@ -3334,7 +3405,7 @@ class GameEngine {
             missReason: reasonText,
             text: pg.isTimeout
               ? `${pg.label} (${teamName}) nestihl(a) odpovědět. Šanci má soupeř — stačí jakákoliv trefa!`
-              : `${pg.label} (${teamName}): „${pg.rawText}“ — ${reasonText}. Šanci má soupeř!`,
+              : `${pg.label} (${teamName}): „${pg.rawText}“ — ${shortReason}. Šanci má soupeř!`,
             canOverride: overrideEligible,
           });
         } else if (stage === 'second_rebuttal') {
@@ -3350,7 +3421,7 @@ class GameEngine {
             missReason: reasonText,
             text: pg.isTimeout
               ? `${pg.label} (${teamName}) nestihl(a) odpovědět — rozstřel vyhrávají ${winnerDef?.name}!`
-              : `${pg.label} (${teamName}): „${pg.rawText}“ — ${reasonText}. Rozstřel vyhrávají ${winnerDef?.name}!`,
+              : `${pg.label} (${teamName}): „${pg.rawText}“ — ${shortReason}. Rozstřel vyhrávají ${winnerDef?.name}!`,
             canOverride: overrideEligible,
           });
           this.enterPlayOrPass();
@@ -3366,8 +3437,9 @@ class GameEngine {
           this.steal.activeTeamId = nextTeamId;
           this.ensureStealActivePlayers();
           this.steal.activePlayerId = this.steal.captains[nextTeamId];
-          this.timerDurationSec = this.settings.answerSeconds;
-          this.timerEndsAt = Date.now() + this.settings.answerSeconds * 1000;
+          const faceoffSec = this.getFaceoffAnswerSeconds();
+          this.timerDurationSec = faceoffSec;
+          this.timerEndsAt = Date.now() + faceoffSec * 1000;
           this.recordStealAction({
             type: pg.isTimeout ? 'timeout' : 'miss',
             teamId: pg.teamId,
@@ -3377,7 +3449,7 @@ class GameEngine {
             missReason: reasonText,
             text: pg.isTimeout
               ? `${pg.label} (${teamName}) nestihl(a) — náhlá smrt pokračuje (${nextDef?.name})!`
-              : `${pg.label} (${teamName}): „${pg.rawText}“ — ${reasonText}. Náhlá smrt: hrají ${nextDef?.name}!`,
+              : `${pg.label} (${teamName}): „${pg.rawText}“ — ${shortReason}. Náhlá smrt: hrají ${nextDef?.name}!`,
             canOverride: overrideEligible,
           });
         }
@@ -3420,6 +3492,13 @@ class GameEngine {
           : isAlreadyRevealed
             ? 'už bylo odhaleno'
             : missReason || 'mimo tabuli';
+        const shortReason = pg.isTimeout
+          ? 'vypršel čas'
+          : isAlreadyRevealed
+            ? 'už bylo odhaleno'
+            : aiReason
+              ? 'mimo tabuli'
+              : missReason || 'mimo tabuli';
 
         if (this.steal.strikes >= this.steal.maxStrikes) {
           const stealDef = this.getTeamDef(this.steal.stealingTeamId);
@@ -3444,7 +3523,7 @@ class GameEngine {
             playerName: pg.label,
             rawText: pg.rawText,
             missReason: reasonText,
-            text: `${'❌'.repeat(this.steal.strikes)} Křížek ${this.steal.strikes}/${this.steal.maxStrikes} (${pg.label}: ${pg.rawText ? `„${pg.rawText}“` : 'čas'} — ${reasonText})`,
+            text: `${'❌'.repeat(this.steal.strikes)} Křížek ${this.steal.strikes}/${this.steal.maxStrikes} (${pg.label}: ${pg.rawText ? `„${pg.rawText}“` : 'čas'} — ${shortReason})`,
             canOverride: overrideEligible,
           });
           this.steal.turnCursor[this.steal.playingTeamId] += 1;
@@ -3484,6 +3563,13 @@ class GameEngine {
           : isAlreadyRevealed
             ? 'už bylo odhaleno'
             : missReason || 'mimo tabuli';
+        const shortReason = pg.isTimeout
+          ? 'vypršel čas'
+          : isAlreadyRevealed
+            ? 'už bylo odhaleno'
+            : aiReason
+              ? 'mimo tabuli'
+              : missReason || 'mimo tabuli';
         this.recordStealAction({
           type: 'steal_miss',
           teamId: pg.teamId,
@@ -3491,7 +3577,7 @@ class GameEngine {
           playerName: pg.label,
           rawText: pg.rawText,
           missReason: reasonText,
-          text: `🛡️ KRÁDEŽ NEVYŠLA (${pg.label}: ${pg.rawText ? `„${pg.rawText}“` : 'čas'} — ${reasonText}). ${playDef?.name} si nechávají bank ${this.steal.roundBank} b.!`,
+          text: `🛡️ KRÁDEŽ NEVYŠLA (${pg.label}: ${pg.rawText ? `„${pg.rawText}“` : 'čas'} — ${shortReason}). ${playDef?.name} si nechávají bank ${this.steal.roundBank} b.!`,
           canOverride: overrideEligible,
         });
         this.finishStealRound(this.steal.playingTeamId, 'steal_failed');
@@ -3925,9 +4011,10 @@ class GameEngine {
       },
       firstBuzzerTeamId: s.firstBuzzerTeamId,
       secondTeamId: s.secondTeamId,
+      awaitingSpeech: Boolean(s.awaitingSpeech),
       buzzDelayMs: s.buzzDelayMs || 0,
       buzzReadyAt: s.buzzReadyAt || null,
-      buzzReady: !s.buzzReadyAt || Date.now() >= s.buzzReadyAt,
+      buzzReady: !s.awaitingSpeech && (!s.buzzReadyAt || Date.now() >= s.buzzReadyAt),
       serverNow: Date.now(),
       activeTeamId: s.activeTeamId,
       activeTeamName: activeDef ? activeDef.name : null,
@@ -4660,6 +4747,7 @@ class GameEngine {
       teamId: p.teamId,
       score: p.score,
       streak: p.streak,
+      coldStreak: p.coldStreak || 0,
       jokerAvailable: p.jokerAvailable,
       jokerActive: this.activeJokers.has(p.id),
       shieldAvailable: p.shieldAvailable,
@@ -4918,7 +5006,9 @@ class GameEngine {
       this.isTeamBasedMode()
         ? Boolean(this.teamState.get(player.teamId)?.hintAvailable)
         : Boolean(player.hintAvailable);
-    const myHint = this.activeHints.get(myActorId) || null;
+    const rawHint = this.activeHints.get(myActorId) || null;
+    const myHint =
+      rawHint && !this.revealedIndices.has(rawHint.answerIndex) ? rawHint : null;
     const committedScore = myActorEntry ? myActorEntry.score : player.score;
     const committedStreak = this.getActorStreak(
       myActorId,

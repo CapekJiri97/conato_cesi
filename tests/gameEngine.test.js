@@ -868,18 +868,96 @@ test('powerUpsEnabled, singlePowerUpPerTurn, endgame multipliers (no Joker stack
   assert.equal(engine.toggleShield(p1.id).ok, false);
   assert.equal(engine.useHint(p1.id).ok, false);
 
-  // Re-enable power-ups in lobby: Q1 is penultimate (2x), so Joker MUST be blocked; Shield still allowed; singlePowerUp blocks Hint after Shield
+  // Re-enable power-ups in lobby: Q1 is penultimate (2x); Joker stacks additively (2x + Joker = 3x)
+  // singlePowerUpPerTurn blocks Hint after Shield on p1, while p2 uses Joker in 2x round -> 3x
   engine.resetToLobby();
   engine.updateSettings({ powerUpsEnabled: true });
   engine.startGame();
   assert.equal(engine.getHostState().round.multiplier, 2);
-  assert.equal(engine.toggleJoker(p1.id).ok, false);
   assert.equal(engine.toggleShield(p1.id).ok, true);
   assert.equal(engine.useHint(p1.id).ok, false);
+  assert.equal(engine.toggleJoker(p1.id).ok, false); // singlePowerUpPerTurn blocks 2nd bonus on p1
+  assert.equal(engine.toggleJoker(p2.id).ok, true); // p2 uses Joker in 2x round -> additive 3x!
 
-  // Q1 Sníh (52) * 2x = 104 (no Joker stacking)
+  // p1 hits Sníh (52) * 2x (collision avoided since p2 hits Mléko) = 104
+  // p2 hits Mléko (14) * 3x (2x round + Joker +1x) = 42
   engine.submitAnswer(p1.id, 'sníh');
+  engine.submitAnswer(p2.id, 'mléko');
   engine.finishAnswering();
   const p1Eval = engine.getHostState().evaluation.items.find((i) => i.actorId === p1.id);
+  const p2Eval = engine.getHostState().evaluation.items.find((i) => i.actorId === p2.id);
   assert.equal(p1Eval.points, 104);
+  assert.equal(p2Eval.points, 42);
+});
+
+test('myHint is hidden from player state once hinted answer is revealed', () => {
+  const engine = new GameEngine(sampleQuestions, { shuffle: false });
+  const p1 = engine.joinPlayer({ name: 'Eva', socketId: 's1' }).player;
+  const p2 = engine.joinPlayer({ name: 'Jan', socketId: 's2' }).player;
+  engine.updateSettings({ totalRounds: 1, noRepeat: false });
+  engine.startGame();
+
+  const hintRes = engine.useHint(p1.id);
+  assert.equal(hintRes.ok, true);
+  assert.ok(engine.getPlayerState(p1.id).player.myHint);
+
+  // Even if another player guesses the hinted answer, once committed in next sub-round myHint is hidden
+  const hintedAnswer = sampleQuestions[0].answers[hintRes.hint.answerIndex].text;
+  engine.submitAnswer(p1.id, 'blbost');
+  engine.submitAnswer(p2.id, hintedAnswer);
+  engine.finishAnswering();
+  engine.advanceFromEvaluation();
+  assert.equal(engine.phase, PHASES.ANSWERING);
+  assert.equal(engine.getPlayerState(p1.id).player.myHint, null);
+});
+
+test('playedOnly filters exclusively to already played questions and toggles mutually with noRepeat/testMode', () => {
+  const qs = [
+    ...sampleQuestions,
+    {
+      id: 3,
+      question: 'Co má křídla?',
+      respondents: 100,
+      answers: [
+        { text: 'Pták', points: 60, aliases: ['ptak'] },
+        { text: 'Letadlo', points: 40, aliases: ['letadlo'] },
+      ],
+    },
+  ];
+  const engine = new GameEngine(qs, { shuffle: false });
+  engine.joinPlayer({ name: 'Eva', socketId: 's1' });
+
+  // Initially no played questions -> enabling playedOnly yields 0 available and blocks startGame
+  assert.equal(engine.updateSettings({ noRepeat: true, playedOnly: true }).ok, true);
+  assert.equal(engine.settings.playedOnly, true);
+  assert.equal(engine.settings.noRepeat, false);
+  assert.equal(engine.settings.testMode, false);
+  assert.equal(engine.getFilteredQuestions().length, 0);
+  assert.equal(engine.startGame().ok, false);
+
+  // Toggling noRepeat back on disables playedOnly
+  engine.updateSettings({ noRepeat: true });
+  assert.equal(engine.settings.noRepeat, true);
+  assert.equal(engine.settings.playedOnly, false);
+
+  // Mark 2 of 3 questions as played
+  engine.playedQuestionIds.add(1);
+  engine.playedQuestionIds.add(3);
+
+  // Turning testMode on clears playedOnly
+  engine.updateSettings({ playedOnly: true });
+  assert.equal(engine.settings.playedOnly, true);
+  engine.updateSettings({ testMode: true });
+  assert.equal(engine.settings.testMode, true);
+  assert.equal(engine.settings.playedOnly, false);
+
+  // Turning playedOnly on clears testMode and restricts pool strictly to played IDs
+  engine.updateSettings({ playedOnly: true, totalRounds: 2 });
+  assert.equal(engine.settings.testMode, false);
+  assert.equal(engine.settings.noRepeat, false);
+  assert.equal(engine.settings.playedOnly, true);
+  const filteredIds = engine.getFilteredQuestions().map((q) => q.id).sort((a, b) => a - b);
+  assert.deepEqual(filteredIds, [1, 3]);
+  assert.equal(engine.startGame().ok, true);
+  assert.deepEqual(engine.gameQuestions.map((q) => q.id).sort((a, b) => a - b), [1, 3]);
 });

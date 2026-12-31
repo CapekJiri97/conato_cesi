@@ -22,6 +22,7 @@ class CzechTTS {
     this.piperAvailable = false;
     this.voice = null;
     this.speaking = false;
+    this.onSpeakingChange = null;
     this.fallbackTimer = null;
     this.audioCtx = null;
     this.activeSource = null;
@@ -109,6 +110,19 @@ class CzechTTS {
     return this.audioCtx;
   }
 
+  setSpeakingState(value) {
+    const next = Boolean(value);
+    if (this.speaking === next) return;
+    this.speaking = next;
+    if (typeof this.onSpeakingChange === 'function') {
+      try {
+        this.onSpeakingChange(next);
+      } catch {
+        // ignore callback errors
+      }
+    }
+  }
+
   stop() {
     this.sequenceId += 1;
     if (this.fallbackTimer) {
@@ -132,7 +146,7 @@ class CzechTTS {
       }
       this.activeSource = null;
     }
-    this.speaking = false;
+    this.setSpeakingState(false);
     if (this.isWebSpeechSupported()) {
       try {
         window.speechSynthesis.cancel();
@@ -156,7 +170,7 @@ class CzechTTS {
           this.fallbackTimer = null;
         }
         if (src && this.activeSource === src) this.activeSource = null;
-        this.speaking = false;
+        this.setSpeakingState(false);
         if (typeof onEnd === 'function') onEnd();
         resolve();
       };
@@ -217,7 +231,7 @@ class CzechTTS {
         this.activeSource = src;
         src.onended = finish;
 
-        this.speaking = true;
+        this.setSpeakingState(true);
         if (typeof onStart === 'function') onStart();
         src.start(0);
 
@@ -251,7 +265,7 @@ class CzechTTS {
           clearTimeout(this.fallbackTimer);
           this.fallbackTimer = null;
         }
-        this.speaking = false;
+        this.setSpeakingState(false);
         if (expectedSeq === this.sequenceId && typeof onEnd === 'function') {
           onEnd();
         }
@@ -275,7 +289,7 @@ class CzechTTS {
             clearTimeout(startWatchdog);
             startWatchdog = null;
           }
-          this.speaking = true;
+          this.setSpeakingState(true);
           if (typeof onStart === 'function') onStart();
           const estMs = Math.min(40000, Math.max(6000, text.length * 160));
           this.fallbackTimer = setTimeout(() => done(true), estMs);

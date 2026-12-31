@@ -282,6 +282,30 @@ test('Traffic-light buzzer: red wait, false start gives opponent first turn, gre
   assert.equal(okRes.teamId, 'team-red');
   assert.equal(e2.steal.lastAction.type, 'buzz');
   assert.match(e2.steal.lastAction.text, /240 ms/);
+
+  // Faceoff answer timer is 5s shorter than normal answerSeconds (30->25, 20->15)
+  assert.equal(e2.timerDurationSec, 25);
+  const eShort = new GameEngine(sampleQuestions, { shuffle: false, buzzDelayMs: 0 });
+  const ps = setupTwoTeams(eShort);
+  eShort.updateSettings({ answerSeconds: 20 });
+  eShort.startGame();
+  eShort.buzzFaceoff(ps.b1.id);
+  assert.equal(eShort.timerDurationSec, 15);
+
+  // Default random buzzDelayMs is longer (3.2s..6.0s) and awaitingSpeech holds buzzer until host finishes reading
+  const eSpeech = new GameEngine(sampleQuestions, { shuffle: false, rng: () => 0.5 });
+  const psp = setupTwoTeams(eSpeech);
+  eSpeech.setHostTtsActive(true);
+  eSpeech.startGame();
+  assert.ok(eSpeech.steal.buzzDelayMs >= 3200 && eSpeech.steal.buzzDelayMs <= 6000);
+  assert.equal(eSpeech.steal.awaitingSpeech, true);
+  assert.equal(eSpeech.getHostState().steal.buzzReady, false);
+  const blockedBuzz = eSpeech.buzzFaceoff(psp.b1.id, { now: Date.now() });
+  assert.equal(blockedBuzz.ok, false);
+  assert.equal(eSpeech.releaseFaceoffBuzzAfterSpeech().ok, true);
+  assert.equal(eSpeech.steal.awaitingSpeech, false);
+  assert.ok(eSpeech.steal.buzzReadyAt >= Date.now() + eSpeech.steal.buzzDelayMs - 50);
+  assert.equal(eSpeech.getHostState().steal.buzzReady, false);
 });
 
 test('All 600 questions have spoiler-free answerHint and Krádež exposes answerHint with ~50% quip frequency', () => {

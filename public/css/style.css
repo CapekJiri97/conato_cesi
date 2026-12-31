@@ -897,16 +897,16 @@ input[type="range"] {
 
 .question-card {
   text-align: center;
-  padding: 20px 24px;
-  margin-bottom: 14px;
+  padding: 12px 18px;
+  margin-bottom: 10px;
   border-color: var(--border-bright);
 }
 
 .question-text {
-  margin: 6px 0 14px;
-  font-size: clamp(1.45rem, 2.8vw, 2.2rem);
-  font-weight: 900;
-  line-height: 1.25;
+  margin: 4px 0 8px;
+  font-size: clamp(1.1rem, 1.75vw, 1.65rem);
+  font-weight: 800;
+  line-height: 1.22;
 }
 
 .timer-wrap {
@@ -1771,12 +1771,12 @@ input[type="range"] {
 .result-detail {
   font-size: 0.84rem;
   color: #e2e8f0;
-  line-height: 1.3;
-  margin-top: 2px;
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
+  line-height: 1.38;
+  margin-top: 3px;
+  display: block;
+  overflow: visible;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 
 .result-badges {
@@ -2274,15 +2274,19 @@ input[type="range"] {
   }
 
   body.host-page .question-card {
-    padding: 12px 22px;
-    margin-bottom: 10px;
+    padding: 8px 18px;
+    margin-bottom: 8px;
     flex-shrink: 0;
   }
 
   body.host-page .question-text {
-    font-size: clamp(2.15rem, 3.7vw, 3.6rem);
-    margin: 4px 0 10px;
-    line-height: 1.1;
+    font-size: clamp(1.15rem, 1.85vw, 1.75rem);
+    margin: 2px 0 6px;
+    line-height: 1.2;
+  }
+
+  body.host-page #questionHint {
+    display: none !important;
   }
 
   body.host-page .matonoha-card {
@@ -2322,9 +2326,9 @@ input[type="range"] {
   }
 
   body.host-page .tile-points {
-    font-size: clamp(1.7rem, 2.8vw, 2.7rem);
-    min-width: 74px;
-    padding: 4px 12px;
+    font-size: clamp(1.3rem, 2.05vw, 2rem);
+    min-width: 66px;
+    padding: 2px 10px;
   }
 
   body.host-page .tile-slot-num {
@@ -2960,7 +2964,7 @@ input[type="range"] {
   display: flex;
   flex-direction: column;
   align-items: stretch;
-  gap: 14px;
+  gap: 10px;
   width: min(980px, 94vw);
   max-height: calc(100vh - 28px);
   overflow-y: auto;
@@ -3697,7 +3701,7 @@ input[type="range"] {
   }
 
   body.host-page #gameView[data-phase="EVALUATION"] .question-text {
-    font-size: clamp(1rem, 1.35vw, 1.3rem);
+    font-size: clamp(0.95rem, 1.25vw, 1.2rem);
     margin: 2px 0 0;
     white-space: nowrap;
     overflow: hidden;
@@ -3706,7 +3710,7 @@ input[type="range"] {
 
   body.host-page #gameView[data-phase="ANSWERING"] .question-text,
   body.host-page #gameView[data-phase="TEAM_VOTING"] .question-text {
-    font-size: clamp(1.7rem, 2.9vw, 2.85rem);
+    font-size: clamp(1.15rem, 1.85vw, 1.75rem);
   }
 
   body.host-page .tile-answer {
@@ -3748,23 +3752,38 @@ input[type="range"] {
 
 /* ==================== COMPACT PHONE UI, CONTINUE VOTE & WEIGHTED TEAM VOTE ==================== */
 .compact-meta {
+  display: flex;
   flex-direction: row;
   justify-content: space-between;
   align-items: center;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   gap: 6px;
+  row-gap: 4px;
   margin-bottom: 6px;
 }
 
-#pRoundPill {
-  flex-shrink: 0;
+.round-meta .pill,
+.compact-meta .pill,
+.play-header .pill,
+.play-header .streak-badge,
+.mult-badge,
+#pRoundPill,
+#pRoundMultPill,
+#sRoundPill,
+#sBankPill,
+#sStrikesPill,
+#playerScorePill,
+#playerStreakPill {
   white-space: nowrap;
+  flex-shrink: 0;
 }
 
 #pQuestionSourcePill {
+  display: block;
+  width: 100%;
   min-width: 0;
-  flex: 1 1 auto;
-  text-align: right;
+  text-align: left;
+  margin: -2px 0 6px;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -4485,6 +4504,15 @@ input[type="range"] {
   gap: 6px;
 }
 
+.buzz-btn.is-speech {
+  background: linear-gradient(180deg, #1e293b, #0f172a) !important;
+  border-color: var(--border-bright) !important;
+  box-shadow: none !important;
+  opacity: 0.9;
+  font-size: 1.35rem !important;
+  cursor: not-allowed;
+}
+
 .buzz-btn.is-waiting {
   background: radial-gradient(circle at 35% 30%, #fb7185, #be123c 68%, #7f1d1d) !important;
   border-color: #fda4af !important;
@@ -4577,24 +4605,19 @@ input[type="range"] {
 }
 
 /* ==================== ANSWER FORMAT HINT (NO SPOILER) ==================== */
-.question-hint {
-  display: inline-block;
-  margin: 6px auto 4px;
-  padding: 4px 12px;
-  border: 1.5px solid rgba(34, 211, 238, 0.55);
-  background: rgba(34, 211, 238, 0.1);
-  color: #cffafe;
-  font-size: clamp(0.8rem, 1.15vw, 0.96rem);
-  font-weight: 700;
-  line-height: 1.3;
-  letter-spacing: 0.01em;
-}
-
+.question-hint,
 .play-shell .question-hint {
   display: block;
-  margin: 4px 0 8px;
-  font-size: 0.82rem;
-  text-align: center;
+  margin: 2px 0 8px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #b8c4e0;
+  font-style: italic;
+  font-size: var(--m-text-md, 0.92rem);
+  font-weight: 500;
+  line-height: 1.35;
+  text-align: left;
 }
 
 .question-hint-scale {
@@ -4744,13 +4767,18 @@ input[type="range"] {
 }
 
 .steal-action-title {
-  font-size: clamp(1.4rem, 2.3vw, 2.05rem) !important;
+  font-size: clamp(1.5rem, 2.4vw, 2.2rem) !important;
+  font-weight: 900;
   line-height: 1.2 !important;
 }
 
 .steal-action-sub {
-  font-size: clamp(1.05rem, 1.5vw, 1.3rem) !important;
+  font-size: clamp(1rem, 1.4vw, 1.22rem) !important;
   margin-top: 6px !important;
+}
+
+.steal-action-sub:empty {
+  display: none !important;
 }
 
 .steal-last-action-text {
@@ -4852,32 +4880,186 @@ input[type="range"] {
   color: #e2e8f0;
 }
 
-/* ==================== GEMINI REJECTION 3RD MODAL BOX ==================== */
+/* ==================== GEMINI REJECTION EXPLANATION ==================== */
 .matonoha-gemini-box {
   width: 100%;
-  background: rgba(15, 23, 42, 0.94);
-  border: 2.5px solid #38bdf8;
-  border-radius: 14px;
-  padding: 12px 18px;
-  text-align: left;
-  box-shadow: 0 12px 30px rgba(2, 6, 23, 0.55);
+  background: transparent;
+  border: none;
+  padding: 2px 10px 0;
+  text-align: center;
+  box-shadow: none;
 }
 
 .matonoha-gemini-head {
-  font-size: 0.82rem;
-  font-weight: 900;
-  letter-spacing: 0.06em;
-  color: #38bdf8;
-  margin-bottom: 4px;
+  display: none !important;
 }
 
 .matonoha-gemini-text {
-  font-size: clamp(1rem, 1.4vw, 1.2rem);
-  font-weight: 700;
-  color: #e2e8f0;
-  line-height: 1.35;
+  font-size: clamp(0.96rem, 1.3vw, 1.14rem);
+  font-weight: 500;
+  font-style: italic;
+  color: #b8c4e0;
+  line-height: 1.4;
 }
 
 .spot-gemini-reject {
+  margin-top: 8px;
+  padding: 0 8px;
+}
+
+/* ==================== UNIFIED MOBILE CONTROLLER TYPOGRAPHY & HIERARCHY ==================== */
+.play-shell {
+  --m-text-xl: 1.3rem;
+  --m-text-lg: 1.05rem;
+  --m-text-md: 0.92rem;
+  --m-text-sm: 0.8rem;
+  font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+}
+
+.play-shell .play-question-text,
+.play-shell #resultTitle,
+.play-shell #psRankTitle {
+  font-size: var(--m-text-xl);
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.play-shell .text-input,
+.play-shell .btn-lg,
+.play-shell .play-pass-btn,
+.play-shell .vote-option,
+.play-shell .card-title {
+  font-size: var(--m-text-lg);
+}
+
+.play-shell .helper-note,
+.play-shell .steal-role-card,
+.play-shell .steal-phone-banner,
+.play-shell .submitted-compact,
+.play-shell .play-drawer summary,
+.play-shell .result-detail,
+.play-shell .btn {
+  font-size: var(--m-text-md);
+}
+
+.play-shell .pill,
+.play-shell .source-caption,
+.play-shell .rev-chip,
+.play-shell .compact-history-label,
+.play-shell .btn-sm,
+.play-shell .skip-link-btn,
+.play-shell .pu-state {
+  font-size: var(--m-text-sm);
+}
+
+.play-shell .card-title,
+.play-shell .pill,
+.play-shell .rev-chip,
+.play-shell .compact-history-label,
+.play-shell .joker-btn,
+.play-shell .powerup-btn {
+  font-family: inherit;
+}
+
+.play-shell .timer-num,
+.play-shell #playerScorePill,
+.play-shell .podium-pts {
+  font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace;
+}
+
+.play-shell .helper-note {
+  background: rgba(255, 255, 255, 0.03);
+  border: none;
+  border-left: 3px solid var(--border-bright);
+  color: var(--muted);
+  font-weight: 500;
+  padding: 6px 10px;
+}
+
+/* ==================== LEAD CHANGE CALLOUT ==================== */
+.lead-callout {
   margin-top: 10px;
+  padding: 7px 14px;
+  border-radius: 8px;
+  background: linear-gradient(90deg, rgba(250, 204, 21, 0.22), rgba(245, 158, 11, 0.16));
+  border: 2px solid var(--gold);
+  color: #fef08a;
+  font-weight: 900;
+  font-size: clamp(0.98rem, 1.4vw, 1.2rem);
+  letter-spacing: 0.02em;
+  text-align: center;
+  animation: leadPulse 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.lead-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #b45309, #f59e0b);
+  border: 1.5px solid #fde047;
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+  animation: leadPulse 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes leadPulse {
+  0% { transform: scale(0.86); opacity: 0.5; }
+  65% { transform: scale(1.06); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+/* ==================== SECOND TV / SPECTATOR MODE ==================== */
+.tv-mode-entry {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px dashed rgba(148, 163, 184, 0.28);
+  text-align: center;
+}
+
+.tv-mode-btn {
+  text-decoration: none;
+  justify-content: center;
+}
+
+.tv-mode-hint {
+  margin-top: 6px;
+  font-size: var(--m-text-sm, 0.78rem);
+  color: var(--muted);
+  line-height: 1.3;
+}
+
+body.spectator-tv .lobby-mode-bar,
+body.spectator-tv #lobbySettingsCard,
+body.spectator-tv #pauseBtn,
+body.spectator-tv #resetLobbyBtn,
+body.spectator-tv #spotSkipBtn,
+body.spectator-tv #spotNextBtn,
+body.spectator-tv #evalAutoPauseBtn,
+body.spectator-tv #evalAdvanceBtn,
+body.spectator-tv #autoAdvanceToggleBtn,
+body.spectator-tv #advanceBtn,
+body.spectator-tv #endQuestionBtn,
+body.spectator-tv #replaySpotlightBtn,
+body.spectator-tv #standingsAutoPauseBtn,
+body.spectator-tv #startNextQuestionBtn,
+body.spectator-tv #stealAutoPauseBtn,
+body.spectator-tv #stealAdvanceBtn,
+body.spectator-tv #playAgainBtn,
+body.spectator-tv #skipBanterBtn,
+body.spectator-tv #standingsNextQuipBtn,
+body.spectator-tv #nextQuipBtn,
+body.spectator-tv .kick-btn,
+body.spectator-tv [data-set-king],
+body.spectator-tv [data-move-player],
+body.spectator-tv .matonoha-modal-hint {
+  display: none !important;
+}
+
+body.spectator-tv .lobby-grid {
+  grid-template-columns: minmax(260px, 340px) minmax(0, 1fr);
 }
