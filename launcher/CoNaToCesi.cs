@@ -11,15 +11,21 @@ namespace CoNaToCesiLauncher
 {
     class Program
     {
+        private const string DefaultRepoUrl = "https://github.com/CapekJiri97/conato_cesi";
+        private const string DefaultRepoZipUrl = "https://github.com/CapekJiri97/conato_cesi/archive/refs/heads/main.zip";
+        private const string DefaultTomiPaciZipUrl = "https://github.com/CapekJiri97/conato_cesi/releases/latest/download/tomi-paci-audio.zip";
+        private const string StandardNodeDir = @"C:\Program Files\nodejs";
+
         private static string BaseDir;
-        private static string RepoUrl = "";
-        private static string TomiPaciZipUrl = "";
+        private static string RepoUrl = DefaultRepoUrl;
+        private static string RepoZipUrl = DefaultRepoZipUrl;
+        private static string TomiPaciZipUrl = DefaultTomiPaciZipUrl;
 
         static int Main(string[] args)
         {
             Console.OutputEncoding = Encoding.UTF8;
             Console.InputEncoding = Encoding.UTF8;
-            Console.Title = "Co na to Češi — Spouštěč a instalátor";
+            Console.Title = "Co na to Češi — Samostatný spouštěč a instalátor";
             try
             {
                 ServicePointManager.SecurityProtocol = (SecurityProtocolType)3072 | (SecurityProtocolType)768 | SecurityProtocolType.Tls;
@@ -30,6 +36,7 @@ namespace CoNaToCesiLauncher
             LoadConfig();
 
             bool statusOnly = false;
+            bool fetchGameOnly = false;
             if (args != null)
             {
                 foreach (string a in args)
@@ -37,6 +44,10 @@ namespace CoNaToCesiLauncher
                     if (string.Equals(a, "--status", StringComparison.OrdinalIgnoreCase))
                     {
                         statusOnly = true;
+                    }
+                    else if (string.Equals(a, "--fetch-game", StringComparison.OrdinalIgnoreCase))
+                    {
+                        fetchGameOnly = true;
                     }
                 }
             }
@@ -46,6 +57,13 @@ namespace CoNaToCesiLauncher
                 PrintHeader();
                 PrintStatus();
                 return 0;
+            }
+
+            if (fetchGameOnly)
+            {
+                PrintHeader();
+                bool ok = DownloadGameFromGitHub();
+                return ok ? 0 : 1;
             }
 
             while (true)
@@ -70,19 +88,19 @@ namespace CoNaToCesiLauncher
                         StartGame(true);
                         break;
                     case "3":
-                        DownloadTomiPaci();
+                        DownloadGameFromGitHub();
                         Pause();
                         break;
                     case "4":
-                        DownloadBgeM3();
+                        DownloadTomiPaci();
                         Pause();
                         break;
                     case "5":
-                        InstallAll();
+                        DownloadBgeM3();
                         Pause();
                         break;
                     case "6":
-                        UpdateFromGit();
+                        InstallAll();
                         Pause();
                         break;
                     case "0":
@@ -98,13 +116,28 @@ namespace CoNaToCesiLauncher
 
         private static void LoadConfig()
         {
+            RepoUrl = DefaultRepoUrl;
+            RepoZipUrl = DefaultRepoZipUrl;
+            TomiPaciZipUrl = DefaultTomiPaciZipUrl;
+
             string cfgPath = Path.Combine(BaseDir, "launcher.config.json");
             if (!File.Exists(cfgPath)) return;
             try
             {
                 string json = File.ReadAllText(cfgPath, Encoding.UTF8);
-                RepoUrl = ExtractJsonString(json, "repoUrl");
-                TomiPaciZipUrl = ExtractJsonString(json, "tomiPaciZipUrl");
+                string cfgRepo = ExtractJsonString(json, "repoUrl");
+                string cfgRepoZip = ExtractJsonString(json, "repoZipUrl");
+                string cfgAudio = ExtractJsonString(json, "tomiPaciZipUrl");
+                if (!string.IsNullOrEmpty(cfgRepo))
+                {
+                    RepoUrl = cfgRepo.TrimEnd('/');
+                    if (string.IsNullOrEmpty(cfgRepoZip))
+                    {
+                        RepoZipUrl = RepoUrl + "/archive/refs/heads/main.zip";
+                    }
+                }
+                if (!string.IsNullOrEmpty(cfgRepoZip)) RepoZipUrl = cfgRepoZip;
+                if (!string.IsNullOrEmpty(cfgAudio)) TomiPaciZipUrl = cfgAudio;
             }
             catch { }
         }
@@ -126,11 +159,17 @@ namespace CoNaToCesiLauncher
             Console.WriteLine();
         }
 
-        private static bool IsNodeInstalled()
+        private static bool HasGameFiles()
+        {
+            return File.Exists(Path.Combine(BaseDir, "package.json"))
+                && File.Exists(Path.Combine(BaseDir, "server", "index.js"));
+        }
+
+        private static bool CommandExists(string cmdName)
         {
             try
             {
-                ProcessStartInfo psi = new ProcessStartInfo("cmd.exe", "/c where node")
+                ProcessStartInfo psi = new ProcessStartInfo("cmd.exe", "/c where " + cmdName)
                 {
                     UseShellExecute = false,
                     RedirectStandardOutput = true,
@@ -147,6 +186,12 @@ namespace CoNaToCesiLauncher
             {
                 return false;
             }
+        }
+
+        private static bool IsNodeInstalled()
+        {
+            if (CommandExists("node")) return true;
+            return File.Exists(Path.Combine(StandardNodeDir, "node.exe"));
         }
 
         private static bool HasNodeModules()
@@ -185,6 +230,7 @@ namespace CoNaToCesiLauncher
 
         private static void PrintStatus()
         {
+            bool gameOk = HasGameFiles();
             bool nodeOk = IsNodeInstalled();
             bool modsOk = HasNodeModules();
             int mp3Count = CountTomiPaciMp3();
@@ -193,18 +239,13 @@ namespace CoNaToCesiLauncher
             Console.ForegroundColor = ConsoleColor.Cyan;
             Console.WriteLine("STAV INSTALACE:");
             Console.ResetColor();
-            PrintStatusLine("Node.js", nodeOk, nodeOk ? "nainstalován" : "stáhni z https://nodejs.org");
+            PrintStatusLine("Soubory hry (GitHub)", gameOk, gameOk ? "staženy" : "zatím nestaženy (volba 3 nebo 6)");
+            PrintStatusLine("Node.js", nodeOk, nodeOk ? "nainstalován" : "chybí — lze nainstalovat přes winget");
             PrintStatusLine("Knihovny (node_modules)", modsOk, modsOk ? "připraveny" : "spustí se npm install");
-            PrintStatusLine("Nahrávky Tomiho Paciho", mp3Count > 0, mp3Count > 0 ? (mp3Count + " MP3 souborů v tts\\cache") : "zatím nestaženy");
+            PrintStatusLine("Nahrávky Tomiho Paciho", mp3Count > 0, mp3Count > 0 ? (mp3Count + " MP3 souborů v tts\\cache") : "zatím nestaženy (~261 MB)");
             PrintStatusLine("Jazykový model BGE-M3", bgeOk, bgeOk ? "stažen (offline připraven)" : "zatím nestaženo (~570 MB)");
-            if (!string.IsNullOrEmpty(RepoUrl))
-            {
-                Console.WriteLine("  GitHub repo:                 " + RepoUrl);
-            }
-            if (!string.IsNullOrEmpty(TomiPaciZipUrl))
-            {
-                Console.WriteLine("  URL nahrávek Tomiho Paciho:  nastavena v launcher.config.json");
-            }
+            Console.WriteLine("  GitHub repo:                 " + RepoUrl);
+            Console.WriteLine("  Nahrávky Tomiho Paciho URL:  " + TomiPaciZipUrl);
         }
 
         private static void PrintMenu()
@@ -215,23 +256,212 @@ namespace CoNaToCesiLauncher
             Console.ResetColor();
             Console.WriteLine("  [1] Spustit hru (lokální Wi-Fi — http://localhost:3000/host)");
             Console.WriteLine("  [2] Spustit hru ONLINE (ngrok tunel)");
-            Console.WriteLine("  [3] Stáhnout nahrávky Tomiho Paciho (~266 MB ZIP)");
-            Console.WriteLine("  [4] Stáhnout největší jazykový model BGE-M3 (~570 MB z HuggingFace)");
-            Console.WriteLine("  [5] Kompletní instalace VŠEHO (knihovny + Tomi Paci + BGE-M3)");
-            Console.WriteLine("  [6] Aktualizovat hru z GitHubu (git pull)");
+            Console.WriteLine("  [3] Stáhnout / aktualizovat soubory hry z GitHubu");
+            Console.WriteLine("  [4] Stáhnout nahrávky Tomiho Paciho (~261 MB)");
+            Console.WriteLine("  [5] Stáhnout největší jazykový model BGE-M3 (~570 MB z HuggingFace)");
+            Console.WriteLine("  [6] Kompletní instalace VŠEHO na 1 klik (hra + knihovny + Tomi Paci + BGE-M3)");
             Console.WriteLine("  [0] Konec");
         }
 
-        private static bool EnsureNodeAndModules()
+        private static bool DownloadFileWithProgress(string url, string destPath, string label)
         {
-            if (!IsNodeInstalled())
+            Console.WriteLine("▸ Stahuji " + label + " z:");
+            Console.WriteLine("  " + url);
+
+            int lastPct = -1;
+            Exception downloadErr = null;
+            ManualResetEvent done = new ManualResetEvent(false);
+
+            using (WebClient wc = new WebClient())
+            {
+                wc.Headers.Add("User-Agent", "CoNaToCesiLauncher/2.0");
+                wc.DownloadProgressChanged += delegate(object s, DownloadProgressChangedEventArgs e)
+                {
+                    if (e.ProgressPercentage != lastPct && (e.ProgressPercentage % 5 == 0 || e.ProgressPercentage == 100))
+                    {
+                        lastPct = e.ProgressPercentage;
+                        double mb = e.BytesReceived / 1048576.0;
+                        double totalMb = e.TotalBytesToReceive > 0 ? e.TotalBytesToReceive / 1048576.0 : 0;
+                        if (totalMb > 0)
+                        {
+                            Console.Write("\r  Staženo: {0,3}% ({1:0.0} / {2:0.0} MB)   ", e.ProgressPercentage, mb, totalMb);
+                        }
+                        else
+                        {
+                            Console.Write("\r  Staženo: {0:0.0} MB   ", mb);
+                        }
+                    }
+                };
+                wc.DownloadFileCompleted += delegate(object s, System.ComponentModel.AsyncCompletedEventArgs e)
+                {
+                    if (e.Error != null) downloadErr = e.Error;
+                    done.Set();
+                };
+                wc.DownloadFileAsync(new Uri(url), destPath);
+                done.WaitOne();
+            }
+
+            Console.WriteLine();
+            if (downloadErr != null)
+            {
+                throw downloadErr;
+            }
+            return true;
+        }
+
+        private static bool DownloadGameFromGitHub()
+        {
+            bool hasGitFolder = Directory.Exists(Path.Combine(BaseDir, ".git"));
+            if (hasGitFolder && CommandExists("git"))
+            {
+                Console.WriteLine("▸ Detekován git repozitář — aktualizuji přes git pull...");
+                int code = RunCmd("git pull", false);
+                if (code == 0)
+                {
+                    LoadConfig();
+                    Console.ForegroundColor = ConsoleColor.Green;
+                    Console.WriteLine("✓ Soubory hry jsou aktuální.");
+                    Console.ResetColor();
+                    return true;
+                }
+                Console.ForegroundColor = ConsoleColor.DarkYellow;
+                Console.WriteLine("[!] git pull selhal (kód " + code + "), zkouším stáhnout ZIP z GitHubu...");
+                Console.ResetColor();
+            }
+
+            string tempZip = Path.Combine(Path.GetTempPath(), "conato-cesi-repo-" + Guid.NewGuid().ToString("N") + ".zip");
+            string fullBase = Path.GetFullPath(BaseDir);
+            if (!fullBase.EndsWith(Path.DirectorySeparatorChar.ToString()))
+            {
+                fullBase += Path.DirectorySeparatorChar;
+            }
+
+            try
+            {
+                DownloadFileWithProgress(RepoZipUrl, tempZip, "soubory hry z GitHubu");
+
+                Console.WriteLine("▸ Rozbaluji soubory hry do " + BaseDir + " ...");
+                int extracted = 0;
+                int skipped = 0;
+                using (ZipArchive archive = ZipFile.OpenRead(tempZip))
+                {
+                    foreach (ZipArchiveEntry entry in archive.Entries)
+                    {
+                        string normalized = entry.FullName.Replace('\\', '/');
+                        int slashIdx = normalized.IndexOf('/');
+                        if (slashIdx < 0) continue;
+                        string rel = normalized.Substring(slashIdx + 1).TrimStart('/');
+                        if (string.IsNullOrEmpty(rel) || rel.EndsWith("/")) continue;
+
+                        string fileName = Path.GetFileName(rel);
+                        if (string.Equals(rel, "CoNaToCesi.exe", StringComparison.OrdinalIgnoreCase)
+                            || string.Equals(fileName, ".env", StringComparison.OrdinalIgnoreCase))
+                        {
+                            skipped++;
+                            continue;
+                        }
+
+                        string dest = Path.GetFullPath(Path.Combine(BaseDir, rel.Replace('/', Path.DirectorySeparatorChar)));
+                        if (!dest.StartsWith(fullBase, StringComparison.OrdinalIgnoreCase))
+                        {
+                            continue;
+                        }
+
+                        string parent = Path.GetDirectoryName(dest);
+                        if (!string.IsNullOrEmpty(parent) && !Directory.Exists(parent))
+                        {
+                            Directory.CreateDirectory(parent);
+                        }
+                        entry.ExtractToFile(dest, true);
+                        extracted++;
+                    }
+                }
+
+                LoadConfig();
+                Console.ForegroundColor = ConsoleColor.Green;
+                Console.WriteLine("✓ Hotovo! Rozbaleno " + extracted + " souborů hry (přeskočeno " + skipped + " chráněných).");
+                Console.ResetColor();
+                return true;
+            }
+            catch (Exception ex)
             {
                 Console.ForegroundColor = ConsoleColor.Red;
-                Console.WriteLine("[CHYBA] Node.js není nainstalovaný! Stáhni ho z https://nodejs.org");
+                Console.WriteLine("[CHYBA] Nepodařilo se stáhnout soubory hry z GitHubu: " + ex.Message);
                 Console.ResetColor();
+                return false;
+            }
+            finally
+            {
+                try
+                {
+                    if (File.Exists(tempZip)) File.Delete(tempZip);
+                }
+                catch { }
+            }
+        }
+
+        private static bool EnsureNodeInstalled()
+        {
+            if (IsNodeInstalled()) return true;
+
+            Console.ForegroundColor = ConsoleColor.DarkYellow;
+            Console.WriteLine("[!] Node.js není nainstalovaný (potřebný pro spuštění hry a AI model).");
+            Console.ResetColor();
+
+            if (CommandExists("winget"))
+            {
+                Console.Write("Chceš ho teď automaticky nainstalovat přes winget? [A/n]: ");
+                string ans = Console.ReadLine();
+                if (ans == null || ans.Trim().Length == 0 || ans.Trim().StartsWith("a", StringComparison.OrdinalIgnoreCase) || ans.Trim().StartsWith("y", StringComparison.OrdinalIgnoreCase))
+                {
+                    Console.WriteLine("▸ Instaluji OpenJS.NodeJS.LTS přes winget...");
+                    int code = RunCmd("winget install -e --id OpenJS.NodeJS.LTS --accept-package-agreements --accept-source-agreements", false);
+                    if (code == 0 && IsNodeInstalled())
+                    {
+                        Console.ForegroundColor = ConsoleColor.Green;
+                        Console.WriteLine("✓ Node.js úspěšně nainstalován!");
+                        Console.ResetColor();
+                        return true;
+                    }
+                    Console.ForegroundColor = ConsoleColor.Red;
+                    Console.WriteLine("[CHYBA] Automatická instalace Node.js selhala (kód " + code + ").");
+                    Console.ResetColor();
+                }
+            }
+
+            Console.WriteLine("Stáhni a nainstaluj Node.js LTS ručně z: https://nodejs.org");
+            try
+            {
+                Console.Write("Otevřít stránku nodejs.org v prohlížeči? [A/n]: ");
+                string openAns = Console.ReadLine();
+                if (openAns == null || openAns.Trim().Length == 0 || openAns.Trim().StartsWith("a", StringComparison.OrdinalIgnoreCase) || openAns.Trim().StartsWith("y", StringComparison.OrdinalIgnoreCase))
+                {
+                    Process.Start("https://nodejs.org");
+                }
+            }
+            catch { }
+            return false;
+        }
+
+        private static bool EnsureGameAndModules()
+        {
+            if (!HasGameFiles())
+            {
+                Console.WriteLine("▸ Soubory hry v této složce ještě nejsou — stahuji je z GitHubu...");
+                if (!DownloadGameFromGitHub())
+                {
+                    Pause();
+                    return false;
+                }
+                Console.WriteLine();
+            }
+
+            if (!EnsureNodeInstalled())
+            {
                 Pause();
                 return false;
             }
+
             if (!HasNodeModules())
             {
                 Console.WriteLine("▸ Instaluji knihovny (npm install)...");
@@ -250,7 +480,7 @@ namespace CoNaToCesiLauncher
 
         private static void StartGame(bool online)
         {
-            if (!EnsureNodeAndModules()) return;
+            if (!EnsureGameAndModules()) return;
 
             if (online)
             {
@@ -271,7 +501,6 @@ namespace CoNaToCesiLauncher
             string url = TomiPaciZipUrl;
             if (string.IsNullOrEmpty(url))
             {
-                Console.WriteLine("V souboru launcher.config.json zatím není vyplněné \"tomiPaciZipUrl\".");
                 Console.Write("Vlož přímou URL adresu na tomi-paci-audio.zip (nebo Enter pro zrušení): ");
                 url = Console.ReadLine();
                 if (string.IsNullOrWhiteSpace(url))
@@ -287,47 +516,7 @@ namespace CoNaToCesiLauncher
 
             try
             {
-                Console.WriteLine("▸ Stahuji nahrávky Tomiho Paciho z:");
-                Console.WriteLine("  " + url);
-
-                int lastPct = -1;
-                Exception downloadErr = null;
-                ManualResetEvent done = new ManualResetEvent(false);
-
-                using (WebClient wc = new WebClient())
-                {
-                    wc.Headers.Add("User-Agent", "CoNaToCesiLauncher/1.0");
-                    wc.DownloadProgressChanged += delegate(object s, DownloadProgressChangedEventArgs e)
-                    {
-                        if (e.ProgressPercentage != lastPct && (e.ProgressPercentage % 5 == 0 || e.ProgressPercentage == 100))
-                        {
-                            lastPct = e.ProgressPercentage;
-                            double mb = e.BytesReceived / 1048576.0;
-                            double totalMb = e.TotalBytesToReceive > 0 ? e.TotalBytesToReceive / 1048576.0 : 0;
-                            if (totalMb > 0)
-                            {
-                                Console.Write("\r  Staženo: {0,3}% ({1:0.0} / {2:0.0} MB)   ", e.ProgressPercentage, mb, totalMb);
-                            }
-                            else
-                            {
-                                Console.Write("\r  Staženo: {0:0.0} MB   ", mb);
-                            }
-                        }
-                    };
-                    wc.DownloadFileCompleted += delegate(object s, System.ComponentModel.AsyncCompletedEventArgs e)
-                    {
-                        if (e.Error != null) downloadErr = e.Error;
-                        done.Set();
-                    };
-                    wc.DownloadFileAsync(new Uri(url), tempZip);
-                    done.WaitOne();
-                }
-
-                Console.WriteLine();
-                if (downloadErr != null)
-                {
-                    throw downloadErr;
-                }
+                DownloadFileWithProgress(url, tempZip, "nahrávky Tomiho Paciho");
 
                 Console.WriteLine("▸ Rozbaluji do " + cacheDir + " ...");
                 Directory.CreateDirectory(cacheDir);
@@ -369,7 +558,7 @@ namespace CoNaToCesiLauncher
 
         private static bool DownloadBgeM3()
         {
-            if (!EnsureNodeAndModules()) return false;
+            if (!EnsureGameAndModules()) return false;
             string scriptPath = Path.Combine(BaseDir, "scripts", "download-model.js");
             if (!File.Exists(scriptPath))
             {
@@ -395,7 +584,34 @@ namespace CoNaToCesiLauncher
         private static void InstallAll()
         {
             Console.WriteLine("═══ KOMPLETNÍ INSTALACE ═══");
-            if (!EnsureNodeAndModules()) return;
+            if (!HasGameFiles())
+            {
+                if (!DownloadGameFromGitHub()) return;
+                Console.WriteLine();
+            }
+            else
+            {
+                Console.WriteLine("▸ Soubory hry už jsou staženy — přeskakuji.");
+            }
+
+            if (!EnsureNodeInstalled()) return;
+            if (!HasNodeModules())
+            {
+                Console.WriteLine("▸ Instaluji knihovny (npm install)...");
+                int code = RunCmd("npm install", false);
+                if (code != 0)
+                {
+                    Console.ForegroundColor = ConsoleColor.Red;
+                    Console.WriteLine("[CHYBA] npm install skončil s kódem " + code);
+                    Console.ResetColor();
+                    return;
+                }
+            }
+            else
+            {
+                Console.WriteLine("▸ Knihovny (node_modules) už jsou nainstalovány — přeskakuji.");
+            }
+
             Console.WriteLine();
             if (CountTomiPaciMp3() > 0)
             {
@@ -405,6 +621,7 @@ namespace CoNaToCesiLauncher
             {
                 DownloadTomiPaci();
             }
+
             Console.WriteLine();
             if (HasBgeM3())
             {
@@ -414,28 +631,11 @@ namespace CoNaToCesiLauncher
             {
                 DownloadBgeM3();
             }
+
             Console.WriteLine();
             Console.ForegroundColor = ConsoleColor.Green;
-            Console.WriteLine("✓ Kompletní instalace dokončena.");
+            Console.WriteLine("✓ Kompletní instalace dokončena! Teď stačí vybrat volbu [1] pro spuštění hry.");
             Console.ResetColor();
-        }
-
-        private static void UpdateFromGit()
-        {
-            Console.WriteLine("▸ Aktualizuji hru z GitHubu (git pull)...");
-            int code = RunCmd("git pull", false);
-            if (code == 0)
-            {
-                Console.ForegroundColor = ConsoleColor.Green;
-                Console.WriteLine("✓ Aktualizace dokončena.");
-                Console.ResetColor();
-            }
-            else
-            {
-                Console.ForegroundColor = ConsoleColor.Red;
-                Console.WriteLine("[CHYBA] git pull skončil s kódem " + code + " (ujisti se, že složka je naklonovaná z GitHubu).");
-                Console.ResetColor();
-            }
         }
 
         private static int RunCmd(string command, bool hideWindow)
@@ -446,6 +646,7 @@ namespace CoNaToCesiLauncher
                 UseShellExecute = false,
                 CreateNoWindow = hideWindow
             };
+            InjectStandardNodePath(psi);
             using (Process p = Process.Start(psi))
             {
                 p.WaitForExit();
@@ -461,7 +662,22 @@ namespace CoNaToCesiLauncher
                 UseShellExecute = false,
                 CreateNoWindow = true
             };
+            InjectStandardNodePath(psi);
             Process.Start(psi);
+        }
+
+        private static void InjectStandardNodePath(ProcessStartInfo psi)
+        {
+            if (!Directory.Exists(StandardNodeDir)) return;
+            try
+            {
+                string currentPath = Environment.GetEnvironmentVariable("PATH") ?? "";
+                if (currentPath.IndexOf(StandardNodeDir, StringComparison.OrdinalIgnoreCase) < 0)
+                {
+                    psi.EnvironmentVariables["PATH"] = StandardNodeDir + ";" + currentPath;
+                }
+            }
+            catch { }
         }
 
         private static void Pause()
