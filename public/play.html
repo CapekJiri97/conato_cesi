@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>Co na to Češi — Hráč</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <canvas id="confettiCanvas"></canvas>
+
+  <div class="play-shell">
+    <header class="play-header">
+      <div class="brand" style="font-size: 0.92rem;">
+        <span>CO NA TO ČEŠI</span>
+      </div>
+      <div style="display:flex; align-items:center; gap:6px;">
+        <button id="phoneAudioBtn" class="btn btn-sm cant-see-tv-btn hidden" type="button" title="Zvuk a hlášky na telefonu (pro hraní na dálku)">🔇</button>
+        <button id="cantSeeTvBtn" class="btn btn-sm cant-see-tv-btn hidden" type="button" title="Nevidím TV — zobrazit tabuli a pořadí na telefonu">📺 TV</button>
+        <span id="playerStreakPill" class="streak-badge hidden">🔥 0×</span>
+        <span id="playerScorePill" class="pill hidden">0 b.</span>
+      </div>
+    </header>
+
+    <div id="pDisconnectBanner" class="pause-banner hidden" style="border-color: var(--danger); color: #fecaca;">🔄 Ztraceno spojení — připojuji se zpět…</div>
+    <div id="pPauseBanner" class="pause-banner hidden">⏸ Hra je pozastavená…</div>
+
+    <!-- SKIP VOTE LIVE CARD -->
+    <section id="skipVoteCard" class="card skip-vote-card hidden">
+      <div id="skipVoteTitle" style="font-weight: 800; font-size: 0.95rem;"></div>
+      <div id="skipVoteMeta" style="font-size: 0.8rem; color: #a5f3fc; margin-top: 2px;"></div>
+      <div class="skip-actions">
+        <button id="skipYesBtn" class="btn btn-primary btn-sm" type="button">✓ Přeskočit</button>
+        <button id="skipNoBtn" class="btn btn-sm" type="button">✕ Hrát dál</button>
+      </div>
+    </section>
+
+    <!-- TEAM POWER-UP VOTE LIVE CARDS -->
+    <section id="teamPowerUpVoteWrap" class="hidden" aria-label="Hlasování týmu o power-upu"></section>
+
+    <!-- JOIN -->
+    <section id="joinView" class="card">
+      <div class="card-title">▸ VSTOUPIT DO HRY</div>
+      <div class="helper-note">Zadej přezdívku, kterou uvidí ostatní na velké obrazovce.</div>
+      <form id="joinForm">
+        <input
+          id="nameInput"
+          class="text-input"
+          type="text"
+          maxlength="20"
+          placeholder="Tvoje přezdívka"
+          autocomplete="off"
+          required
+        />
+        <div class="color-picker-wrap">
+          <div class="color-picker-label">Vyber svou barvu na obrazovce:</div>
+          <div id="joinColorPicker" class="color-swatch-grid"></div>
+        </div>
+        <div id="joinError" class="error-msg"></div>
+        <button class="btn btn-gold btn-lg btn-block" type="submit" style="margin-top: 8px;">★ VSTOUPIT DO HRY</button>
+      </form>
+    </section>
+
+    <!-- LOBBY WAIT -->
+    <section id="lobbyWaitView" class="card hidden" style="text-align: center;">
+      <div style="font-size: 2.2rem;">◆</div>
+      <h2 id="welcomeTitle" style="margin: 6px 0 6px;">Jsi ve hře!</h2>
+      <p id="lobbyWaitSubtitle" style="margin: 0 0 12px; color: var(--muted);">Čekáme, až host spustí hru…</p>
+      <details class="play-drawer">
+        <summary>✏ Změnit přezdívku / barvu</summary>
+        <form id="renameForm" class="lobby-rename-form">
+          <input
+            id="renameInput"
+            class="text-input"
+            type="text"
+            maxlength="20"
+            placeholder="Změnit přezdívku…"
+            autocomplete="off"
+          />
+          <button class="btn btn-sm btn-primary" type="submit">✏ Změnit</button>
+        </form>
+        <div id="renameFeedback" class="rename-feedback"></div>
+        <div class="color-picker-wrap" style="margin-top: 8px; text-align: left;">
+          <div class="color-picker-label">Tvoje barva (každý musí mít jinou):</div>
+          <div id="lobbyColorPicker" class="color-swatch-grid"></div>
+          <div id="colorFeedback" class="rename-feedback"></div>
+        </div>
+      </details>
+      <div id="lobbyTeamPickerWrap" class="hidden" style="text-align: left; margin-top: 10px;">
+        <div class="helper-note">Vyber si svůj tým — můžeš ho změnit, dokud host neodstartuje hru.</div>
+        <div id="lobbyTeamPicker" class="team-picker"></div>
+      </div>
+    </section>
+
+    <!-- STANDINGS BETWEEN QUESTIONS -->
+    <section id="standingsView" class="card hidden" style="text-align: center;">
+      <div class="card-title" style="justify-content: center; color: var(--gold);">★ PRŮBĚŽNÉ POŘADÍ ★</div>
+      <h2 id="psRankTitle" style="margin: 6px 0; font-size: 1.7rem;">1. místo</h2>
+      <div id="psScoreBig" class="podium-pts" style="font-size: 2.4rem; margin: 6px 0;">0 b.</div>
+      <div id="psBadges" style="display:flex; justify-content:center; flex-wrap:wrap; gap:6px; margin: 8px 0;"></div>
+      <div id="banterCard" class="banter-phone-card hidden">
+        <div id="banterPhoneTitle" class="eval-card-kicker">🎤 RYCHLÁ OTÁZKA OD TOMIHO PACIHO</div>
+        <div id="banterPhonePrompt" class="banter-phone-prompt"></div>
+        <div id="banterPhoneOptions" class="banter-phone-options"></div>
+        <div id="banterPhoneReaction" class="banter-phone-reaction hidden"></div>
+      </div>
+      <div id="psNextText" class="helper-note" style="margin-top: 12px;">Sleduj obrazovku — chystá se další otázka!</div>
+    </section>
+
+    <!-- ANSWERING -->
+    <section id="answeringView" class="card hidden">
+      <div class="round-meta compact-meta">
+        <span id="pRoundPill" class="pill">Otázka 1/10 • Pokus 1/3</span>
+        <span id="pRoundMultPill" class="pill mult-badge hidden">🔥 2× BODY</span>
+        <span id="pQuestionSourcePill" class="source-caption hidden"></span>
+      </div>
+      <h2 id="pQuestionText" class="play-question-text">…</h2>
+      <div id="pQuestionHint" class="question-hint hidden"></div>
+      <div id="pTimerWrap" class="timer-wrap" style="margin-bottom: 10px;">
+        <div class="timer-track">
+          <div id="pTimerBar" class="timer-bar"></div>
+        </div>
+        <div id="pTimerNum" class="timer-num">30s</div>
+      </div>
+
+      <div id="hintBanner" class="hint-banner hidden"></div>
+
+      <form id="answerForm">
+        <input
+          id="answerInput"
+          class="text-input"
+          type="text"
+          maxlength="60"
+          placeholder="Napiš svou odpověď…"
+          autocomplete="off"
+        />
+        <div id="spellSuggestWrap" class="suggest-wrap hidden"></div>
+        <div id="dupWarningBox" class="dup-warning hidden"></div>
+        <div id="answerError" class="error-msg"></div>
+        <button id="submitAnswerBtn" class="btn btn-primary btn-lg btn-block" type="submit" style="margin-top: 6px;">
+          ▸ ODESLAT
+        </button>
+      </form>
+
+      <div id="submittedBanner" class="submitted-compact hidden">
+        <span>✓ Odesláno: <strong id="submittedTextPreview"></strong></span>
+        <span class="submitted-edit-hint">lze upravit</span>
+      </div>
+
+      <details id="powerupsDrawer" class="play-drawer">
+        <summary id="powerupsSummary">⚡ Bonusy (3/3)</summary>
+        <div class="powerup-row">
+          <button id="jokerBtn" class="powerup-btn joker-btn" type="button" data-tooltip="Zdvojnásobí body za tuto trefu (1× za hru)">
+            <span>🃏 ×2</span>
+            <span id="jokerState" class="pu-state">1× ZA HRU</span>
+          </button>
+          <button id="hintBtn" class="powerup-btn hint-btn" type="button" data-tooltip="Ukáže nejlepší ještě neodhalenou odpověď kromě #1 (1× za hru)">
+            <span>💡 Tip</span>
+            <span id="hintState" class="pu-state">1× ZA HRU</span>
+          </button>
+          <button id="shieldBtn" class="powerup-btn shield-btn" type="button" data-tooltip="Chrání 100 % bodů při srážce nebo sérii při chybě (1× za hru)">
+            <span>🛡️ Štít</span>
+            <span id="shieldState" class="pu-state">1× ZA HRU</span>
+          </button>
+        </div>
+      </details>
+
+      <div id="historyAnswersWrap" class="compact-history hidden">
+        <details id="historyDrawer" class="play-drawer">
+          <summary id="historySummary">📋 Odhaleno &amp; mimo</summary>
+          <div id="revealedWrap" class="hidden">
+            <div class="compact-history-label">✓ Odhaleno:</div>
+            <div id="revealedChips" class="revealed-chips"></div>
+          </div>
+          <div id="triedMissesWrap" class="hidden" style="margin-top: 6px;">
+            <div class="compact-history-label is-miss">✕ Mimo tabuli:</div>
+            <div id="triedMissesChips" class="revealed-chips"></div>
+          </div>
+        </details>
+      </div>
+
+      <div id="skipActionsA" class="skip-actions-row hidden">
+        <button id="proposeSkipRefundBtnA" class="btn btn-ghost btn-sm skip-link-btn" type="button" data-skip-mode="refund">
+          ↺ Zrušit otázku (0 b.)
+        </button>
+        <button id="proposeSkipKeepBtnA" class="btn btn-ghost btn-sm skip-link-btn" type="button" data-skip-mode="keep_points">
+          ⏭ Ukončit (nechat body)
+        </button>
+      </div>
+    </section>
+
+    <!-- TEAM VOTING -->
+    <section id="votingView" class="card hidden">
+      <div class="round-meta">
+        <span id="vTeamBadge" class="pill">Tým</span>
+        <span id="vTimerNum" class="pill">20s</span>
+      </div>
+      <div class="card-title">▸ VÁŽENÉ HLASOVÁNÍ TÝMU</div>
+      <p id="vSubtitle" class="helper-note">Čím víc hlasů, tím větší % šance při losování (např. 3:2:1).</p>
+      <div id="voteOptionsWrap"></div>
+      <div id="voteAutoMsg" class="hidden" style="text-align: center; padding: 14px 8px; border: 2px solid var(--success); background: var(--success-bg);">
+        <div style="font-weight: 900; font-size: 1rem;">✓ Tvůj tým už má jasno!</div>
+        <div id="voteAutoText" style="color: var(--gold); font-weight: 900; margin-top: 4px;"></div>
+        <div style="color: var(--muted); font-size: 0.84rem; margin-top: 4px;">Čekáme na ostatní týmy…</div>
+      </div>
+    </section>
+
+    <!-- EVALUATION -->
+    <section id="evalView" class="card hidden">
+      <div id="resultBanner" class="result-banner">
+        <div class="eval-card-head">
+          <span class="eval-card-kicker">MOJE ODPOVĚĎ</span>
+          <span id="resultBig" class="result-big"></span>
+        </div>
+        <div class="result-main-row">
+          <span id="resultEmoji" class="result-emoji"></span>
+          <div class="result-main-text">
+            <div id="resultTitle" class="result-title"></div>
+            <p id="resultDetail" class="result-detail"></p>
+          </div>
+        </div>
+        <div id="resultBadges" class="result-badges"></div>
+      </div>
+      <div id="tvLiveCard" class="eval-live-card hidden">
+        <div class="eval-card-head">
+          <span class="eval-card-kicker">📺 PRÁVĚ NA TV • CIZÍ ODPOVĚDI</span>
+          <span id="tvLiveStatus" class="pill pill-xs"></span>
+        </div>
+        <div id="tvLiveSpotlight" class="eval-live-spotlight"></div>
+        <div id="tvLiveFeed" class="eval-live-feed"></div>
+      </div>
+      <div id="skipAnswersBoard" class="hidden" style="margin-top: 10px;"></div>
+      <div id="skipActionsE" class="skip-actions-row hidden">
+        <button id="proposeSkipRefundBtnE" class="btn btn-ghost btn-sm skip-link-btn" type="button" data-skip-mode="refund">
+          ↺ Zrušit otázku (0 b.)
+        </button>
+        <button id="proposeSkipKeepBtnE" class="btn btn-ghost btn-sm skip-link-btn" type="button" data-skip-mode="keep_points">
+          ⏭ Ukončit (nechat body)
+        </button>
+      </div>
+    </section>
+
+    <!-- OFFICIAL "KRÁDEŽ" (STEAL) VIEW -->
+    <section id="stealView" class="card hidden">
+      <div class="round-meta compact-meta">
+        <span id="sRoundPill" class="pill">Kolo 1/5</span>
+        <span id="sBankPill" class="pill" style="border-color: var(--gold); color: var(--gold);">Bank 0 b.</span>
+        <span id="sStrikesPill" class="pill">○○○</span>
+      </div>
+      <h2 id="sQuestionText" class="play-question-text">…</h2>
+      <div id="sQuestionHint" class="question-hint hidden"></div>
+      <div id="sTimerWrap" class="timer-wrap" style="margin-bottom: 10px;">
+        <div class="timer-track">
+          <div id="sTimerBar" class="timer-bar"></div>
+        </div>
+        <div id="sTimerNum" class="timer-num">30s</div>
+      </div>
+
+      <div id="sLastAction" class="steal-phone-banner hidden"></div>
+
+      <!-- Face-off buzzer -->
+      <div id="sBuzzPanel" class="hidden">
+        <button id="sBuzzBtn" class="buzz-btn" type="button">
+          <span>🔔 BZUČÁK!</span>
+          <span class="buzz-btn-sub">Zmáčkni jako první!</span>
+        </button>
+        <div id="sBuzzWaitCard" class="steal-role-card hidden"></div>
+      </div>
+
+      <!-- Active speaker answer form / waiting card -->
+      <div id="sAnswerPanel" class="hidden">
+        <div id="sTurnBadge" class="steal-role-card"></div>
+        <form id="sAnswerForm" class="hidden">
+          <input
+            id="sAnswerInput"
+            class="text-input"
+            type="text"
+            maxlength="60"
+            placeholder="Napiš svou odpověď…"
+            autocomplete="off"
+          />
+          <div id="sSpellSuggestWrap" class="suggest-wrap hidden"></div>
+          <div id="sDupWarningBox" class="dup-warning hidden"></div>
+          <div id="sAnswerError" class="error-msg"></div>
+          <button id="sSubmitAnswerBtn" class="btn btn-gold btn-lg btn-block" type="submit" style="margin-top: 6px;">
+            ▸ ODESLAT ODPOVĚĎ
+          </button>
+        </form>
+        <div id="sWaitTurnCard" class="steal-role-card hidden"></div>
+      </div>
+
+      <!-- Play or Pass decision -->
+      <div id="sPlayPassPanel" class="hidden">
+        <div id="sPlayPassTitle" class="steal-role-card"></div>
+        <div id="sPlayPassButtons" class="play-pass-grid hidden">
+          <button id="sPlayBtn" class="btn btn-primary play-pass-btn" type="button">
+            <span>🎯 HRÁT</span>
+            <span id="sPlayVoteCount" style="font-size:0.78rem; opacity:0.9;">0 hlasů</span>
+          </button>
+          <button id="sPassBtn" class="btn btn-gold play-pass-btn" type="button">
+            <span>🤝 PŘENECHAT</span>
+            <span id="sPassVoteCount" style="font-size:0.78rem; opacity:0.9;">0 hlasů</span>
+          </button>
+        </div>
+        <div id="sPlayPassWait" class="helper-note hidden" style="text-align:center; margin-top:8px;"></div>
+      </div>
+
+      <!-- Team multi-submit decision (vote / captain_pick) -->
+      <div id="sDecidePanel" class="hidden">
+        <div id="sDecideTitle" class="steal-role-card"></div>
+        <div id="sDecideOptionsWrap"></div>
+        <div id="sDecideWait" class="helper-note hidden" style="text-align:center; margin-top:8px;"></div>
+      </div>
+
+      <!-- Round end -->
+      <div id="sRoundEndPanel" class="hidden">
+        <div id="sRoundEndCard" class="steal-role-card"></div>
+        <div id="sRoundEndBoard"></div>
+      </div>
+
+      <div id="sHistoryWrap" class="compact-history hidden">
+        <details class="play-drawer">
+          <summary id="sHistorySummary">📋 Odhaleno &amp; mimo</summary>
+          <div id="sRevealedWrap" class="hidden">
+            <div class="compact-history-label">✓ Odhaleno:</div>
+            <div id="sRevealedChips" class="revealed-chips"></div>
+          </div>
+          <div id="sMissesWrap" class="hidden" style="margin-top: 6px;">
+            <div class="compact-history-label is-miss">✕ Mimo tabuli:</div>
+            <div id="sMissesChips" class="revealed-chips"></div>
+          </div>
+        </details>
+      </div>
+
+      <div id="skipActionsS" class="skip-actions-row hidden">
+        <button id="proposeSkipRefundBtnS" class="btn btn-ghost btn-sm skip-link-btn" type="button" data-skip-mode="refund">
+          ↺ Zrušit otázku (0 b.)
+        </button>
+        <button id="proposeSkipKeepBtnS" class="btn btn-ghost btn-sm skip-link-btn" type="button" data-skip-mode="keep_points">
+          ⏭ Ukončit (nechat body)
+        </button>
+      </div>
+    </section>
+
+    <!-- GAME OVER -->
+    <section id="gameOverView" class="card hidden" style="text-align: center;">
+      <div style="font-size: 2.6rem;">🏆</div>
+      <h1 id="finalRankTitle" style="margin: 6px 0;">Konec hry!</h1>
+      <div id="finalScoreBig" class="podium-pts" style="font-size: 2.2rem; margin: 8px 0;">0 b.</div>
+      <div id="finalStatsText" style="color: var(--muted); font-size: 0.9rem;"></div>
+      <button id="pCopyResultsBtn" class="btn btn-sm" type="button" style="margin-top: 12px;">📋 Kopírovat výsledky</button>
+    </section>
+
+    <!-- END-OF-QUESTION 1–5 HUMAN-IN-THE-LOOP RATING -->
+    <section id="questionRatingCard" class="question-rating-card hidden" aria-label="Hodnocení otázky">
+      <div class="rating-header">
+        <span>⭐ OHODNOŤ OTÁZKU</span>
+        <span class="rating-legend">1 = super • 5 = nic moc</span>
+      </div>
+      <div id="questionRatingTopic" class="rating-topic hidden"></div>
+      <div class="rating-row">
+        <div class="rating-label">Jak dobrá byla otázka?</div>
+        <div class="rating-scale" data-rating-kind="questionRating">
+          <button type="button" class="rating-btn rating-v1" data-rating-val="1">1</button>
+          <button type="button" class="rating-btn rating-v2" data-rating-val="2">2</button>
+          <button type="button" class="rating-btn rating-v3" data-rating-val="3">3</button>
+          <button type="button" class="rating-btn rating-v4" data-rating-val="4">4</button>
+          <button type="button" class="rating-btn rating-v5" data-rating-val="5">5</button>
+        </div>
+      </div>
+      <div class="rating-row">
+        <div class="rating-label">Jak dobré byly odpovědi?</div>
+        <div class="rating-scale" data-rating-kind="answersRating">
+          <button type="button" class="rating-btn rating-v1" data-rating-val="1">1</button>
+          <button type="button" class="rating-btn rating-v2" data-rating-val="2">2</button>
+          <button type="button" class="rating-btn rating-v3" data-rating-val="3">3</button>
+          <button type="button" class="rating-btn rating-v4" data-rating-val="4">4</button>
+          <button type="button" class="rating-btn rating-v5" data-rating-val="5">5</button>
+        </div>
+      </div>
+      <div class="rating-row">
+        <div class="rating-label">Jak dobré bylo posuzování odpovědí?</div>
+        <div class="rating-scale" data-rating-kind="judgingRating">
+          <button type="button" class="rating-btn rating-v1" data-rating-val="1">1</button>
+          <button type="button" class="rating-btn rating-v2" data-rating-val="2">2</button>
+          <button type="button" class="rating-btn rating-v3" data-rating-val="3">3</button>
+          <button type="button" class="rating-btn rating-v4" data-rating-val="4">4</button>
+          <button type="button" class="rating-btn rating-v5" data-rating-val="5">5</button>
+        </div>
+      </div>
+      <div id="questionRatingSaved" class="rating-saved hidden">✓ Díky, uloženo!</div>
+    </section>
+
+    <!-- UNIVERSAL VOTE-TO-CONTINUE BAR -->
+    <section id="continueVoteWrap" class="continue-vote-card hidden" aria-label="Hlasování pro pokračování">
+      <button id="continueVoteBtn" class="btn btn-primary btn-lg btn-block continue-vote-btn" type="button">
+        ▶ Pokračovat
+      </button>
+      <div id="continueVoteHint" class="continue-vote-hint">Stačí víc než 51 % hráčů</div>
+    </section>
+
+    <!-- OPTIONAL "NEVIDÍM TV" MIRROR PANEL -->
+    <section id="cantSeeTvPanel" class="card cant-see-tv-panel hidden" aria-label="Přehled ze společné obrazovky"></section>
+
+    <!-- KING (PHONE CONTROLLER) DOCK (collapsed by default) -->
+    <section id="kingDock" class="king-dock hidden" aria-label="Ovládání hry pro krále">
+      <button id="kingDockToggle" class="king-dock-header" type="button" aria-expanded="false">
+        <span>👑 OVLÁDÁNÍ (KRÁL)</span>
+        <span id="kingDockChevron">▸ Zobrazit</span>
+      </button>
+      <div id="kingDockButtons" class="king-dock-grid hidden"></div>
+    </section>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script type="module" src="/js/play.js"></script>
+</body>
+</html>

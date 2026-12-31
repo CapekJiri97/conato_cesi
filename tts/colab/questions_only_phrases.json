@@ -1,0 +1,4802 @@
+[
+  {
+    "id": "5250cb12b6f0d6a9",
+    "qid": 1,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co si myslíte, že znamená slovo vošouch?",
+    "file": "5250cb12b6f0d6a9.mp3"
+  },
+  {
+    "id": "fb90cdc71512e790",
+    "qid": 2,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co vás jako první napadne při slově Plzeň?",
+    "file": "fb90cdc71512e790.mp3"
+  },
+  {
+    "id": "3fa2be1fefa4852c",
+    "qid": 3,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co vám doma nikdy nechybí v lednici?",
+    "file": "3fa2be1fefa4852c.mp3"
+  },
+  {
+    "id": "71633a1d39283683",
+    "qid": 4,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jakou činnost děti nejradši dělají před spaním?",
+    "file": "71633a1d39283683.mp3"
+  },
+  {
+    "id": "43e46ce6b364be63",
+    "qid": 5,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jakou činností zaháníte depresi?",
+    "file": "43e46ce6b364be63.mp3"
+  },
+  {
+    "id": "efddec8d3fd5559e",
+    "qid": 6,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Čím otevřete víno, když nemáte vývrtku?",
+    "file": "efddec8d3fd5559e.mp3"
+  },
+  {
+    "id": "9a9530f9306e1b1a",
+    "qid": 7,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jmenujte film, který zaručeně dávají každé Vánoce",
+    "file": "9a9530f9306e1b1a.mp3"
+  },
+  {
+    "id": "cc72bc90937d79c7",
+    "qid": 8,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "K jaké věci byste se nikdy nepřiznali?",
+    "file": "cc72bc90937d79c7.mp3"
+  },
+  {
+    "id": "dfb8eafdd10d2a80",
+    "qid": 9,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaký je váš nejhorší zlozvyk?",
+    "file": "dfb8eafdd10d2a80.mp3"
+  },
+  {
+    "id": "1826055b4d897d6e",
+    "qid": 10,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jmenujte jednu aktivitu, která se dělá v létě",
+    "file": "1826055b4d897d6e.mp3"
+  },
+  {
+    "id": "1648a31f0c797248",
+    "qid": 11,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co si nesmíte zapomenout, když zamíříte v zimě na hory?",
+    "file": "1648a31f0c797248.mp3"
+  },
+  {
+    "id": "4332ef7609c81398",
+    "qid": 12,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jmenujte jednu věc, kterou byste nechtěli zažít na dovolené",
+    "file": "4332ef7609c81398.mp3"
+  },
+  {
+    "id": "2e982bbe97dbd0d5",
+    "qid": 13,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jmenujte něco, co by lékař mohl vytáhnout z pacienta",
+    "file": "2e982bbe97dbd0d5.mp3"
+  },
+  {
+    "id": "93285d76b5e52baa",
+    "qid": 14,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jmenujte typ spodního prádla",
+    "file": "93285d76b5e52baa.mp3"
+  },
+  {
+    "id": "b0900a699731fdd5",
+    "qid": 15,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Čeho nebo koho se nejvíce bojí malé děti?",
+    "file": "b0900a699731fdd5.mp3"
+  },
+  {
+    "id": "f6d467f26457c1a9",
+    "qid": 16,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Při jakém povolání se používá služební odznak?",
+    "file": "f6d467f26457c1a9.mp3"
+  },
+  {
+    "id": "d42e5bb4ecaae83a",
+    "qid": 17,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Kam byste vzali protějšek na první rande?",
+    "file": "d42e5bb4ecaae83a.mp3"
+  },
+  {
+    "id": "3661911ee78ee06f",
+    "qid": 18,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaká surovina je potřeba při přípravě chilli con carne?",
+    "file": "3661911ee78ee06f.mp3"
+  },
+  {
+    "id": "f651ecc389cd4c11",
+    "qid": 19,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co je bílé?",
+    "file": "f651ecc389cd4c11.mp3"
+  },
+  {
+    "id": "834f8fe2a3bca200",
+    "qid": 20,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jmenujte něco, co ženy dělají, když chtějí svést muže",
+    "file": "834f8fe2a3bca200.mp3"
+  },
+  {
+    "id": "7300afa91ac12f46",
+    "qid": 21,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co byste udělali jako první, kdybyste ztroskotali na pustém ostrově?",
+    "file": "7300afa91ac12f46.mp3"
+  },
+  {
+    "id": "753a686b261a6be1",
+    "qid": 22,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Z jakého důvodu byste dali v práci výpověď?",
+    "file": "753a686b261a6be1.mp3"
+  },
+  {
+    "id": "204c2ac67d28199e",
+    "qid": 23,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Za co může dítě ze školy přinést poznámku?",
+    "file": "204c2ac67d28199e.mp3"
+  },
+  {
+    "id": "24ae6c51b4b6db61",
+    "qid": 24,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Kam je nevhodné přijít v džínách?",
+    "file": "24ae6c51b4b6db61.mp3"
+  },
+  {
+    "id": "a7db8725ea0116cb",
+    "qid": 25,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co máte na pracovním stole?",
+    "file": "a7db8725ea0116cb.mp3"
+  },
+  {
+    "id": "a9290f82a8e36033",
+    "qid": 26,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaké jídlo vaříte na Nový rok?",
+    "file": "a9290f82a8e36033.mp3"
+  },
+  {
+    "id": "889f8905aa6c588c",
+    "qid": 27,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co si nejčastěji kupujete za odměnu?",
+    "file": "889f8905aa6c588c.mp3"
+  },
+  {
+    "id": "31456c845552408a",
+    "qid": 28,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co vám pomáhá na kocovinu?",
+    "file": "31456c845552408a.mp3"
+  },
+  {
+    "id": "ce370c33c21d8d23",
+    "qid": 29,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jakou TV stanici sledujete nejčastěji?",
+    "file": "ce370c33c21d8d23.mp3"
+  },
+  {
+    "id": "6ecd7ae7b8c9fd8d",
+    "qid": 30,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Kam byste nikdy nešli sami?",
+    "file": "6ecd7ae7b8c9fd8d.mp3"
+  },
+  {
+    "id": "44ba4efac3cfd60e",
+    "qid": 31,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nesmí chybět na české svatbě?",
+    "file": "44ba4efac3cfd60e.mp3"
+  },
+  {
+    "id": "716fa6bfe536a79a",
+    "qid": 32,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co si lidé nejčastěji zapomínají doma, když odcházejí?",
+    "file": "716fa6bfe536a79a.mp3"
+  },
+  {
+    "id": "2342b81b4cf16095",
+    "qid": 33,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaké je typické české jídlo?",
+    "file": "2342b81b4cf16095.mp3"
+  },
+  {
+    "id": "c0cd54c134099937",
+    "qid": 34,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co dělají lidé na záchodě kromě potřeby?",
+    "file": "c0cd54c134099937.mp3"
+  },
+  {
+    "id": "1a5d2baedd9404f5",
+    "qid": 35,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Na co se lidé nejčastěji vymlouvají, když přijdou pozdě?",
+    "file": "1a5d2baedd9404f5.mp3"
+  },
+  {
+    "id": "0e9f5fe3626cd4b4",
+    "qid": 36,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co si objednáte v české hospodě k pivu?",
+    "file": "0e9f5fe3626cd4b4.mp3"
+  },
+  {
+    "id": "040794a5c7f2f19c",
+    "qid": 37,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaký dárek k Vánocům dostane skoro každý, ale nikdo ho nechce?",
+    "file": "040794a5c7f2f19c.mp3"
+  },
+  {
+    "id": "d841c23e0db5a35e",
+    "qid": 38,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co vás dokáže spolehlivě naštvat při řízení auta?",
+    "file": "d841c23e0db5a35e.mp3"
+  },
+  {
+    "id": "dc25523f35ad2454",
+    "qid": 39,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaké zvíře si Češi nejčastěji pořizují domů?",
+    "file": "dc25523f35ad2454.mp3"
+  },
+  {
+    "id": "353d8e0d0099529f",
+    "qid": 40,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nesmí chybět na štědrovečerním stole?",
+    "file": "353d8e0d0099529f.mp3"
+  },
+  {
+    "id": "cb526cb484daed9c",
+    "qid": 41,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaká postava je v každé české pohádce?",
+    "file": "cb526cb484daed9c.mp3"
+  },
+  {
+    "id": "412ccfab7f8fdd40",
+    "qid": 42,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co lidé dělají, když vypadne Wi-Fi / internet?",
+    "file": "412ccfab7f8fdd40.mp3"
+  },
+  {
+    "id": "ebe2ef4f73d88ba1",
+    "qid": 43,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co najdete v dámské kabelce?",
+    "file": "ebe2ef4f73d88ba1.mp3"
+  },
+  {
+    "id": "d433c96c64886a71",
+    "qid": 44,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaký sport Češi nejraději sledují v televizi?",
+    "file": "d433c96c64886a71.mp3"
+  },
+  {
+    "id": "3c57ce1124833df5",
+    "qid": 45,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co si berete s sebou na koupaliště / k vodě?",
+    "file": "3c57ce1124833df5.mp3"
+  },
+  {
+    "id": "bc7eedb2cf00f0ba",
+    "qid": 46,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jakou výmluvu řeknete, když nechcete jít na oslavu?",
+    "file": "bc7eedb2cf00f0ba.mp3"
+  },
+  {
+    "id": "554bc7d225c6d07f",
+    "qid": 47,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co si lidé nejčastěji dávají na chleba?",
+    "file": "554bc7d225c6d07f.mp3"
+  },
+  {
+    "id": "994e101be287f27f",
+    "qid": 48,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Které město v ČR by měl vidět každý turista?",
+    "file": "994e101be287f27f.mp3"
+  },
+  {
+    "id": "b6e02655d480aaf1",
+    "qid": 49,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co lidé dělají ráno hned po probuzení?",
+    "file": "b6e02655d480aaf1.mp3"
+  },
+  {
+    "id": "882a76b3d92319c0",
+    "qid": 50,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaký zvuk vás spolehlivě vzbudí uprostřed noci?",
+    "file": "882a76b3d92319c0.mp3"
+  },
+  {
+    "id": "bf703e2c889d57f6",
+    "qid": 51,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nesmí chybět při grilování?",
+    "file": "bf703e2c889d57f6.mp3"
+  },
+  {
+    "id": "90b7fad4f3010e31",
+    "qid": 52,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Za co Češi nejvíc utrácejí peníze?",
+    "file": "90b7fad4f3010e31.mp3"
+  },
+  {
+    "id": "c3e161c2044a53c3",
+    "qid": 53,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co lidé nejčastěji dělají v koloně / zácpě v autě?",
+    "file": "c3e161c2044a53c3.mp3"
+  },
+  {
+    "id": "00cf274dede88740",
+    "qid": 54,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Který školní předmět děti nejvíc nesnášejí?",
+    "file": "00cf274dede88740.mp3"
+  },
+  {
+    "id": "41deb12730964851",
+    "qid": 55,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co najdete pod gaučem nebo za postelí při velkém úklidu?",
+    "file": "41deb12730964851.mp3"
+  },
+  {
+    "id": "6d634b96caffd9f3",
+    "qid": 56,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaké slovo uslyšíte nejčastěji v české hospodě?",
+    "file": "6d634b96caffd9f3.mp3"
+  },
+  {
+    "id": "f14952ceee6eebf9",
+    "qid": 57,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co lidé dělají, když jsou sami doma?",
+    "file": "f14952ceee6eebf9.mp3"
+  },
+  {
+    "id": "6868b5d74c4a7f54",
+    "qid": 58,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaké povolání chtějí malé děti nejčastěji dělat, až vyrostou?",
+    "file": "6868b5d74c4a7f54.mp3"
+  },
+  {
+    "id": "7f6b6cf872bed091",
+    "qid": 59,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co si lidé dávají do čaje?",
+    "file": "7f6b6cf872bed091.mp3"
+  },
+  {
+    "id": "ccb8cc23b98d2587",
+    "qid": 60,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Který svátek v roce mají Češi nejraději?",
+    "file": "ccb8cc23b98d2587.mp3"
+  },
+  {
+    "id": "2b1d8567a3610ab9",
+    "qid": 61,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co typicky berou Češi s sebou na chalupu?",
+    "file": "2b1d8567a3610ab9.mp3"
+  },
+  {
+    "id": "b6565850d6b0af25",
+    "qid": 62,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jakou věcí dokážete okamžitě zkazit první rande?",
+    "file": "b6565850d6b0af25.mp3"
+  },
+  {
+    "id": "55aedad2eb22af0a",
+    "qid": 63,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co lidé rychle schovávají, než přijde návštěva?",
+    "file": "55aedad2eb22af0a.mp3"
+  },
+  {
+    "id": "2f6c08dcf3eab6fe",
+    "qid": 64,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co si lidé nejčastěji půjčí a už nikdy nevrátí?",
+    "file": "2f6c08dcf3eab6fe.mp3"
+  },
+  {
+    "id": "8b5d5d61951dbc95",
+    "qid": 65,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co je nejotravnější zvuk, který slyšíte od sousedů přes zeď?",
+    "file": "8b5d5d61951dbc95.mp3"
+  },
+  {
+    "id": "774acc70680500ad",
+    "qid": 66,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaké jídlo si Češi nejčastěji objednávají přes dovoz?",
+    "file": "774acc70680500ad.mp3"
+  },
+  {
+    "id": "00330d4a8ce29c3e",
+    "qid": 67,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaká věta od partnera nikdy nevěstí nic dobrého?",
+    "file": "00330d4a8ce29c3e.mp3"
+  },
+  {
+    "id": "fee0ce2f3395cee4",
+    "qid": 68,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co zaručeně najdete v kufru českého auta?",
+    "file": "fee0ce2f3395cee4.mp3"
+  },
+  {
+    "id": "7a50d92c911048d8",
+    "qid": 69,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co vás nejvíc štve při jízdě tramvají, autobusem nebo metrem?",
+    "file": "7a50d92c911048d8.mp3"
+  },
+  {
+    "id": "65231e666cdbea8b",
+    "qid": 70,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jakou věc byste si nikdy nekoupili z druhé ruky (z bazaru)?",
+    "file": "65231e666cdbea8b.mp3"
+  },
+  {
+    "id": "0ff1c89b4dc1dc8b",
+    "qid": 71,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Bez čeho se neobejde pořádná narozeninová oslava?",
+    "file": "0ff1c89b4dc1dc8b.mp3"
+  },
+  {
+    "id": "f13c6a5bc3c1b14d",
+    "qid": 72,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Který český film nebo seriál zná snad úplně každý?",
+    "file": "f13c6a5bc3c1b14d.mp3"
+  },
+  {
+    "id": "10478ac72e5bd351",
+    "qid": 73,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co lidé nejčastěji hledají na Googlu pozdě v noci?",
+    "file": "10478ac72e5bd351.mp3"
+  },
+  {
+    "id": "33264ebf21d3131b",
+    "qid": 74,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Kterou domácí práci většina lidí nejvíc nesnáší?",
+    "file": "33264ebf21d3131b.mp3"
+  },
+  {
+    "id": "7eac8e66732cb721",
+    "qid": 75,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaký suvenýr si Češi nejčastěji vozí z dovolené?",
+    "file": "7eac8e66732cb721.mp3"
+  },
+  {
+    "id": "bf226e884f6d1d82",
+    "qid": 76,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co lidé dělají, když ve tři ráno nemůžou usnout?",
+    "file": "bf226e884f6d1d82.mp3"
+  },
+  {
+    "id": "9aefdadd7675c226",
+    "qid": 77,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co vám nesmí chybět v domácí lékárničce?",
+    "file": "9aefdadd7675c226.mp3"
+  },
+  {
+    "id": "9632abbb3e146c9e",
+    "qid": 78,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Za co Češi nejčastěji dostávají pokutu?",
+    "file": "9632abbb3e146c9e.mp3"
+  },
+  {
+    "id": "219e7b63b76cf539",
+    "qid": 79,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co se nejčastěji rozbije nebo ztratí na párty?",
+    "file": "219e7b63b76cf539.mp3"
+  },
+  {
+    "id": "e049dec4ed7a7047",
+    "qid": 80,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co si Češi dávají, když je přepadne noční hlad po návratu domů?",
+    "file": "e049dec4ed7a7047.mp3"
+  },
+  {
+    "id": "a37d411933e43676",
+    "qid": 81,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co Češi nejčastěji dělají v neděli odpoledne?",
+    "file": "a37d411933e43676.mp3"
+  },
+  {
+    "id": "902f1698459f394d",
+    "qid": 82,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jakou polévku mají Češi nejradši?",
+    "file": "902f1698459f394d.mp3"
+  },
+  {
+    "id": "5e149bdfd16aa504",
+    "qid": 83,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jakou drobnou lež říká snad každý dospělý?",
+    "file": "5e149bdfd16aa504.mp3"
+  },
+  {
+    "id": "307d7626027a3d17",
+    "qid": 84,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co lidé nejčastěji kupují v supermarketu ve slevě / v akci?",
+    "file": "307d7626027a3d17.mp3"
+  },
+  {
+    "id": "7f4997180f614aac",
+    "qid": 85,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaké hudební nástroje zkouší děti nejčastěji v ZUŠce?",
+    "file": "7f4997180f614aac.mp3"
+  },
+  {
+    "id": "e2a431163fc219d2",
+    "qid": 86,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co zaručeně najdete v kapse nebo kabelce babičky?",
+    "file": "e2a431163fc219d2.mp3"
+  },
+  {
+    "id": "11de56611983da6d",
+    "qid": 87,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaký typ člověka potkáte na každém firemním večírku?",
+    "file": "11de56611983da6d.mp3"
+  },
+  {
+    "id": "a06481686a4e463c",
+    "qid": 88,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Bez jaké přílohy si Češi neumí představit oběd?",
+    "file": "a06481686a4e463c.mp3"
+  },
+  {
+    "id": "569e0988127c56f5",
+    "qid": 89,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co lidé nejčastěji ztrácí doma?",
+    "file": "569e0988127c56f5.mp3"
+  },
+  {
+    "id": "ceeca70de549f2f5",
+    "qid": 90,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Čím vás dokáže vytočit kolega v práci?",
+    "file": "ceeca70de549f2f5.mp3"
+  },
+  {
+    "id": "ffaa9a2ab014d8f7",
+    "qid": 91,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaký sport nebo aktivitu Češi nejradši dělají o víkendu venku?",
+    "file": "ffaa9a2ab014d8f7.mp3"
+  },
+  {
+    "id": "51b28e14ec7fac4e",
+    "qid": 92,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaký nealkoholický nápoj si Češi nejčastěji dávají v restauraci?",
+    "file": "51b28e14ec7fac4e.mp3"
+  },
+  {
+    "id": "37b5f2fa6abf4520",
+    "qid": 93,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co lidé odkládají až od pondělí nebo od nového roku?",
+    "file": "37b5f2fa6abf4520.mp3"
+  },
+  {
+    "id": "e3d553db875be654",
+    "qid": 94,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co je největší trapas, který se může stát na veřejnosti?",
+    "file": "e3d553db875be654.mp3"
+  },
+  {
+    "id": "4fb266dbb7d20f89",
+    "qid": 95,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Kterou stolní nebo karetní hru hrála snad každá česká rodina?",
+    "file": "4fb266dbb7d20f89.mp3"
+  },
+  {
+    "id": "f28d6ed52fe7d404",
+    "qid": 96,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co lidé dělají v čekárně u doktora?",
+    "file": "f28d6ed52fe7d404.mp3"
+  },
+  {
+    "id": "53e99c9d57501620",
+    "qid": 97,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jakou sladkost nebo dezert si Češi nejčastěji dávají ke kávě?",
+    "file": "53e99c9d57501620.mp3"
+  },
+  {
+    "id": "3a7a1f7d86f7b3b1",
+    "qid": 98,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Kam jedou Češi nejčastěji na rozlučku se svobodou?",
+    "file": "3a7a1f7d86f7b3b1.mp3"
+  },
+  {
+    "id": "1355ea002137f6ce",
+    "qid": 99,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nesmí chybět v kufru, když jedete na letní dovolenou k moři?",
+    "file": "1355ea002137f6ce.mp3"
+  },
+  {
+    "id": "17ceb7dae9eeea62",
+    "qid": 100,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co vás spolehlivě potěší po náročném dni v práci?",
+    "file": "17ceb7dae9eeea62.mp3"
+  },
+  {
+    "id": "13d0dd64172ae0fb",
+    "qid": 101,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Kvůli čemu se české páry nejčastěji hádají doma?",
+    "file": "13d0dd64172ae0fb.mp3"
+  },
+  {
+    "id": "477a72af4a22f9b7",
+    "qid": 102,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nejvíc štve ženy na partnerech v koupelně?",
+    "file": "477a72af4a22f9b7.mp3"
+  },
+  {
+    "id": "404a17bf404425a9",
+    "qid": 103,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co naopak nejvíc štve muže na partnerkách v koupelně?",
+    "file": "404a17bf404425a9.mp3"
+  },
+  {
+    "id": "66459db3b248e4fe",
+    "qid": 104,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co podle časopisů spolehlivě zabíjí vášeň v dlouhodobém vztahu?",
+    "file": "66459db3b248e4fe.mp3"
+  },
+  {
+    "id": "dc32764bbc5766cb",
+    "qid": 105,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaký je podle Čechů největší signál, že nastala tichá domácnost?",
+    "file": "dc32764bbc5766cb.mp3"
+  },
+  {
+    "id": "f6a38224706a0983",
+    "qid": 106,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaké jsou nejhorší věci na bydlení s tchyní pod jednou střechou?",
+    "file": "f6a38224706a0983.mp3"
+  },
+  {
+    "id": "0ff9ae0d6e78c559",
+    "qid": 107,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co ženy tajně kontrolují nebo dělají, když partner odejde do sprchy?",
+    "file": "0ff9ae0d6e78c559.mp3"
+  },
+  {
+    "id": "062696ac6c96e74d",
+    "qid": 108,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jakou větu by muž nikdy neměl říct ženě?",
+    "file": "062696ac6c96e74d.mp3"
+  },
+  {
+    "id": "a3bb731f4a5ed665",
+    "qid": 109,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co ženy podle průzkumů nejčastěji dělají v kuchyni kromě vaření?",
+    "file": "a3bb731f4a5ed665.mp3"
+  },
+  {
+    "id": "b21fb65c669a0b67",
+    "qid": 110,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co zaručeně způsobí hádku při společném nakupování?",
+    "file": "b21fb65c669a0b67.mp3"
+  },
+  {
+    "id": "d4b0701f6e794482",
+    "qid": 111,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Které domácí spotřebiče zachraňují české manželství?",
+    "file": "d4b0701f6e794482.mp3"
+  },
+  {
+    "id": "89891c7cd14a9058",
+    "qid": 112,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co Češi nejčastěji vyčítají partnerovi ohledně dětí?",
+    "file": "89891c7cd14a9058.mp3"
+  },
+  {
+    "id": "6a59a764f371dc85",
+    "qid": 113,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co podle žen muži absolutně neumí najít, i když to mají před nosem?",
+    "file": "6a59a764f371dc85.mp3"
+  },
+  {
+    "id": "07918234407c2d50",
+    "qid": 114,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co lidé nejraději dělají, když konečně uspí děti?",
+    "file": "07918234407c2d50.mp3"
+  },
+  {
+    "id": "6e87b815c55efe9f",
+    "qid": 115,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaký dárek od muže dokáže ženu spolehlivě naštvat?",
+    "file": "6e87b815c55efe9f.mp3"
+  },
+  {
+    "id": "520a17307fa544d2",
+    "qid": 116,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co podle článků nejvíc vadí lidem při návštěvě u příbuzných?",
+    "file": "520a17307fa544d2.mp3"
+  },
+  {
+    "id": "6248c5d7381e1129",
+    "qid": 117,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co si lidé nejčastěji všímají na prvním rande?",
+    "file": "6248c5d7381e1129.mp3"
+  },
+  {
+    "id": "df6e9744a3875471",
+    "qid": 118,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaké jsou typické věci, které má žena na nočním stolku?",
+    "file": "df6e9744a3875471.mp3"
+  },
+  {
+    "id": "9b8ba8dd83e5d5ba",
+    "qid": 119,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co má naopak typický český muž na nočním stolku?",
+    "file": "9b8ba8dd83e5d5ba.mp3"
+  },
+  {
+    "id": "582aae903c6b7df6",
+    "qid": 120,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaký je nejčastější důvod k rozchodu podle českých diskuzí?",
+    "file": "582aae903c6b7df6.mp3"
+  },
+  {
+    "id": "f408eb73026d4999",
+    "qid": 121,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co ženy dělají předtím, než jdou na nákup oblečení?",
+    "file": "f408eb73026d4999.mp3"
+  },
+  {
+    "id": "c395d16dd9521051",
+    "qid": 122,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaký je nejoblíbenější způsob, jak si Češi dobíjejí baterky o víkendu?",
+    "file": "c395d16dd9521051.mp3"
+  },
+  {
+    "id": "726976ff9bf20aef",
+    "qid": 123,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co podle průzkumů lidé nejčastěji dělají při hádce po SMS?",
+    "file": "726976ff9bf20aef.mp3"
+  },
+  {
+    "id": "b817325e8963dee0",
+    "qid": 124,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Které domácí pravidlo se v rodinách nejčastěji porušuje?",
+    "file": "b817325e8963dee0.mp3"
+  },
+  {
+    "id": "b0689c07aac804cd",
+    "qid": 125,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co podle časopisů nesmí chybět v perfektní koupelně?",
+    "file": "b0689c07aac804cd.mp3"
+  },
+  {
+    "id": "5aa855d0601a3ffd",
+    "qid": 126,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Čeho Češi podle stavebních článků nejčastěji litují po postavení domu?",
+    "file": "5aa855d0601a3ffd.mp3"
+  },
+  {
+    "id": "7ef5575fe780c9e7",
+    "qid": 127,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaké nářadí má doma v kufříku snad každý český kutil?",
+    "file": "7ef5575fe780c9e7.mp3"
+  },
+  {
+    "id": "6e5c07b6a957b51d",
+    "qid": 128,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co na zahradě spolehlivě ničí nervy českým zahrádkářům?",
+    "file": "6e5c07b6a957b51d.mp3"
+  },
+  {
+    "id": "11996b2bda17b6e4",
+    "qid": 129,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nejčastěji hromadí Češi v garáži, dílně nebo sklepě co kdyby se to hodilo?",
+    "file": "11996b2bda17b6e4.mp3"
+  },
+  {
+    "id": "3e30314f5c12b59e",
+    "qid": 130,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jakou věcí opraví český kutil úplně všechno?",
+    "file": "3e30314f5c12b59e.mp3"
+  },
+  {
+    "id": "bc5f8834b29e5bca",
+    "qid": 131,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co zaručeně pěstují Češi na zahradě nebo na balkoně?",
+    "file": "bc5f8834b29e5bca.mp3"
+  },
+  {
+    "id": "f13248651ce15c24",
+    "qid": 132,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co se zaručeně pokazí při skládání nábytku z IKEA?",
+    "file": "f13248651ce15c24.mp3"
+  },
+  {
+    "id": "e48d60713013170b",
+    "qid": 133,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co dělá český kutil jako první, když koupí nový dům nebo chalupu?",
+    "file": "e48d60713013170b.mp3"
+  },
+  {
+    "id": "09532fd215e823ad",
+    "qid": 134,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaká babská rada se v Česku pořád používá v domácnosti?",
+    "file": "09532fd215e823ad.mp3"
+  },
+  {
+    "id": "fb9a4dc1faf8566f",
+    "qid": 135,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co Češi nejčastěji topí v kamnech nebo krbu na chalupě?",
+    "file": "fb9a4dc1faf8566f.mp3"
+  },
+  {
+    "id": "ee8ade5a1622fbd4",
+    "qid": 136,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co na vás zaručeně číhá při rekonstrukci bytu v paneláku?",
+    "file": "ee8ade5a1622fbd4.mp3"
+  },
+  {
+    "id": "5343ae38b65656f6",
+    "qid": 137,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nesmí chybět na ideální české terase nebo pod pergolou?",
+    "file": "5343ae38b65656f6.mp3"
+  },
+  {
+    "id": "deb04f925bf4ca0f",
+    "qid": 138,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co v domě nebo bytě nejčastěji začne vrzat, kapat nebo zlobit?",
+    "file": "deb04f925bf4ca0f.mp3"
+  },
+  {
+    "id": "caaa37ea82fbcf39",
+    "qid": 139,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Který obchod pro kutily znají Češi nejlépe?",
+    "file": "caaa37ea82fbcf39.mp3"
+  },
+  {
+    "id": "275ecfdfd0c83520",
+    "qid": 140,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co se typicky ozývá na české vesnici v sobotu dopoledne?",
+    "file": "275ecfdfd0c83520.mp3"
+  },
+  {
+    "id": "603bc00b78c243b2",
+    "qid": 141,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jakou věc lidé nejčastěji kupují do nového domu, ale pak ji skoro nepoužívají?",
+    "file": "603bc00b78c243b2.mp3"
+  },
+  {
+    "id": "41285354352474ed",
+    "qid": 142,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co Češi nejčastěji staví svépomocí na zahradě?",
+    "file": "41285354352474ed.mp3"
+  },
+  {
+    "id": "b17aad4d51832be9",
+    "qid": 143,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co podle kutilů nikdy nejde odšroubovat nebo sundat?",
+    "file": "b17aad4d51832be9.mp3"
+  },
+  {
+    "id": "1f554e7c558b7121",
+    "qid": 144,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co lidé nejčastěji dělají, když jim v bytě praskne žárovka nebo vypadne elektřina?",
+    "file": "1f554e7c558b7121.mp3"
+  },
+  {
+    "id": "eec58f2e01a3c4d2",
+    "qid": 145,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaká pokojová rostlina přežije i u naprostého zapomnětlivce?",
+    "file": "eec58f2e01a3c4d2.mp3"
+  },
+  {
+    "id": "8725ba116babe99c",
+    "qid": 146,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nejčastěji najdete na českém balkoně?",
+    "file": "8725ba116babe99c.mp3"
+  },
+  {
+    "id": "d62c35e56178d4de",
+    "qid": 147,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Která věc v autě se nejčastěji rozbije nebo vypotřebuje zrovna, když spěcháte?",
+    "file": "d62c35e56178d4de.mp3"
+  },
+  {
+    "id": "7b1201a6b857221e",
+    "qid": 148,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co si Češi nejčastěji půjčují od sousedů?",
+    "file": "7b1201a6b857221e.mp3"
+  },
+  {
+    "id": "8857c15852bfc06e",
+    "qid": 149,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co uděláte jako první, když přijedete na jarní chalupu po zimě?",
+    "file": "8857c15852bfc06e.mp3"
+  },
+  {
+    "id": "d3c2ad5ce72adc21",
+    "qid": 150,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jakou větu nesnáší každý řemeslník od zákazníka?",
+    "file": "d3c2ad5ce72adc21.mp3"
+  },
+  {
+    "id": "241a7bd3823b9595",
+    "qid": 151,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaké koření nesmí chybět v žádné české kuchyni?",
+    "file": "241a7bd3823b9595.mp3"
+  },
+  {
+    "id": "c8679f895c332e08",
+    "qid": 152,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co se vám nejčastěji připálí nebo pokazí při vaření?",
+    "file": "c8679f895c332e08.mp3"
+  },
+  {
+    "id": "0a05c5f66e9e955c",
+    "qid": 153,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co si Češi uvaří, když je lednice skoro prázdná?",
+    "file": "0a05c5f66e9e955c.mp3"
+  },
+  {
+    "id": "49d5bbbd85448c38",
+    "qid": 154,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaká je typická česká snídaně?",
+    "file": "49d5bbbd85448c38.mp3"
+  },
+  {
+    "id": "654040e7afc51b45",
+    "qid": 155,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "O jaké přísadě do bramborového salátu se Češi nejvíc hádají?",
+    "file": "654040e7afc51b45.mp3"
+  },
+  {
+    "id": "9f2369770a2d3fb1",
+    "qid": 156,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Které jídlo ze školní jídelny budí největší trauma?",
+    "file": "9f2369770a2d3fb1.mp3"
+  },
+  {
+    "id": "562dc4a832ae620b",
+    "qid": 157,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co si Češi dávají na topinku?",
+    "file": "562dc4a832ae620b.mp3"
+  },
+  {
+    "id": "444c5d280a59ec20",
+    "qid": 158,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Kterou houbu hledá v lese každý český houbař?",
+    "file": "444c5d280a59ec20.mp3"
+  },
+  {
+    "id": "89d1adc31173040d",
+    "qid": 159,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co uděláte se starým, tvrdým chlebem nebo rohlíky?",
+    "file": "89d1adc31173040d.mp3"
+  },
+  {
+    "id": "5e4062323b2982e5",
+    "qid": 160,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jakou pomazánku umí připravit snad každá česká domácnost?",
+    "file": "5e4062323b2982e5.mp3"
+  },
+  {
+    "id": "4bf67606d5b3ef5d",
+    "qid": 161,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaké letní ovoce je u Čechů naprostá jednička?",
+    "file": "4bf67606d5b3ef5d.mp3"
+  },
+  {
+    "id": "b92f58c8406c2ff8",
+    "qid": 162,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co si Češi dávají, když na ně leze rýma nebo nachlazení?",
+    "file": "b92f58c8406c2ff8.mp3"
+  },
+  {
+    "id": "3b45e1d9ef6a3830",
+    "qid": 163,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nejčastěji najdete v krabičce na oběd do práce?",
+    "file": "3b45e1d9ef6a3830.mp3"
+  },
+  {
+    "id": "8ba312cd86ee8617",
+    "qid": 164,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co vás spolehlivě naštve v restauraci?",
+    "file": "8ba312cd86ee8617.mp3"
+  },
+  {
+    "id": "082705fddfae6e74",
+    "qid": 165,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaká příchuť zmrzliny je u Čechů nejoblíbenější?",
+    "file": "082705fddfae6e74.mp3"
+  },
+  {
+    "id": "823bfe29ff3636f1",
+    "qid": 166,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Které vánoční cukroví zmizí z tácu jako první?",
+    "file": "823bfe29ff3636f1.mp3"
+  },
+  {
+    "id": "b48785a2953a4b6e",
+    "qid": 167,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jakou kávu si Češi nejčastěji objednávají v kavárně?",
+    "file": "b48785a2953a4b6e.mp3"
+  },
+  {
+    "id": "c56f4aedbd0168ca",
+    "qid": 168,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co na pizzu podle lidí rozhodně nepatří?",
+    "file": "c56f4aedbd0168ca.mp3"
+  },
+  {
+    "id": "943172a72ccd4d91",
+    "qid": 169,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nejčastěji pečou české babičky?",
+    "file": "943172a72ccd4d91.mp3"
+  },
+  {
+    "id": "b57c7e9f4ec690ba",
+    "qid": 170,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co si Češi berou do kina nebo k filmu doma na chroupání?",
+    "file": "b57c7e9f4ec690ba.mp3"
+  },
+  {
+    "id": "c23b50d8ca59e172",
+    "qid": 171,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaký alkoholický drink se nejčastěji pije na letní párty v Česku?",
+    "file": "c23b50d8ca59e172.mp3"
+  },
+  {
+    "id": "778a2e3b4cfda545",
+    "qid": 172,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Která zelenina se nejčastěji objevuje v české kuchyni?",
+    "file": "778a2e3b4cfda545.mp3"
+  },
+  {
+    "id": "bc630673b6dcc1a9",
+    "qid": 173,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co podle kuchařek nejčastěji chybí, když už stojíte u plotny?",
+    "file": "bc630673b6dcc1a9.mp3"
+  },
+  {
+    "id": "6c743bbbe697cb6d",
+    "qid": 174,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaké jídlo Češi milují jíst studené přímo z lednice?",
+    "file": "6c743bbbe697cb6d.mp3"
+  },
+  {
+    "id": "cdd7a3144cf342d5",
+    "qid": 175,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaký je nejoblíbenější omáčkový pokrm v Česku?",
+    "file": "cdd7a3144cf342d5.mp3"
+  },
+  {
+    "id": "b699bdef7b1fb613",
+    "qid": 176,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Podle čeho spolehlivě poznáte českého turistu v zahraničí?",
+    "file": "b699bdef7b1fb613.mp3"
+  },
+  {
+    "id": "0f2cb36df47405ce",
+    "qid": 177,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "O čem se Češi nejčastěji baví v hospodě?",
+    "file": "0f2cb36df47405ce.mp3"
+  },
+  {
+    "id": "e5225da80837a561",
+    "qid": 178,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co Češi udělají první teplý jarní víkend?",
+    "file": "e5225da80837a561.mp3"
+  },
+  {
+    "id": "1e262e3844c623bc",
+    "qid": 179,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Která česká kapela nebo zpěvák zaručeně zní na každé svatbě či zábavě?",
+    "file": "1e262e3844c623bc.mp3"
+  },
+  {
+    "id": "f3fe4ec14afdd4fc",
+    "qid": 180,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co udělají rodiče, když mají najednou celý den volno bez dětí?",
+    "file": "f3fe4ec14afdd4fc.mp3"
+  },
+  {
+    "id": "0c38e7a4d6637ec5",
+    "qid": 181,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jakým způsobem Češi nejčastěji šetří peníze?",
+    "file": "0c38e7a4d6637ec5.mp3"
+  },
+  {
+    "id": "5b675ba9421c5e2f",
+    "qid": 182,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co vás spolehlivě vytočí ve skupinovém chatu?",
+    "file": "5b675ba9421c5e2f.mp3"
+  },
+  {
+    "id": "8b136203fb7e1265",
+    "qid": 184,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Podle čeho poznáte, že už oficiálně stárnete?",
+    "file": "8b136203fb7e1265.mp3"
+  },
+  {
+    "id": "a9a4487403ce45d0",
+    "qid": 185,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co vás spolehlivě štve při životě v paneláku?",
+    "file": "a9a4487403ce45d0.mp3"
+  },
+  {
+    "id": "99140a112bf0e54a",
+    "qid": 186,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nejčastěji děláte v neděli večer, když si vzpomenete na pondělí?",
+    "file": "99140a112bf0e54a.mp3"
+  },
+  {
+    "id": "f945db24f95c8830",
+    "qid": 187,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Který zvuk z hospody vám zaručeně připomene, že už je po půlnoci?",
+    "file": "f945db24f95c8830.mp3"
+  },
+  {
+    "id": "2159c8b2dd9055ce",
+    "qid": 188,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co si Češi nejčastěji naordinují sami místo návštěvy doktora?",
+    "file": "2159c8b2dd9055ce.mp3"
+  },
+  {
+    "id": "8eb49f08abb6ccbc",
+    "qid": 189,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nejčastěji zapomenete koupit nebo zařídit těsně před odjezdem na dovolenou?",
+    "file": "8eb49f08abb6ccbc.mp3"
+  },
+  {
+    "id": "48c4c151756ab1a1",
+    "qid": 190,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Která letní destinace u moře je u Čechů absolutní klasika?",
+    "file": "48c4c151756ab1a1.mp3"
+  },
+  {
+    "id": "b468ec1b33fea951",
+    "qid": 191,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co zaručeně zkazí společný rodinný výlet?",
+    "file": "b468ec1b33fea951.mp3"
+  },
+  {
+    "id": "d013da19589aca18",
+    "qid": 192,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Která věc na cvičení doma skončí nejčastěji jako věšák na prádlo?",
+    "file": "d013da19589aca18.mp3"
+  },
+  {
+    "id": "0b81d427733d5af0",
+    "qid": 193,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co dělají Češi, když čekají na kurýra s balíkem?",
+    "file": "0b81d427733d5af0.mp3"
+  },
+  {
+    "id": "43e6c13da36c335c",
+    "qid": 194,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Která tradice je v Česku typická pro Velikonoce?",
+    "file": "43e6c13da36c335c.mp3"
+  },
+  {
+    "id": "2a2b3391e2b2e416",
+    "qid": 195,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaká je nejčastější reakce, když někdo přijde domů s novým účesem?",
+    "file": "2a2b3391e2b2e416.mp3"
+  },
+  {
+    "id": "be9aa6d103de1a20",
+    "qid": 196,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nejčastěji mažou lidé z mobilu, když jim dojde místo?",
+    "file": "be9aa6d103de1a20.mp3"
+  },
+  {
+    "id": "c49128ee1223acb3",
+    "qid": 197,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Která drobná věc udělá Čechům největší radost po příchodu z práce?",
+    "file": "c49128ee1223acb3.mp3"
+  },
+  {
+    "id": "9af7af091b6a008d",
+    "qid": 198,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaké povolání je podle Čechů nejvíc stresující?",
+    "file": "9af7af091b6a008d.mp3"
+  },
+  {
+    "id": "e4abbe6ab1592a5b",
+    "qid": 199,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co udělá většina Čechů jako první, když přijde domů?",
+    "file": "e4abbe6ab1592a5b.mp3"
+  },
+  {
+    "id": "2c5f05d0c071f372",
+    "qid": 200,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jakou výmluvu Češi nejčastěji použijí, aby si dali jedno malé?",
+    "file": "2c5f05d0c071f372.mp3"
+  },
+  {
+    "id": "fab718a982e91f7a",
+    "qid": 201,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Které předsevzetí moje dítě nikdy nebude… rodiče nejrychleji poruší?",
+    "file": "fab718a982e91f7a.mp3"
+  },
+  {
+    "id": "2d5406d6cefb29c3",
+    "qid": 203,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co maminky na mateřské nejvíc psychicky vyčerpává?",
+    "file": "2d5406d6cefb29c3.mp3"
+  },
+  {
+    "id": "7056cebdbdb612eb",
+    "qid": 204,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jak to mívají české páry s penězi a bankovním účtem?",
+    "file": "7056cebdbdb612eb.mp3"
+  },
+  {
+    "id": "499649a528eaa765",
+    "qid": 206,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co babičky tajně dávají vnoučatům, i když to rodiče zakázali?",
+    "file": "499649a528eaa765.mp3"
+  },
+  {
+    "id": "bc282b9813693055",
+    "qid": 207,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Kvůli jaké naprosté blbosti se dokáže pohádat celá rodina?",
+    "file": "bc282b9813693055.mp3"
+  },
+  {
+    "id": "5cbe6aad3b7a947b",
+    "qid": 208,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co najdete v každé správné české kuchyni ve skříňce pod dřezem?",
+    "file": "5cbe6aad3b7a947b.mp3"
+  },
+  {
+    "id": "f3d438cf873c17ae",
+    "qid": 209,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jakou věc z e-shopu nebo slevy nejčastěji reklamujete nebo vracíte?",
+    "file": "f3d438cf873c17ae.mp3"
+  },
+  {
+    "id": "1e5ca1a885ed2e5e",
+    "qid": 210,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jakou trapnou přezdívkou si říkají zamilované české páry?",
+    "file": "1e5ca1a885ed2e5e.mp3"
+  },
+  {
+    "id": "88a4c13083886afb",
+    "qid": 211,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Na co si rodiče nejčastěji stěžují ohledně školky?",
+    "file": "88a4c13083886afb.mp3"
+  },
+  {
+    "id": "e203d873b8b25313",
+    "qid": 212,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nejčastěji spustí hádku u štědrovečerní večeře?",
+    "file": "e203d873b8b25313.mp3"
+  },
+  {
+    "id": "6ca624f1a7cfc326",
+    "qid": 213,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nejvíc komplikuje hledání bytu do nájmu v Česku?",
+    "file": "6ca624f1a7cfc326.mp3"
+  },
+  {
+    "id": "28ea181aeac5d138",
+    "qid": 214,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co vás spolehlivě vytočí při návštěvě české pošty nebo úřadu?",
+    "file": "28ea181aeac5d138.mp3"
+  },
+  {
+    "id": "8b1f8d2f5c6b311d",
+    "qid": 215,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Kvůli čemu se sousedé v Česku hádají v kočárkárně nebo na chodbě?",
+    "file": "8b1f8d2f5c6b311d.mp3"
+  },
+  {
+    "id": "ef86d3429a79f2e5",
+    "qid": 216,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nejčastěji vyleze z lednice babičky při neohlášené návštěvě?",
+    "file": "ef86d3429a79f2e5.mp3"
+  },
+  {
+    "id": "5dea1f05a814b9e4",
+    "qid": 217,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Kterou větu jsme všichni slýchali v dětství od rodičů?",
+    "file": "5dea1f05a814b9e4.mp3"
+  },
+  {
+    "id": "b4b1b8977892da6a",
+    "qid": 218,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jakou věc nejčastěji zapomenou děti ve školce nebo na táboře?",
+    "file": "b4b1b8977892da6a.mp3"
+  },
+  {
+    "id": "66686acd549df489",
+    "qid": 219,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nejčastěji přinese dítě z prvního dne v novém kroužku nebo táboře?",
+    "file": "66686acd549df489.mp3"
+  },
+  {
+    "id": "f5b14b9db88de20e",
+    "qid": 220,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaká je nejčastější těhotenská chuť podle českých maminek?",
+    "file": "f5b14b9db88de20e.mp3"
+  },
+  {
+    "id": "536a7b5844b2a094",
+    "qid": 221,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Podle čeho Češi nejčastěji vybírají jméno pro miminko?",
+    "file": "536a7b5844b2a094.mp3"
+  },
+  {
+    "id": "a6961f136d1ad75e",
+    "qid": 222,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nejčastěji najdete na dětském přeplněném psacím stole?",
+    "file": "a6961f136d1ad75e.mp3"
+  },
+  {
+    "id": "2294d72a42fe5a79",
+    "qid": 223,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co dělají čeští rodiče, když chtějí mít pět minut klid?",
+    "file": "2294d72a42fe5a79.mp3"
+  },
+  {
+    "id": "e9baad67bd31e719",
+    "qid": 224,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaká věc se v rodinné kase nejčastěji prodraží u dětí?",
+    "file": "e9baad67bd31e719.mp3"
+  },
+  {
+    "id": "11b9bebe91b1f98e",
+    "qid": 225,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co zaručeně uslyšíte od české babičky při odchodu z návštěvy?",
+    "file": "11b9bebe91b1f98e.mp3"
+  },
+  {
+    "id": "4e795b518a6c1487",
+    "qid": 226,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nikdy nevyjde z módy na české základní škole?",
+    "file": "4e795b518a6c1487.mp3"
+  },
+  {
+    "id": "b180def5f16f34eb",
+    "qid": 227,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nesmí chybět na ideální rodinné fotce z dovolené?",
+    "file": "b180def5f16f34eb.mp3"
+  },
+  {
+    "id": "0c10b075b67f6a07",
+    "qid": 228,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co děti nejvíc baví na prázdninách u babičky a dědy?",
+    "file": "0c10b075b67f6a07.mp3"
+  },
+  {
+    "id": "9e60a3d2542c0260",
+    "qid": 229,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Které domácí pravidlo mají české mámy zapsané v srdci?",
+    "file": "9e60a3d2542c0260.mp3"
+  },
+  {
+    "id": "871fba46a34d39a6",
+    "qid": 230,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nejčastěji visí na české lednici?",
+    "file": "871fba46a34d39a6.mp3"
+  },
+  {
+    "id": "7e7a4b8f44527460",
+    "qid": 231,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co zaručeně uslyšíte v inzerátu na ojeté auto v Česku?",
+    "file": "7e7a4b8f44527460.mp3"
+  },
+  {
+    "id": "058d95145b67848c",
+    "qid": 234,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co zaručeně uslyšíte v českém inzerátu na práci jako benefit?",
+    "file": "058d95145b67848c.mp3"
+  },
+  {
+    "id": "e93a4b29d91c3d63",
+    "qid": 235,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaká je nejtypičtější věta na českých internetových diskuzích (Novinky, Seznam)?",
+    "file": "e93a4b29d91c3d63.mp3"
+  },
+  {
+    "id": "cc2b3a9a777b2972",
+    "qid": 236,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co vás spolehlivě vytočí u samoobslužné pokladny v supermarketu?",
+    "file": "cc2b3a9a777b2972.mp3"
+  },
+  {
+    "id": "7bb3ec7d48ba38ec",
+    "qid": 237,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Které jídlo zachraňuje Čechy posledních pět dní před výplatou?",
+    "file": "7bb3ec7d48ba38ec.mp3"
+  },
+  {
+    "id": "d2095830fb7315cd",
+    "qid": 238,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co dělají Češi při dlouhém čekání v open space kanceláři (prokrastinace)?",
+    "file": "d2095830fb7315cd.mp3"
+  },
+  {
+    "id": "83f0f19b798b9a90",
+    "qid": 239,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaká je nejotravnější věc v českých vlacích (ČD)?",
+    "file": "83f0f19b798b9a90.mp3"
+  },
+  {
+    "id": "343ed2fac4b634a4",
+    "qid": 240,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Které slovo nebo frázi slyšíte v každém českém korporátu na meetingu?",
+    "file": "343ed2fac4b634a4.mp3"
+  },
+  {
+    "id": "33cdd65520dad487",
+    "qid": 241,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Která aplikace v telefonu je v Česku skoro v každém mobilu?",
+    "file": "33cdd65520dad487.mp3"
+  },
+  {
+    "id": "4204e179f9c93d11",
+    "qid": 242,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nejčastěji dělají Češi se svým prvním telefonním podvodníkem / scammerem?",
+    "file": "4204e179f9c93d11.mp3"
+  },
+  {
+    "id": "9cebfde49b2f617c",
+    "qid": 245,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co zaručeně najdete v každém českém supermarketu, když něco dali do akce?",
+    "file": "9cebfde49b2f617c.mp3"
+  },
+  {
+    "id": "fb0be55e290e6c27",
+    "qid": 246,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaké jsou typické věci, co lidé kupují na Temu nebo AliExpressu?",
+    "file": "fb0be55e290e6c27.mp3"
+  },
+  {
+    "id": "4d01c7d782960539",
+    "qid": 247,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co si lidé nejčastěji stěžují na český fotbal / hokej?",
+    "file": "4d01c7d782960539.mp3"
+  },
+  {
+    "id": "3dcc3662091f1479",
+    "qid": 248,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nejčastěji dělají studenti na kolejích nebo ve sdíleném bytě?",
+    "file": "3dcc3662091f1479.mp3"
+  },
+  {
+    "id": "e92232f4bc41924a",
+    "qid": 249,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nejčastěji zapomenou Češi na self-checkoutu nebo v obchodě?",
+    "file": "e92232f4bc41924a.mp3"
+  },
+  {
+    "id": "f5f4229cb4098f69",
+    "qid": 251,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nejvíc štve chodce na elektrických koloběžkách a cyklistech ve městě?",
+    "file": "f5f4229cb4098f69.mp3"
+  },
+  {
+    "id": "f87ae69e5c494e29",
+    "qid": 252,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co Češi nejčastěji píší do negativní recenze na Google nebo Heurece?",
+    "file": "f87ae69e5c494e29.mp3"
+  },
+  {
+    "id": "ffc53718847cd59a",
+    "qid": 254,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaké jsou typické věci, co se dějí na české vysoké škole během zkouškového?",
+    "file": "ffc53718847cd59a.mp3"
+  },
+  {
+    "id": "16e29bad56d332ed",
+    "qid": 255,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaká česká slovní přirovnání používáme úplně nejčastěji?",
+    "file": "16e29bad56d332ed.mp3"
+  },
+  {
+    "id": "e973d9f3a2bcfccc",
+    "qid": 256,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nejčastěji děláte na letišti při čekání na letadlo?",
+    "file": "e973d9f3a2bcfccc.mp3"
+  },
+  {
+    "id": "db10898827792182",
+    "qid": 257,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co lidé nejčastěji vylepšují nebo řeší jako první velkou investici do auta?",
+    "file": "db10898827792182.mp3"
+  },
+  {
+    "id": "81c1389a99fa3610",
+    "qid": 258,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co Češi nejvíc řeší při nákupu letní dovolené u cestovky?",
+    "file": "81c1389a99fa3610.mp3"
+  },
+  {
+    "id": "97ade9583f37a32d",
+    "qid": 259,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Které české slovo nebo anglicismus používají mladí a starší mu nerozumí?",
+    "file": "97ade9583f37a32d.mp3"
+  },
+  {
+    "id": "f6f5fd662bcbc5b7",
+    "qid": 260,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co si Češi nejčastěji berou s sebou, když jedou na jednodenní výlet po Česku?",
+    "file": "f6f5fd662bcbc5b7.mp3"
+  },
+  {
+    "id": "4b8870875f58daaa",
+    "qid": 261,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nejčastěji dělají lidé v MHD, aby se nemuseli dívat na ostatní?",
+    "file": "4b8870875f58daaa.mp3"
+  },
+  {
+    "id": "1db601bdf78db803",
+    "qid": 262,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jakou věc nejčastěji lidé kupují, když jdou poprvé zařizovat první byt?",
+    "file": "1db601bdf78db803.mp3"
+  },
+  {
+    "id": "7f2ad82038f3df00",
+    "qid": 263,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaký je nejhorší spolubydlící v českém bytě?",
+    "file": "7f2ad82038f3df00.mp3"
+  },
+  {
+    "id": "7f77c57abbdc1572",
+    "qid": 264,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co lidé nejčastěji zapomenou napsat do pracovního e-mailu?",
+    "file": "7f77c57abbdc1572.mp3"
+  },
+  {
+    "id": "c66b6f2dbe0402b8",
+    "qid": 265,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaká je nejčastější výmluva studentů, když neodevzdají práci včas?",
+    "file": "c66b6f2dbe0402b8.mp3"
+  },
+  {
+    "id": "40d49440949de9b4",
+    "qid": 266,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaké slovo zaručeně najdete v titulku českého bulváru?",
+    "file": "40d49440949de9b4.mp3"
+  },
+  {
+    "id": "b939dada356ff1e3",
+    "qid": 267,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Která česká reality show má nejvíc bizarních a nezapomenutelných momentů?",
+    "file": "b939dada356ff1e3.mp3"
+  },
+  {
+    "id": "db31f123ffbf4e41",
+    "qid": 268,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co se stane v úplně každém díle Výměny manželek?",
+    "file": "db31f123ffbf4e41.mp3"
+  },
+  {
+    "id": "102abace2b513b55",
+    "qid": 269,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nejčastěji pokazí soutěžící v pořadu Prostřeno!?",
+    "file": "102abace2b513b55.mp3"
+  },
+  {
+    "id": "0af124cccd964266",
+    "qid": 270,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Proč Češi sedají do auta a jezdí nakupovat do Polska nebo Německa?",
+    "file": "0af124cccd964266.mp3"
+  },
+  {
+    "id": "a111537dbe218841",
+    "qid": 271,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaké pověře v Česku lidé pořád trochu věří (i když to nepřiznají)?",
+    "file": "a111537dbe218841.mp3"
+  },
+  {
+    "id": "8309f3d44884fc1b",
+    "qid": 272,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jakou zázračnou věc z teleshoppingu nebo reklamy si lidé dřív koupili?",
+    "file": "8309f3d44884fc1b.mp3"
+  },
+  {
+    "id": "29c61008f24f818e",
+    "qid": 273,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co dělají čeští důchodci nejraději jako národní sport?",
+    "file": "29c61008f24f818e.mp3"
+  },
+  {
+    "id": "7e5ac8d67a73707e",
+    "qid": 274,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Na jaký bulvární / clickbait titulek lidé nejčastěji stejně kliknou?",
+    "file": "7e5ac8d67a73707e.mp3"
+  },
+  {
+    "id": "d2e5a0980655cee8",
+    "qid": 275,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaká je nejotravnější televizní reklama, kterou Češi znají nazpaměť?",
+    "file": "d2e5a0980655cee8.mp3"
+  },
+  {
+    "id": "5b9cb8999e318013",
+    "qid": 276,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nejčastěji najdete na půdě nebo u babičky ve skříni jako poklad?",
+    "file": "5b9cb8999e318013.mp3"
+  },
+  {
+    "id": "4be18560ab03fa36",
+    "qid": 277,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jaké téma rozjíždí české diskuzní pořady o zázračných dietách?",
+    "file": "4be18560ab03fa36.mp3"
+  },
+  {
+    "id": "364fcad0edf79ba1",
+    "qid": 278,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Které věci zaručeně uslyšíte na třídním srazu po 15 letech?",
+    "file": "364fcad0edf79ba1.mp3"
+  },
+  {
+    "id": "6905b4c07a4c62ce",
+    "qid": 279,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nejčastěji dělá český řidič v koloně těsně před hranicemi na dovolenou?",
+    "file": "6905b4c07a4c62ce.mp3"
+  },
+  {
+    "id": "d21b795652912d23",
+    "qid": 280,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Které písničky se v Česku vždycky zpívají u táboráku s kytarou?",
+    "file": "d21b795652912d23.mp3"
+  },
+  {
+    "id": "a83f7582c9750f4d",
+    "qid": 281,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co Češi nejčastěji píší v SMS jako odpověď na všechno?",
+    "file": "a83f7582c9750f4d.mp3"
+  },
+  {
+    "id": "dd412f15c2e1147d",
+    "qid": 282,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jakou nejhorší výmluvu slyší revizor v MHD?",
+    "file": "dd412f15c2e1147d.mp3"
+  },
+  {
+    "id": "7dc61485a98b8130",
+    "qid": 283,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co dělá typický český sportovní fanoušek během MS v hokeji?",
+    "file": "7dc61485a98b8130.mp3"
+  },
+  {
+    "id": "2c6243b53614e67a",
+    "qid": 284,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co lidé nejčastěji dělají na vánočních trzích?",
+    "file": "2c6243b53614e67a.mp3"
+  },
+  {
+    "id": "8722faa7259bd1fe",
+    "qid": 285,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co Češi nejčastěji dělají na letním hudebním festivalu?",
+    "file": "8722faa7259bd1fe.mp3"
+  },
+  {
+    "id": "1101504888bd15b3",
+    "qid": 286,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co by udělala většina Čechů jako první, kdyby vyhrála 100 milionů ve Sportce?",
+    "file": "1101504888bd15b3.mp3"
+  },
+  {
+    "id": "61f045a99b200d55",
+    "qid": 287,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Která věc v lázních nebo wellness Čechy zaručeně nadchne?",
+    "file": "61f045a99b200d55.mp3"
+  },
+  {
+    "id": "42c742bfd09a053d",
+    "qid": 288,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nejčastěji vyletí jako aprílový žertík (1. dubna)?",
+    "file": "42c742bfd09a053d.mp3"
+  },
+  {
+    "id": "d5a62c853e8155c8",
+    "qid": 289,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nejčastěji pokazí silvestrovskou oslavu?",
+    "file": "d5a62c853e8155c8.mp3"
+  },
+  {
+    "id": "65a2c255bc0d5cbc",
+    "qid": 290,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jakou větu nejčastěji slyšíte od prodavačky za pokladnou?",
+    "file": "65a2c255bc0d5cbc.mp3"
+  },
+  {
+    "id": "d9befe26ba24e639",
+    "qid": 291,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co v Česku spolehlivě vytvoří obří frontu?",
+    "file": "d9befe26ba24e639.mp3"
+  },
+  {
+    "id": "cf7a71294b97ab78",
+    "qid": 292,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Která hláška dokáže spolehlivě rozproudit debatu na české rodinné oslavě?",
+    "file": "cf7a71294b97ab78.mp3"
+  },
+  {
+    "id": "666f7a2c9239f368",
+    "qid": 293,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co podle průzkumů lidé nejčastěji dělají v neděli při pohledu na hromadu prádla?",
+    "file": "666f7a2c9239f368.mp3"
+  },
+  {
+    "id": "3116a2e84ac977c1",
+    "qid": 294,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Jakou otázku dostane Čech v cizině, jakmile řekne Czech Republic?",
+    "file": "3116a2e84ac977c1.mp3"
+  },
+  {
+    "id": "80419c2ced7565b2",
+    "qid": 296,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nejčastěji nechávají Češi ve skříni, protože jednou do toho zhubnou?",
+    "file": "80419c2ced7565b2.mp3"
+  },
+  {
+    "id": "40e798e71aa8af10",
+    "qid": 297,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Které jídlo nebo surovina podle Čechů nesmí na Vánoce chybět kromě kapra a salátu?",
+    "file": "40e798e71aa8af10.mp3"
+  },
+  {
+    "id": "0ce136194978a61a",
+    "qid": 298,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co dělají Češi se skleněným nebo plastovým obalem od pomazánky / Ramy / jogurtu?",
+    "file": "0ce136194978a61a.mp3"
+  },
+  {
+    "id": "be757b98b1818ec4",
+    "qid": 299,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Co nejčastěji rozesměje nebo rozpláče Čechy u nedělní televize?",
+    "file": "be757b98b1818ec4.mp3"
+  },
+  {
+    "id": "1bbeeced76607754",
+    "qid": 300,
+    "category": "question_classic",
+    "priority": "classic_300",
+    "text": "Proč se podle českých vtipů vůbec vyplatí vstávat ráno z postele?",
+    "file": "1bbeeced76607754.mp3"
+  },
+  {
+    "id": "59370d8b3381e227",
+    "qid": 301,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte něco, co se dá natáhnout nebo napnout",
+    "file": "59370d8b3381e227.mp3"
+  },
+  {
+    "id": "cfafb75172b37bf0",
+    "qid": 302,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte něco, co má zuby, ale nekouše",
+    "file": "cfafb75172b37bf0.mp3"
+  },
+  {
+    "id": "5f23dcb2f54b7d90",
+    "qid": 303,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte něco, co je kulaté a dá se to sníst",
+    "file": "5f23dcb2f54b7d90.mp3"
+  },
+  {
+    "id": "93985291d14a6157",
+    "qid": 304,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte něco, co lidé dělají s očima zavřenýma",
+    "file": "93985291d14a6157.mp3"
+  },
+  {
+    "id": "88bda115c56ad420",
+    "qid": 305,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte něco, co musíte protřepat, než to použijete",
+    "file": "88bda115c56ad420.mp3"
+  },
+  {
+    "id": "3c40474f3da9c344",
+    "qid": 306,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte něco, co se smí pít, i když řídíte auto",
+    "file": "3c40474f3da9c344.mp3"
+  },
+  {
+    "id": "eee6e675d55cd448",
+    "qid": 307,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co si lidé nejčastěji kupují na benzínce v noci?",
+    "file": "eee6e675d55cd448.mp3"
+  },
+  {
+    "id": "8bbc88e2bdf6dcd1",
+    "qid": 308,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte něco, co může prasknout",
+    "file": "8bbc88e2bdf6dcd1.mp3"
+  },
+  {
+    "id": "3a7312f46536b391",
+    "qid": 309,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte něco, z čeho má radost pes",
+    "file": "3a7312f46536b391.mp3"
+  },
+  {
+    "id": "d1fa2de37c4ab5c8",
+    "qid": 310,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte něco, co se musí oloupat",
+    "file": "d1fa2de37c4ab5c8.mp3"
+  },
+  {
+    "id": "0f98b3e8f47ce094",
+    "qid": 311,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte něco, co má člověk ve dvou kusech",
+    "file": "0f98b3e8f47ce094.mp3"
+  },
+  {
+    "id": "7bdb106ff75a0429",
+    "qid": 312,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte něco, co dělá člověk, když má škytavku",
+    "file": "7bdb106ff75a0429.mp3"
+  },
+  {
+    "id": "480bfd7dc8838b59",
+    "qid": 313,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte něco, co se točí",
+    "file": "480bfd7dc8838b59.mp3"
+  },
+  {
+    "id": "fd0a7411b8c6584f",
+    "qid": 314,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte něco, co najdete v hotelovém pokoji",
+    "file": "fd0a7411b8c6584f.mp3"
+  },
+  {
+    "id": "2188c636dc8bb579",
+    "qid": 315,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte něco, co lidé nosí na krku",
+    "file": "2188c636dc8bb579.mp3"
+  },
+  {
+    "id": "824f085cd84c4d4c",
+    "qid": 316,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte zvíře, které chodí pomalu",
+    "file": "824f085cd84c4d4c.mp3"
+  },
+  {
+    "id": "e5652f6eadf9702c",
+    "qid": 317,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte něco, co si lidé nechávají na památku z dětství",
+    "file": "e5652f6eadf9702c.mp3"
+  },
+  {
+    "id": "8f8e229b7833207e",
+    "qid": 318,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte něco, co dělají lidé v noci na diskotéce",
+    "file": "8f8e229b7833207e.mp3"
+  },
+  {
+    "id": "f6fe095dccac181c",
+    "qid": 319,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte něco, co se dá koupit v automatu",
+    "file": "f6fe095dccac181c.mp3"
+  },
+  {
+    "id": "bd90ab4c57fa93a3",
+    "qid": 320,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte něco, co je v tělocvičně nebo posilovně",
+    "file": "bd90ab4c57fa93a3.mp3"
+  },
+  {
+    "id": "ccd01b670851284a",
+    "qid": 321,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte něco, co je žluté a není to ovoce",
+    "file": "ccd01b670851284a.mp3"
+  },
+  {
+    "id": "96f3281877051e36",
+    "qid": 322,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte něco, co lidé křičí na horské dráze",
+    "file": "96f3281877051e36.mp3"
+  },
+  {
+    "id": "7a82938811fca63f",
+    "qid": 323,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte věc, kterou lidé otvírají každou chvíli",
+    "file": "7a82938811fca63f.mp3"
+  },
+  {
+    "id": "c6e4478d874c6313",
+    "qid": 324,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte něco, co má v kapse kouzelník",
+    "file": "c6e4478d874c6313.mp3"
+  },
+  {
+    "id": "648243f83161df9d",
+    "qid": 325,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte jídlo, které se nejčastěji jí rukama",
+    "file": "648243f83161df9d.mp3"
+  },
+  {
+    "id": "b730435d6bad601b",
+    "qid": 326,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte něco, co zaručeně uslyšíte od komentátora fotbalu",
+    "file": "b730435d6bad601b.mp3"
+  },
+  {
+    "id": "d0d27c5db8df4435",
+    "qid": 327,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte něco, co je na noční obloze",
+    "file": "d0d27c5db8df4435.mp3"
+  },
+  {
+    "id": "727ab2fb9357a3cd",
+    "qid": 328,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte něco, co si turisté nejčastěji odnášejí z hotelu",
+    "file": "727ab2fb9357a3cd.mp3"
+  },
+  {
+    "id": "6d40a33336cb89b0",
+    "qid": 329,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte něco, co si lidé nejčastěji dávají vytetovat",
+    "file": "6d40a33336cb89b0.mp3"
+  },
+  {
+    "id": "aecd8c282f8ab86b",
+    "qid": 330,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte něco, co voní, i když se to nedá jíst",
+    "file": "aecd8c282f8ab86b.mp3"
+  },
+  {
+    "id": "ea7eff29c0bf0de7",
+    "qid": 331,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co vás jako první napadne při slově škola?",
+    "file": "ea7eff29c0bf0de7.mp3"
+  },
+  {
+    "id": "c8f469c650b1a591",
+    "qid": 332,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co si lidé nejčastěji berou s sebou na stanování?",
+    "file": "c8f469c650b1a591.mp3"
+  },
+  {
+    "id": "cd73e6c1c972190e",
+    "qid": 333,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte zvíře, které najdete na české farmě",
+    "file": "cd73e6c1c972190e.mp3"
+  },
+  {
+    "id": "0f337c25fe1bdebe",
+    "qid": 334,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co lidé dělají, když uvíznou ve výtahu?",
+    "file": "0f337c25fe1bdebe.mp3"
+  },
+  {
+    "id": "985929397c31b324",
+    "qid": 335,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co vás jako první napadne při slově prázdniny?",
+    "file": "985929397c31b324.mp3"
+  },
+  {
+    "id": "566b70508f1ea1d9",
+    "qid": 336,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co najdete v dětském pískovišti kromě písku?",
+    "file": "566b70508f1ea1d9.mp3"
+  },
+  {
+    "id": "bdbbe432fc9a6f37",
+    "qid": 337,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký je nejčastější zvuk v lese?",
+    "file": "bdbbe432fc9a6f37.mp3"
+  },
+  {
+    "id": "8ee851af6e9308c5",
+    "qid": 338,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co si lidé nejčastěji dávají na zmrzlinový pohár?",
+    "file": "8ee851af6e9308c5.mp3"
+  },
+  {
+    "id": "cb33a8c6d801dc82",
+    "qid": 339,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co udělá řidič, když na semaforu skočí oranžová?",
+    "file": "cb33a8c6d801dc82.mp3"
+  },
+  {
+    "id": "0655d024e7746511",
+    "qid": 340,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co děti nejčastěji sbírají?",
+    "file": "0655d024e7746511.mp3"
+  },
+  {
+    "id": "da9db71740d13100",
+    "qid": 341,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jmenujte něco, co najdete na stadionu při zápase",
+    "file": "da9db71740d13100.mp3"
+  },
+  {
+    "id": "15dc951b581d3955",
+    "qid": 342,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co lidé dělají, když najdou na zemi pětistovku?",
+    "file": "15dc951b581d3955.mp3"
+  },
+  {
+    "id": "6e431fe65fc9b716",
+    "qid": 343,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou věc používají lidé hlavně jen jednou za rok?",
+    "file": "6e431fe65fc9b716.mp3"
+  },
+  {
+    "id": "81c4d5864a31dabe",
+    "qid": 344,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co vás jako první napadne při slově karneval?",
+    "file": "81c4d5864a31dabe.mp3"
+  },
+  {
+    "id": "93dccbd5e71e0b8b",
+    "qid": 345,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co lidé nejčastěji dělají v koupelně před zrcadlem?",
+    "file": "93dccbd5e71e0b8b.mp3"
+  },
+  {
+    "id": "37515bf0fc03335f",
+    "qid": 346,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co najdete na každém dětském hřišti?",
+    "file": "37515bf0fc03335f.mp3"
+  },
+  {
+    "id": "44116ff37f97c73c",
+    "qid": 347,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co lidé dělají, když venku začne nečekaně lít jako z konve?",
+    "file": "44116ff37f97c73c.mp3"
+  },
+  {
+    "id": "959bc0bb3c0568f7",
+    "qid": 348,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký dárek odtajní, že jste na narozeniny zapomněli?",
+    "file": "959bc0bb3c0568f7.mp3"
+  },
+  {
+    "id": "a0d78c1e0894ec18",
+    "qid": 349,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co se může stát, když jdete poprvé lyžovat?",
+    "file": "a0d78c1e0894ec18.mp3"
+  },
+  {
+    "id": "70098afbdeb45499",
+    "qid": 350,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co by lidé udělali, kdyby na jeden den zastavili čas?",
+    "file": "70098afbdeb45499.mp3"
+  },
+  {
+    "id": "37bc2dda7e16a8ec",
+    "qid": 351,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "V jaké poloze Češi nejčastěji spí?",
+    "file": "37bc2dda7e16a8ec.mp3"
+  },
+  {
+    "id": "c2acd712d9d86f5a",
+    "qid": 352,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "V čem Češi nejčastěji spí?",
+    "file": "c2acd712d9d86f5a.mp3"
+  },
+  {
+    "id": "0d71e0b707e3e20f",
+    "qid": 353,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký typ letní dovolené Češi nejraději volí?",
+    "file": "0d71e0b707e3e20f.mp3"
+  },
+  {
+    "id": "af5a2ab40d2c6b09",
+    "qid": 354,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Na které sociální síti tráví Češi nejvíce času?",
+    "file": "af5a2ab40d2c6b09.mp3"
+  },
+  {
+    "id": "600a1ac786718900",
+    "qid": 355,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Který Večerníček znají skoro všichni Češi?",
+    "file": "600a1ac786718900.mp3"
+  },
+  {
+    "id": "9f40ff543b2d57f2",
+    "qid": 356,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký žánr knihy čtou Češi nejraději?",
+    "file": "9f40ff543b2d57f2.mp3"
+  },
+  {
+    "id": "d1e11a9227fa36fd",
+    "qid": 357,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Který zimní sport provozují Češi nejčastěji?",
+    "file": "d1e11a9227fa36fd.mp3"
+  },
+  {
+    "id": "9c60755b0b18716c",
+    "qid": 358,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jakou ozdobu Češi nejčastěji věší na vánoční stromeček?",
+    "file": "9c60755b0b18716c.mp3"
+  },
+  {
+    "id": "89bc2ad4171e609e",
+    "qid": 359,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jak tráví Češi nejraději sobotní večer?",
+    "file": "89bc2ad4171e609e.mp3"
+  },
+  {
+    "id": "b4e96a1d5e038521",
+    "qid": 360,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou ranní věc Češi nejčastěji nestíhají před odchodem?",
+    "file": "b4e96a1d5e038521.mp3"
+  },
+  {
+    "id": "708b8c3a5c3a964a",
+    "qid": 361,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co Češi nejčastěji dělají, když celý víkend prší?",
+    "file": "708b8c3a5c3a964a.mp3"
+  },
+  {
+    "id": "60b3ba11962e61ad",
+    "qid": 362,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Který český hrad nebo zámek Češi nejraději navštěvují?",
+    "file": "60b3ba11962e61ad.mp3"
+  },
+  {
+    "id": "7866a02fc8313317",
+    "qid": 363,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Na jaký hudební žánr chodí Češi nejčastěji na koncert?",
+    "file": "7866a02fc8313317.mp3"
+  },
+  {
+    "id": "30b9ead90db1ba0a",
+    "qid": 364,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký český dárek vozí Češi nejčastěji přátelům do ciziny?",
+    "file": "30b9ead90db1ba0a.mp3"
+  },
+  {
+    "id": "5d05686fe8125e06",
+    "qid": 365,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký druh masa jedí Češi nejčastěji?",
+    "file": "5d05686fe8125e06.mp3"
+  },
+  {
+    "id": "7ff79bac1bb12235",
+    "qid": 366,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jakou květinu kupují Češi nejčastěji jako dárek?",
+    "file": "7ff79bac1bb12235.mp3"
+  },
+  {
+    "id": "9918fd581b342ee9",
+    "qid": 367,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jakou barvu auta preferují Češi nejčastěji?",
+    "file": "9918fd581b342ee9.mp3"
+  },
+  {
+    "id": "7ce29e84d120c788",
+    "qid": 368,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jakou hru hrají Češi nejčastěji v létě na zahradě?",
+    "file": "7ce29e84d120c788.mp3"
+  },
+  {
+    "id": "bb48976f051b57d9",
+    "qid": 369,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký druh pizzy si Češi objednávají nejčastěji?",
+    "file": "bb48976f051b57d9.mp3"
+  },
+  {
+    "id": "3813e20e4eae7097",
+    "qid": 370,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co Češi nejčastěji fotí na dovolené?",
+    "file": "3813e20e4eae7097.mp3"
+  },
+  {
+    "id": "4f379686be4e0446",
+    "qid": 371,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Který typ slevy v letáku přiměje Čechy jít do obchodu?",
+    "file": "4f379686be4e0446.mp3"
+  },
+  {
+    "id": "2179f864dcb348c1",
+    "qid": 372,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou věrnostní kartičku nebo aplikaci má v mobilu skoro každý Čech?",
+    "file": "2179f864dcb348c1.mp3"
+  },
+  {
+    "id": "a615a060e52f419b",
+    "qid": 373,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co nejčastěji nakupují Češi v drogerii?",
+    "file": "a615a060e52f419b.mp3"
+  },
+  {
+    "id": "e25d41a392f7fbfe",
+    "qid": 374,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký zážitkový voucher kupují Češi nejčastěji na Slevomatu?",
+    "file": "e25d41a392f7fbfe.mp3"
+  },
+  {
+    "id": "82a79cb4978bc580",
+    "qid": 375,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Který e-shop používají Češi nejčastěji?",
+    "file": "82a79cb4978bc580.mp3"
+  },
+  {
+    "id": "a324f00fabe04ba0",
+    "qid": 376,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jakým způsobem si Češi nejraději nechávají doručit balík z e-shopu?",
+    "file": "a324f00fabe04ba0.mp3"
+  },
+  {
+    "id": "26c99bcf66f07ca6",
+    "qid": 377,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co Češi nejčastěji porovnávají na Heurece před nákupem?",
+    "file": "26c99bcf66f07ca6.mp3"
+  },
+  {
+    "id": "9f01a9ea94aee1cb",
+    "qid": 378,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou věc kupují české ženy výrazně častěji než muži?",
+    "file": "9f01a9ea94aee1cb.mp3"
+  },
+  {
+    "id": "3ee8221eb2e43c8f",
+    "qid": 379,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou věc kupují čeští muži výrazně častěji než ženy?",
+    "file": "3ee8221eb2e43c8f.mp3"
+  },
+  {
+    "id": "77e1471045878452",
+    "qid": 380,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co Češi nejčastěji nakupují na Vánoce přes internet?",
+    "file": "77e1471045878452.mp3"
+  },
+  {
+    "id": "f371e885b14ffb68",
+    "qid": 381,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Které zboží kupují Češi nejčastěji do zásoby ve velkém balení?",
+    "file": "f371e885b14ffb68.mp3"
+  },
+  {
+    "id": "515f871232c52306",
+    "qid": 382,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Který typ předplatného mají Češi nejčastěji aktivní?",
+    "file": "515f871232c52306.mp3"
+  },
+  {
+    "id": "fa22392e98000db4",
+    "qid": 383,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Které vybavení na zahradu nebo gril kupují Češi nejčastěji na jaře?",
+    "file": "fa22392e98000db4.mp3"
+  },
+  {
+    "id": "c0bb0cc7910b6493",
+    "qid": 384,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký dárek k narozeninám Češi nejčastěji kupují na poslední chvíli?",
+    "file": "c0bb0cc7910b6493.mp3"
+  },
+  {
+    "id": "2383c0cf18456d16",
+    "qid": 385,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Proč Češi nejčastěji opustí nákupní košík v e-shopu bez zaplacení?",
+    "file": "2383c0cf18456d16.mp3"
+  },
+  {
+    "id": "48d3c6e711ff804e",
+    "qid": 386,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co Češi nejčastěji nakupují na farmářských trzích?",
+    "file": "48d3c6e711ff804e.mp3"
+  },
+  {
+    "id": "0a53a5167814ae7f",
+    "qid": 387,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký způsob platby Češi nejčastěji volí v kamenném obchodě?",
+    "file": "0a53a5167814ae7f.mp3"
+  },
+  {
+    "id": "ad32713847f81e7c",
+    "qid": 388,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co si Češi nejčastěji kupují v pekárně hned po ránu?",
+    "file": "ad32713847f81e7c.mp3"
+  },
+  {
+    "id": "fbd5d063701514b0",
+    "qid": 389,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Na co Češi nejčastěji používají umělou inteligenci (AI)?",
+    "file": "fbd5d063701514b0.mp3"
+  },
+  {
+    "id": "62417e9c4173b043",
+    "qid": 391,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co Čechy v práci nejčastěji stresuje?",
+    "file": "62417e9c4173b043.mp3"
+  },
+  {
+    "id": "58804ea4468669fd",
+    "qid": 392,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jakou věc Češi nejčastěji třídí do barevných kontejnerů?",
+    "file": "58804ea4468669fd.mp3"
+  },
+  {
+    "id": "4aa23311796c2856",
+    "qid": 393,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kam Češi nejčastěji ukládají nebo investují své volné peníze?",
+    "file": "4aa23311796c2856.mp3"
+  },
+  {
+    "id": "00ae138dc7855f7d",
+    "qid": 394,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký dopravní prostředek používají Češi nejčastěji na cestu do práce?",
+    "file": "00ae138dc7855f7d.mp3"
+  },
+  {
+    "id": "b8c50d05b6af7bb6",
+    "qid": 395,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterým chytrým zařízením si Češi nejčastěji vylepšili domácnost?",
+    "file": "b8c50d05b6af7bb6.mp3"
+  },
+  {
+    "id": "a9ad227a950a6ab9",
+    "qid": 397,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jakou věc v bance řeší Češi nejčastěji přes mobilní aplikaci?",
+    "file": "a9ad227a950a6ab9.mp3"
+  },
+  {
+    "id": "8c0db95ad43b15ca",
+    "qid": 398,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co Češi nejčastěji dělají pro úsporu energií v domácnosti?",
+    "file": "8c0db95ad43b15ca.mp3"
+  },
+  {
+    "id": "07defdd818bbcdb1",
+    "qid": 399,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jakou bezpečnostní chybu na internetu dělají Češi nejčastěji?",
+    "file": "07defdd818bbcdb1.mp3"
+  },
+  {
+    "id": "080a783523d399da",
+    "qid": 400,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký typ obsahu na internetu Čechy nejvíce unavuje?",
+    "file": "080a783523d399da.mp3"
+  },
+  {
+    "id": "615c519474fdd6da",
+    "qid": 401,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co na domácí párty zmizí ze stolu úplně jako první?",
+    "file": "615c519474fdd6da.mp3"
+  },
+  {
+    "id": "0d8e7a54e4b02674",
+    "qid": 402,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaká hra na pití se hraje nejčastěji na české párty nebo chatě?",
+    "file": "0d8e7a54e4b02674.mp3"
+  },
+  {
+    "id": "897620cbf9ed0099",
+    "qid": 403,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co nejčastěji dělají Češi v pátek večer, když zruší plány venku?",
+    "file": "897620cbf9ed0099.mp3"
+  },
+  {
+    "id": "c695dce4042eb111",
+    "qid": 404,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký je nejčastější typ fotky z pátečního večírku, který ráno najdete v mobilu?",
+    "file": "c695dce4042eb111.mp3"
+  },
+  {
+    "id": "925e48578d68a3c9",
+    "qid": 405,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Která písnička zaručeně roztančí i ty, co tvrdí, že vůbec netancují?",
+    "file": "925e48578d68a3c9.mp3"
+  },
+  {
+    "id": "20d983720eedbb77",
+    "qid": 406,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký panák si Češi nejčastěji dají jako poslední na cestu před odchodem z hospody?",
+    "file": "20d983720eedbb77.mp3"
+  },
+  {
+    "id": "d52018e5f9664776",
+    "qid": 407,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co spolehlivě udělá kamarád, jakmile si dá o tři piva víc?",
+    "file": "d52018e5f9664776.mp3"
+  },
+  {
+    "id": "63e0e75602977c92",
+    "qid": 408,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co se vždycky nejvíc řeší při placení účtu u hospodského stolu pro deset lidí?",
+    "file": "63e0e75602977c92.mp3"
+  },
+  {
+    "id": "70acce2ef0c11f62",
+    "qid": 409,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co se zaručeně stane hostiteli během pořádné domácí oslavy?",
+    "file": "70acce2ef0c11f62.mp3"
+  },
+  {
+    "id": "66067b3e232163e2",
+    "qid": 410,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Který kostým na karneval nebo Halloween se kupuje úplně na poslední chvíli?",
+    "file": "66067b3e232163e2.mp3"
+  },
+  {
+    "id": "667af0620e740d64",
+    "qid": 411,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co nejčastěji najdete ráno v obýváku po velké domácí párty?",
+    "file": "667af0620e740d64.mp3"
+  },
+  {
+    "id": "9e7d11ebf93d417e",
+    "qid": 412,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Která věta v hospodě spolehlivě znamená, že se domů půjde až nad ránem?",
+    "file": "9e7d11ebf93d417e.mp3"
+  },
+  {
+    "id": "4b75e2f60d041304",
+    "qid": 413,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký vtip nebo narážku o Brně zná snad úplně každý Čech?",
+    "file": "4b75e2f60d041304.mp3"
+  },
+  {
+    "id": "5a23550f3ca91fa3",
+    "qid": 414,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Podle čeho spolehlivě poznáte Pražáka poprvé na českém venkově?",
+    "file": "5a23550f3ca91fa3.mp3"
+  },
+  {
+    "id": "eaba03614ee6586c",
+    "qid": 416,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou českou písničku si rádi zazpíváte v autě na plné pecky?",
+    "file": "eaba03614ee6586c.mp3"
+  },
+  {
+    "id": "ef51f2d39a239bcb",
+    "qid": 417,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Které české slovíčko nebo vycpávku slyšíte v běžném rozhovoru úplně pořád?",
+    "file": "ef51f2d39a239bcb.mp3"
+  },
+  {
+    "id": "bc7952d0b5c34c1c",
+    "qid": 418,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co lidé nejčastěji napíšou jako první zprávu na seznamce?",
+    "file": "bc7952d0b5c34c1c.mp3"
+  },
+  {
+    "id": "d1eb954bd904732f",
+    "qid": 419,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Podle čeho v kavárně spolehlivě poznáte, že u vedlejšího stolu probíhá první rande?",
+    "file": "d1eb954bd904732f.mp3"
+  },
+  {
+    "id": "ae7cf20adf0237f1",
+    "qid": 420,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jakou drobnou lež si lidé nejčastěji dávají do profilu na seznamce?",
+    "file": "ae7cf20adf0237f1.mp3"
+  },
+  {
+    "id": "f4e56adfdad51182",
+    "qid": 421,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co lidé horečně dělají posledních deset minut, než k nim poprvé přijde rande domů?",
+    "file": "f4e56adfdad51182.mp3"
+  },
+  {
+    "id": "00d4d8b7f66eba54",
+    "qid": 422,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaká profilová fotka na seznamce spolehlivě odradí největší množství lidí?",
+    "file": "00d4d8b7f66eba54.mp3"
+  },
+  {
+    "id": "2e7fb70fa8731069",
+    "qid": 423,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou drobnou věc si lidé v kanceláři nejčastěji omylem odnesou domů?",
+    "file": "2e7fb70fa8731069.mp3"
+  },
+  {
+    "id": "e2fdb87d909ba673",
+    "qid": 424,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co nejčastěji spustí tiché drama ve firemní kuchyňce?",
+    "file": "e2fdb87d909ba673.mp3"
+  },
+  {
+    "id": "67845d3cc71cc744",
+    "qid": 426,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaká krátká zpráva od šéfa v pátek v 15:55 spolehlivě zkazí víkend?",
+    "file": "67845d3cc71cc744.mp3"
+  },
+  {
+    "id": "0938e13ce7bd1faf",
+    "qid": 427,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co studenti nejčastěji dělají v zadní řadě na ranní přednášce?",
+    "file": "0938e13ce7bd1faf.mp3"
+  },
+  {
+    "id": "9a26b249083c3d78",
+    "qid": 428,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co nejčastěji najdete na dně studentského batohu na konci semestru?",
+    "file": "9a26b249083c3d78.mp3"
+  },
+  {
+    "id": "d866cc93ee655551",
+    "qid": 429,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co parta kamarádů vždycky zapomene koupit na společný víkend na chatě?",
+    "file": "d866cc93ee655551.mp3"
+  },
+  {
+    "id": "933fb3f7c334bb20",
+    "qid": 430,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaká věc spolehlivě rozdělí partu kamarádů při plánování společného víkendu?",
+    "file": "933fb3f7c334bb20.mp3"
+  },
+  {
+    "id": "6d65a84c5b417ea2",
+    "qid": 431,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co udělají Češi na hospodské zahrádce, jakmile začne lehce mrholit?",
+    "file": "6d65a84c5b417ea2.mp3"
+  },
+  {
+    "id": "9a1bb16dec5d80d0",
+    "qid": 432,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaká úplně drobná nehoda doma bolí víc, než by podle všech zákonů měla?",
+    "file": "9a1bb16dec5d80d0.mp3"
+  },
+  {
+    "id": "bc48564c24545980",
+    "qid": 433,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co si lidé nejčastěji řeknou v duchu v kabince při zkoušení oblečení?",
+    "file": "bc48564c24545980.mp3"
+  },
+  {
+    "id": "438d938cf9a93de2",
+    "qid": 434,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Která slavná hláška z českých filmů nebo pohádek zdomácněla i v hospodě?",
+    "file": "438d938cf9a93de2.mp3"
+  },
+  {
+    "id": "b7a3ef15fcf1b429",
+    "qid": 435,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Který zvuk z mobilu spolehlivě naštve úplně všechny lidi v místnosti?",
+    "file": "b7a3ef15fcf1b429.mp3"
+  },
+  {
+    "id": "e5803abfcd65cf76",
+    "qid": 436,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Které slovenské slovo dělá Čechům největší problém pochopit?",
+    "file": "e5803abfcd65cf76.mp3"
+  },
+  {
+    "id": "a453f3360fc95411",
+    "qid": 437,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co si nesmíte zapomenout do batohu na celodenní túru do Vysokých Tater?",
+    "file": "a453f3360fc95411.mp3"
+  },
+  {
+    "id": "6245fbccb127e145",
+    "qid": 438,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Které tradiční slovenské jídlo si Češi i Slováci nejraději dají na horách?",
+    "file": "6245fbccb127e145.mp3"
+  },
+  {
+    "id": "0e05cf5a5b56767c",
+    "qid": 439,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co se spolehlivě pije skoro na každé česko-slovenské párty nebo chatě?",
+    "file": "0e05cf5a5b56767c.mp3"
+  },
+  {
+    "id": "058c3c9d1a925fc3",
+    "qid": 440,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jakou větu uslyšíte v létě na každé cestě do Tater nebo na Slovensko?",
+    "file": "058c3c9d1a925fc3.mp3"
+  },
+  {
+    "id": "e6f30631c38b85e8",
+    "qid": 441,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "O jakém rozdílu mezi Českem a Slovenskem se lidé nejčastěji baví v hospodě?",
+    "file": "e6f30631c38b85e8.mp3"
+  },
+  {
+    "id": "9b019e274ec6609d",
+    "qid": 442,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jakou pochoutku nebo dárek si lidé nejčastěji vozí domů ze Slovenska?",
+    "file": "9b019e274ec6609d.mp3"
+  },
+  {
+    "id": "c4ba36f61e47a71d",
+    "qid": 443,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co nesmí chybět na stole při společné česko-slovenské rodinné oslavě?",
+    "file": "c4ba36f61e47a71d.mp3"
+  },
+  {
+    "id": "4d7438b05c479c45",
+    "qid": 444,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jakou památku ze školy nebo prázdnin si schovává snad každé české i slovenské dítě?",
+    "file": "4d7438b05c479c45.mp3"
+  },
+  {
+    "id": "fad75295038c57d0",
+    "qid": 445,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co nejčastěji dělají Češi i Slováci na koupališti během horkého letního dne?",
+    "file": "fad75295038c57d0.mp3"
+  },
+  {
+    "id": "a5014048355a0e2f",
+    "qid": 446,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký vtipný trapas se nejčastěji stane Čechovi, když se snaží mluvit slovensky?",
+    "file": "a5014048355a0e2f.mp3"
+  },
+  {
+    "id": "84f631c4a44eb451",
+    "qid": 447,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaká vzpomínka na letní tábor nebo školu v přírodě se vypráví i po dvaceti letech?",
+    "file": "84f631c4a44eb451.mp3"
+  },
+  {
+    "id": "30ecc1fe69d8cf29",
+    "qid": 448,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Která slovenská kapela nebo zpěvák má v Česku pořád plné koncerty?",
+    "file": "30ecc1fe69d8cf29.mp3"
+  },
+  {
+    "id": "1187ddf85d51b14e",
+    "qid": 449,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co turisty na výletě v slovenských Tatrách dokáže nejvíc překvapit?",
+    "file": "1187ddf85d51b14e.mp3"
+  },
+  {
+    "id": "e7ece5dd910b9833",
+    "qid": 450,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "O čem se Češi a Slováci dokážou ze srandy nejvíc hádat u piva?",
+    "file": "e7ece5dd910b9833.mp3"
+  },
+  {
+    "id": "a9c1e2ec1de72084",
+    "qid": 451,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co si Evropané nejčastěji dávají na snídani na hotelovém bufetu?",
+    "file": "a9c1e2ec1de72084.mp3"
+  },
+  {
+    "id": "6c6d9a92b2a10fa3",
+    "qid": 452,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Které evropské jídlo byste nejraději snědli hned v zemi jeho původu?",
+    "file": "6c6d9a92b2a10fa3.mp3"
+  },
+  {
+    "id": "dd01c87727f79fc6",
+    "qid": 453,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaké pravidlo na veřejném bazénu nebo v sauně dodržují Evropané, ale občas někoho překvapí?",
+    "file": "dd01c87727f79fc6.mp3"
+  },
+  {
+    "id": "8e27130f49a66093",
+    "qid": 454,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co turisté z USA nejvíc nechápou na evropských restauracích?",
+    "file": "8e27130f49a66093.mp3"
+  },
+  {
+    "id": "fab5e25c2019df15",
+    "qid": 455,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Podle čeho při příchodu do cizí země poznáte, že jste stále v Evropě?",
+    "file": "fab5e25c2019df15.mp3"
+  },
+  {
+    "id": "022b531dab86a4ae",
+    "qid": 456,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co si Evropané nejčastěji kupují k obědu v pouličním občerstvení?",
+    "file": "022b531dab86a4ae.mp3"
+  },
+  {
+    "id": "4030fb6298d51fe6",
+    "qid": 457,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou věc si lidé na hotelovém pokoji nejčastěji berou na památku?",
+    "file": "4030fb6298d51fe6.mp3"
+  },
+  {
+    "id": "7e53e8533f814dfc",
+    "qid": 458,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaké pečivo nesmí chybět v pořádné evropské pekárně?",
+    "file": "7e53e8533f814dfc.mp3"
+  },
+  {
+    "id": "67cc84f7aa7916cd",
+    "qid": 459,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co lidé nejčastěji udělají v hotelu hned poté, co vstoupí do pokoje?",
+    "file": "67cc84f7aa7916cd.mp3"
+  },
+  {
+    "id": "297cfa960561a0d5",
+    "qid": 460,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co si Evropané nejčastěji dávají na palačinky nebo vafle?",
+    "file": "297cfa960561a0d5.mp3"
+  },
+  {
+    "id": "af1b5ae88d4ce52d",
+    "qid": 461,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co vás při cestování evropským vlakem mile překvapí na rozdíl od auta?",
+    "file": "af1b5ae88d4ce52d.mp3"
+  },
+  {
+    "id": "132b119fa0eb7904",
+    "qid": 462,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký sýr znají a kupují lidé snad po celé Evropě?",
+    "file": "132b119fa0eb7904.mp3"
+  },
+  {
+    "id": "3c5d802123feb61e",
+    "qid": 463,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co lidé nejčastěji dělají v neděli, když jsou obchody v Evropě zavřené?",
+    "file": "3c5d802123feb61e.mp3"
+  },
+  {
+    "id": "1b6f571a926ef236",
+    "qid": 464,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jakou drobnost nesou Evropané hostiteli, když přijdou poprvé na večeři?",
+    "file": "1b6f571a926ef236.mp3"
+  },
+  {
+    "id": "3e7234a05af9908d",
+    "qid": 465,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jakou sladkou pochoutku si lidé nejraději dávají na pouti nebo jarmarku?",
+    "file": "3e7234a05af9908d.mp3"
+  },
+  {
+    "id": "7c1d274ca3c1f474",
+    "qid": 466,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Který jedlý suvenýr si lidé nejčastěji vozí z cizí evropské země?",
+    "file": "7c1d274ca3c1f474.mp3"
+  },
+  {
+    "id": "8b3144e2a84efb3d",
+    "qid": 467,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co turisté nejčastěji dělají u slavné evropské památky, aby měli ideální fotku?",
+    "file": "8b3144e2a84efb3d.mp3"
+  },
+  {
+    "id": "2e87a90fc08563e8",
+    "qid": 468,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký typ hudby hraje nejčastěji v přímořských barech a na dovolené u moře?",
+    "file": "2e87a90fc08563e8.mp3"
+  },
+  {
+    "id": "0d79fc7600d6ac07",
+    "qid": 469,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Který domácí zvyk připadá cizincům z Británie nebo USA v Česku nejzvláštnější?",
+    "file": "0d79fc7600d6ac07.mp3"
+  },
+  {
+    "id": "5ecdcdc0f9394650",
+    "qid": 470,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Která věc v evropské kuchyni překvapí cizince z jiných kontinentů?",
+    "file": "5ecdcdc0f9394650.mp3"
+  },
+  {
+    "id": "8c43b8e5a68c6ee1",
+    "qid": 471,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Podle čeho lidé nejčastěji rozhodují, kolik nechají v restauraci spropitného?",
+    "file": "8c43b8e5a68c6ee1.mp3"
+  },
+  {
+    "id": "2eeaa42393f5bc62",
+    "qid": 472,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Které evropské město patří mezi nejoblíbenější cíle na víkendový výlet?",
+    "file": "2eeaa42393f5bc62.mp3"
+  },
+  {
+    "id": "38d88719d4fa7fbe",
+    "qid": 473,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jakou věc lidé nejčastěji dělají v all-inclusive hotelu, i když tvrdili, že nebudou?",
+    "file": "38d88719d4fa7fbe.mp3"
+  },
+  {
+    "id": "ca78dec30ef6d2b6",
+    "qid": 474,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký dezert z kavárny zná snad každý v Evropě?",
+    "file": "ca78dec30ef6d2b6.mp3"
+  },
+  {
+    "id": "c5ba605b2f7e9f52",
+    "qid": 475,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co si turisté nejčastěji spletou nebo špatně odhadnou při cestě po Evropě?",
+    "file": "c5ba605b2f7e9f52.mp3"
+  },
+  {
+    "id": "6fa68c51df8fae8f",
+    "qid": 476,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co lidi nejvíc vytočí při placení u klasické pokladny v supermarketu?",
+    "file": "6fa68c51df8fae8f.mp3"
+  },
+  {
+    "id": "af08b26202121891",
+    "qid": 477,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Který zločin spáchá kolega ve firemní kuchyňce úplně nejčastěji?",
+    "file": "af08b26202121891.mp3"
+  },
+  {
+    "id": "ff133800c42d04da",
+    "qid": 478,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co lidi nejvíc rozčílí při hledání parkovacího místa ve městě?",
+    "file": "ff133800c42d04da.mp3"
+  },
+  {
+    "id": "8425c5edea21e6b9",
+    "qid": 479,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jakou věc lidé nejčastěji prodávají nebo loví na bleším trhu?",
+    "file": "8425c5edea21e6b9.mp3"
+  },
+  {
+    "id": "ee2fc5846dbff8b6",
+    "qid": 480,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co zaručeně uděláte, když venku v létě udeří vedro nad 35 stupňů?",
+    "file": "ee2fc5846dbff8b6.mp3"
+  },
+  {
+    "id": "a0a6b2bb5bf74845",
+    "qid": 481,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co děláte v zimě, když venku mrzne a nechce se vám vystrčit nos z bytu?",
+    "file": "a0a6b2bb5bf74845.mp3"
+  },
+  {
+    "id": "fc0a665e5e0ee1f9",
+    "qid": 482,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co si lidé nejčastěji dávají do zapečeného toastu?",
+    "file": "fc0a665e5e0ee1f9.mp3"
+  },
+  {
+    "id": "e230d93a178ee51c",
+    "qid": 483,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co lidi nejvíc vytáčí na eskalátorech v metru nebo nákupním centru?",
+    "file": "e230d93a178ee51c.mp3"
+  },
+  {
+    "id": "7403ca1a71bbf819",
+    "qid": 484,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co lidé nejčastěji bezděčně dělají, když s někým telefonují?",
+    "file": "7403ca1a71bbf819.mp3"
+  },
+  {
+    "id": "5bd4d60fc0725110",
+    "qid": 485,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co vás spolehlivě vytočí na hostech u vedlejšího stolu v restauraci?",
+    "file": "5bd4d60fc0725110.mp3"
+  },
+  {
+    "id": "f352828481ff69d3",
+    "qid": 486,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou věc lidé nejčastěji přinesou na domácí párty ke kamarádům?",
+    "file": "f352828481ff69d3.mp3"
+  },
+  {
+    "id": "991e6ec79aa21dbf",
+    "qid": 487,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaké nepsané pravidlo platí při vykládání nákupu na pokladní pás?",
+    "file": "991e6ec79aa21dbf.mp3"
+  },
+  {
+    "id": "07eafedf77cb2a11",
+    "qid": 488,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co lidé nejčastěji nechtěně zničí při domácím kutilském pokusu?",
+    "file": "07eafedf77cb2a11.mp3"
+  },
+  {
+    "id": "5c1c8bfd6c438047",
+    "qid": 489,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Která potravina se doma zkazí úplně nejrychleji, když na ni zapomenete?",
+    "file": "5c1c8bfd6c438047.mp3"
+  },
+  {
+    "id": "178b067ffea192e7",
+    "qid": 490,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co si lidé nejraději koupí u stánku na fotbalovém stadionu nebo koncertě?",
+    "file": "178b067ffea192e7.mp3"
+  },
+  {
+    "id": "ab36f17ec47cd9b8",
+    "qid": 491,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou hru vytáhnete na domácí párty, když začne váznout zábava?",
+    "file": "ab36f17ec47cd9b8.mp3"
+  },
+  {
+    "id": "a4db685b691c78a2",
+    "qid": 492,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jakou přísadu si lidé nejčastěji nechávají dát na pizzu?",
+    "file": "a4db685b691c78a2.mp3"
+  },
+  {
+    "id": "e450171ab526b066",
+    "qid": 493,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jakou výmluvu řeknete, když vás na ulici zastaví pouliční prodejce?",
+    "file": "e450171ab526b066.mp3"
+  },
+  {
+    "id": "8030387b6a8dc135",
+    "qid": 494,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co lidé nejčastěji dělají ve výtahu, když jedou s cizími lidmi?",
+    "file": "8030387b6a8dc135.mp3"
+  },
+  {
+    "id": "fd9c52b1134eed92",
+    "qid": 495,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Který druh občerstvení zmizí z rautu na večírku úplně jako první?",
+    "file": "fd9c52b1134eed92.mp3"
+  },
+  {
+    "id": "1c1087e147227771",
+    "qid": 496,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co nesmí chybět v dobré deskové hře, aby zabavila celou rodinu?",
+    "file": "1c1087e147227771.mp3"
+  },
+  {
+    "id": "6dd1089848266883",
+    "qid": 497,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou věc lidé na pikniku nebo grilování v parku skoro pokaždé zapomenou vzít?",
+    "file": "6dd1089848266883.mp3"
+  },
+  {
+    "id": "797e2aa2a6169294",
+    "qid": 498,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jakou hudbu lidé nejčastěji pustí v autě při dlouhém letním výletu?",
+    "file": "797e2aa2a6169294.mp3"
+  },
+  {
+    "id": "3f190b3a3e362b2f",
+    "qid": 499,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jakou věcí dokáže cizí divák spolehlivě zkazit večer v kině nebo divadle?",
+    "file": "3f190b3a3e362b2f.mp3"
+  },
+  {
+    "id": "075ee1bd13689426",
+    "qid": 500,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterým nápojem si lidé nejčastěji připíjejí o půlnoci na Silvestra?",
+    "file": "075ee1bd13689426.mp3"
+  },
+  {
+    "id": "14b001303201ca45",
+    "qid": 501,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Který druh vánočního cukroví mizí z českých stolů jako úplně první?",
+    "file": "14b001303201ca45.mp3"
+  },
+  {
+    "id": "fa1b20bedeca9dd8",
+    "qid": 502,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kdy Češi podle průzkumů nejčastěji začínají nakupovat vánoční dárky?",
+    "file": "fa1b20bedeca9dd8.mp3"
+  },
+  {
+    "id": "84f5b99042018650",
+    "qid": 503,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký vánoční stromeček má doma většina českých rodin?",
+    "file": "84f5b99042018650.mp3"
+  },
+  {
+    "id": "3316fd8b43f07017",
+    "qid": 504,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou štědrovečerní tradici dodržuje nejvíce českých domácností?",
+    "file": "3316fd8b43f07017.mp3"
+  },
+  {
+    "id": "b305bcb5d822dc24",
+    "qid": 505,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký nevhodný vánoční dárek dostali Češi nejčastěji?",
+    "file": "b305bcb5d822dc24.mp3"
+  },
+  {
+    "id": "68d5ca7459b5962c",
+    "qid": 506,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co nesmí chybět na českém velikonočním stole?",
+    "file": "68d5ca7459b5962c.mp3"
+  },
+  {
+    "id": "f0999fb8872d4a14",
+    "qid": 507,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jak Češi nejčastěji tráví Silvestra a příchod Nového roku?",
+    "file": "f0999fb8872d4a14.mp3"
+  },
+  {
+    "id": "df21bd5fc103f2cd",
+    "qid": 508,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co Češi nejčastěji dávají k svátku nebo narozeninám na poslední chvíli?",
+    "file": "df21bd5fc103f2cd.mp3"
+  },
+  {
+    "id": "b7d77a2e5e6b64b8",
+    "qid": 509,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Která česká pohádka patří podle diváckých anket k nejoblíbenějším hned po Popelce?",
+    "file": "b7d77a2e5e6b64b8.mp3"
+  },
+  {
+    "id": "36adddc77b9ed17a",
+    "qid": 510,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaké novoroční předsevzetí si Češi dávají nejčastěji?",
+    "file": "36adddc77b9ed17a.mp3"
+  },
+  {
+    "id": "20226e333fd02a24",
+    "qid": 511,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Podle čeho si Češi nejčastěji vybírají restauraci na pracovní oběd?",
+    "file": "20226e333fd02a24.mp3"
+  },
+  {
+    "id": "4f78e5eb75a8685c",
+    "qid": 512,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou polévku mají Češi v hospodách a jídelnách nejraději?",
+    "file": "4f78e5eb75a8685c.mp3"
+  },
+  {
+    "id": "1c552ee81be7cff5",
+    "qid": 513,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jakou přílohu si Češi nejčastěji objednávají v restauraci?",
+    "file": "1c552ee81be7cff5.mp3"
+  },
+  {
+    "id": "d4f7d4b50d4cf0ae",
+    "qid": 514,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jakou chuťovku si Češi nejraději dávají k pivu v hospodě?",
+    "file": "d4f7d4b50d4cf0ae.mp3"
+  },
+  {
+    "id": "09e27bb7e1ef9d78",
+    "qid": 515,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký druh kávy pijí Češi doma nejčastěji?",
+    "file": "09e27bb7e1ef9d78.mp3"
+  },
+  {
+    "id": "c11be95dd7b24209",
+    "qid": 516,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co Češi nejčastěji nakupují v supermarketech výhradně ve slevě?",
+    "file": "c11be95dd7b24209.mp3"
+  },
+  {
+    "id": "8e101e8a5c249ee9",
+    "qid": 517,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou sladkou klasiku mají Češi nejraději jako hlavní jídlo?",
+    "file": "8e101e8a5c249ee9.mp3"
+  },
+  {
+    "id": "61cf8abfd863e95e",
+    "qid": 518,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co si Češi nejčastěji kupují v pekárně po cestě do práce nebo školy?",
+    "file": "61cf8abfd863e95e.mp3"
+  },
+  {
+    "id": "bd21cadef7b88184",
+    "qid": 519,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Který druh ovoce jedí Češi podle statistik nejčastěji?",
+    "file": "bd21cadef7b88184.mp3"
+  },
+  {
+    "id": "5a833950bfd1a6d1",
+    "qid": 520,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou zeleninu Češi podle statistik spotřebují nejvíce?",
+    "file": "5a833950bfd1a6d1.mp3"
+  },
+  {
+    "id": "f9d50ca540d5d8ff",
+    "qid": 521,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Která příchuť zmrzliny vyhrává u Čechů v létě?",
+    "file": "f9d50ca540d5d8ff.mp3"
+  },
+  {
+    "id": "7147dcea9c6e8c9a",
+    "qid": 523,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co nesmí chybět na letní grilovačce na české zahradě?",
+    "file": "7147dcea9c6e8c9a.mp3"
+  },
+  {
+    "id": "8fd8cc79b45a595d",
+    "qid": 525,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jakou svačinu nosí čeští školáci nejčastěji z domova?",
+    "file": "8fd8cc79b45a595d.mp3"
+  },
+  {
+    "id": "f316141e45ac0c38",
+    "qid": 526,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co Češi nejčastěji vyhazují z lednice jako prošlé?",
+    "file": "f316141e45ac0c38.mp3"
+  },
+  {
+    "id": "212861e23ff01320",
+    "qid": 527,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou zahraniční zemi volí Češi pro letní dovolenou nejčastěji?",
+    "file": "212861e23ff01320.mp3"
+  },
+  {
+    "id": "487c6d55c56465dd",
+    "qid": 528,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Které české hory navštěvují turisté podle statistik nejčastěji?",
+    "file": "487c6d55c56465dd.mp3"
+  },
+  {
+    "id": "56124bf5c1716dbe",
+    "qid": 529,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jakou věc si Češi nejčastěji zapomenou sbalit na dovolenou?",
+    "file": "56124bf5c1716dbe.mp3"
+  },
+  {
+    "id": "e852bf62cb7582a0",
+    "qid": 530,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co nejčastěji rozčiluje české řidiče na silnicích?",
+    "file": "e852bf62cb7582a0.mp3"
+  },
+  {
+    "id": "8cc79a06794ee3db",
+    "qid": 531,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou značku auta mají Češi podle registru vozidel nejčastěji?",
+    "file": "8cc79a06794ee3db.mp3"
+  },
+  {
+    "id": "22354f8619b5514e",
+    "qid": 532,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co dělají děti v autě na dlouhé cestě k moři?",
+    "file": "22354f8619b5514e.mp3"
+  },
+  {
+    "id": "124b75a062191c8b",
+    "qid": 533,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Který způsob dopravy do práce využívají Češi nejčastěji?",
+    "file": "124b75a062191c8b.mp3"
+  },
+  {
+    "id": "11f2e583682d8d9f",
+    "qid": 534,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Podle čeho si Češi vybírají hotel nebo ubytování na dovolenou?",
+    "file": "11f2e583682d8d9f.mp3"
+  },
+  {
+    "id": "dcf791a810cf79e3",
+    "qid": 535,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co nesmí chybět v kufru auta českého řidiče?",
+    "file": "dcf791a810cf79e3.mp3"
+  },
+  {
+    "id": "2de6ef7484d820cf",
+    "qid": 536,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kam Češi nejčastěji vyrážejí na jednodenní víkendový výlet?",
+    "file": "2de6ef7484d820cf.mp3"
+  },
+  {
+    "id": "65c27f9611104bc4",
+    "qid": 537,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou domácí práci Češi podle průzkumů nesnášejí ze všeho nejvíc?",
+    "file": "65c27f9611104bc4.mp3"
+  },
+  {
+    "id": "d55e4fb7139ea120",
+    "qid": 539,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Na co si Češi podle bankovních průzkumů nejčastěji berou půjčku?",
+    "file": "d55e4fb7139ea120.mp3"
+  },
+  {
+    "id": "a08b1c3c5764ec2f",
+    "qid": 540,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jak Češi nejčastěji ukládají své finanční úspory?",
+    "file": "a08b1c3c5764ec2f.mp3"
+  },
+  {
+    "id": "2853d371135ebfb2",
+    "qid": 541,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co nejčastěji způsobuje spory mezi sousedy v českých domech?",
+    "file": "2853d371135ebfb2.mp3"
+  },
+  {
+    "id": "7d52400cd82e583e",
+    "qid": 542,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jakého domácího mazlíčka mají Češi doma nejčastěji?",
+    "file": "7d52400cd82e583e.mp3"
+  },
+  {
+    "id": "c2ddeb72d7b106cf",
+    "qid": 543,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou věc Češi doma hledají nejčastěji, když spěchají ven?",
+    "file": "c2ddeb72d7b106cf.mp3"
+  },
+  {
+    "id": "fc671588762657dc",
+    "qid": 544,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký spotřebič v české kuchyni běží téměř každý den?",
+    "file": "fc671588762657dc.mp3"
+  },
+  {
+    "id": "0117cdd63f90c9d9",
+    "qid": 545,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jakou věc mají Češi nejčastěji schovanou pro jistotu ve sklepě nebo na půdě?",
+    "file": "0117cdd63f90c9d9.mp3"
+  },
+  {
+    "id": "85166998ebc4e2e7",
+    "qid": 547,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co lidé nejčastěji zapomínají vypnout nebo zavřít, když odcházejí z bytu?",
+    "file": "85166998ebc4e2e7.mp3"
+  },
+  {
+    "id": "36babf065d40334e",
+    "qid": 548,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou květinu pěstují Češi na parapetu nebo balkoně nejčastěji?",
+    "file": "36babf065d40334e.mp3"
+  },
+  {
+    "id": "1cd1304e56f0f4d4",
+    "qid": 549,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co Češi nejčastěji dělají ve volném čase po práci?",
+    "file": "1cd1304e56f0f4d4.mp3"
+  },
+  {
+    "id": "a7e1582646203897",
+    "qid": 552,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Čeho se lidé nejčastěji bojí u zubaře?",
+    "file": "a7e1582646203897.mp3"
+  },
+  {
+    "id": "8801e3134da4bc42",
+    "qid": 553,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký důvod uvádějí Češi nejčastěji, když chtějí změnit práci?",
+    "file": "8801e3134da4bc42.mp3"
+  },
+  {
+    "id": "716669969205fdbf",
+    "qid": 554,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Který firemní benefit oceňují čeští zaměstnanci nejvíce?",
+    "file": "716669969205fdbf.mp3"
+  },
+  {
+    "id": "647f4581b3d4c04a",
+    "qid": 555,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Na co si děti v české škole nejčastěji stěžují?",
+    "file": "647f4581b3d4c04a.mp3"
+  },
+  {
+    "id": "7fa3aa970207f7e0",
+    "qid": 556,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou školní pomůcku děti nejčastěji ztrácejí?",
+    "file": "7fa3aa970207f7e0.mp3"
+  },
+  {
+    "id": "22bd90732b58e4b3",
+    "qid": 558,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký hudební žánr poslouchají Češi podle průzkumů nejčastěji?",
+    "file": "22bd90732b58e4b3.mp3"
+  },
+  {
+    "id": "df1b248a21a62ac4",
+    "qid": 559,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Které české město (kromě Prahy) by lidé doporučili turistům ze zahraničí?",
+    "file": "df1b248a21a62ac4.mp3"
+  },
+  {
+    "id": "8f53ce90ba4ed6e9",
+    "qid": 561,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co lidé nejčastěji ztratí nebo zapomenou v MHD či ve vlaku?",
+    "file": "8f53ce90ba4ed6e9.mp3"
+  },
+  {
+    "id": "aa47967e4358de06",
+    "qid": 562,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou vlastnost Češi podle průzkumů nejvíc oceňují na dobrém příteli?",
+    "file": "aa47967e4358de06.mp3"
+  },
+  {
+    "id": "3cffe7b30252eef3",
+    "qid": 563,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co je podle Čechů nejčastějším důvodem hádky v partnerském vztahu?",
+    "file": "3cffe7b30252eef3.mp3"
+  },
+  {
+    "id": "21b39bad8841a69b",
+    "qid": 564,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co člověk dělá, když mu dojde toaletní papír na veřejném WC?",
+    "file": "21b39bad8841a69b.mp3"
+  },
+  {
+    "id": "ea6950ddcc3d5d56",
+    "qid": 565,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaké zvíře nejčastěji uvidíte v české pohádce?",
+    "file": "ea6950ddcc3d5d56.mp3"
+  },
+  {
+    "id": "6663b990dfd7d0c8",
+    "qid": 567,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co nesmí chybět v dámské kabelce?",
+    "file": "6663b990dfd7d0c8.mp3"
+  },
+  {
+    "id": "80f2c87da7f32ee0",
+    "qid": 568,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co lidé dělají, když stojí v dlouhé frontě u pokladny?",
+    "file": "80f2c87da7f32ee0.mp3"
+  },
+  {
+    "id": "3e9bc64dca5f5f9a",
+    "qid": 569,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co člověk dělá, když se spálí od sluníčka na dovolené?",
+    "file": "3e9bc64dca5f5f9a.mp3"
+  },
+  {
+    "id": "21057437bcbecdf1",
+    "qid": 571,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co lidé nejčastěji dělají, když jim ujede autobus nebo vlak před nosem?",
+    "file": "21057437bcbecdf1.mp3"
+  },
+  {
+    "id": "1a6c9ea63c7cea88",
+    "qid": 572,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co si lidé nejčastěji dávají na pizzu nebo těstoviny navrch?",
+    "file": "1a6c9ea63c7cea88.mp3"
+  },
+  {
+    "id": "63ede65d53833767",
+    "qid": 573,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou věc lidé nejčastěji odkládají až na zítra?",
+    "file": "63ede65d53833767.mp3"
+  },
+  {
+    "id": "746f643060f2f103",
+    "qid": 574,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaké místo si lidé nejčastěji vybírají na první rande?",
+    "file": "746f643060f2f103.mp3"
+  },
+  {
+    "id": "2ddbd40b44b10920",
+    "qid": 575,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co nesmí chybět na dětské narozeninové oslavě?",
+    "file": "2ddbd40b44b10920.mp3"
+  },
+  {
+    "id": "4e88a337a6803d09",
+    "qid": 576,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou pohádkovou postavu zná v Česku úplně každé dítě?",
+    "file": "4e88a337a6803d09.mp3"
+  },
+  {
+    "id": "230fe1cf0b440231",
+    "qid": 577,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co lidé dělají, když najdou na ulici cizí peněženku?",
+    "file": "230fe1cf0b440231.mp3"
+  },
+  {
+    "id": "d01080144faaa155",
+    "qid": 578,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaké jídlo si Češi nejčastěji vaří, když mají málo času?",
+    "file": "d01080144faaa155.mp3"
+  },
+  {
+    "id": "870c19d199999c79",
+    "qid": 579,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co si lidé nejčastěji kupují v kině před začátkem filmu?",
+    "file": "870c19d199999c79.mp3"
+  },
+  {
+    "id": "5e181a7899be9cdb",
+    "qid": 580,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou stolní nebo karetní hru hrají Češi na chatě nejčastěji?",
+    "file": "5e181a7899be9cdb.mp3"
+  },
+  {
+    "id": "15de57eea3df3d47",
+    "qid": 582,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co podle Čechů nesmí chybět v dobré hospodě?",
+    "file": "15de57eea3df3d47.mp3"
+  },
+  {
+    "id": "324060dd65874a93",
+    "qid": 583,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký dárek si přejí děti pod stromeček nejčastěji?",
+    "file": "324060dd65874a93.mp3"
+  },
+  {
+    "id": "6972f91cae72d2a4",
+    "qid": 584,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co lidé dělají, když vypadne v celém domě elektřina?",
+    "file": "6972f91cae72d2a4.mp3"
+  },
+  {
+    "id": "83b38f3324c5e777",
+    "qid": 585,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaké povolání chtěli lidé dělat nejčastěji, když byli malí?",
+    "file": "83b38f3324c5e777.mp3"
+  },
+  {
+    "id": "aff557cfb160c19b",
+    "qid": 586,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou věc si lidé nejčastěji kupují v lékárně bez předpisu?",
+    "file": "aff557cfb160c19b.mp3"
+  },
+  {
+    "id": "04cc5a04b234fd17",
+    "qid": 587,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co nejvíc vadí lidem v hotelovém pokoji?",
+    "file": "04cc5a04b234fd17.mp3"
+  },
+  {
+    "id": "c08098452330a85e",
+    "qid": 588,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Která česká řeka napadne lidi jako úplně první?",
+    "file": "c08098452330a85e.mp3"
+  },
+  {
+    "id": "10ca4552ac914e64",
+    "qid": 589,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký druh pečiva kupují Češi v obchodě nejčastěji?",
+    "file": "10ca4552ac914e64.mp3"
+  },
+  {
+    "id": "96432031f933ee01",
+    "qid": 590,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co lidé dělají na prvního máje?",
+    "file": "96432031f933ee01.mp3"
+  },
+  {
+    "id": "4eb788cb051c3393",
+    "qid": 591,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Který měsíc v roce mají Češi podle anket nejraději?",
+    "file": "4eb788cb051c3393.mp3"
+  },
+  {
+    "id": "5d6d5e9091c1425e",
+    "qid": 592,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Který měsíc v roce naopak Češi mají nejméně rádi?",
+    "file": "5d6d5e9091c1425e.mp3"
+  },
+  {
+    "id": "9cbdecbad3f306c0",
+    "qid": 593,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co nesmí chybět v ideální nedělní rodinné kuchyni?",
+    "file": "9cbdecbad3f306c0.mp3"
+  },
+  {
+    "id": "d97957eed51aa2b2",
+    "qid": 594,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaké zvíře lidé nejčastěji potkají v českém lese?",
+    "file": "d97957eed51aa2b2.mp3"
+  },
+  {
+    "id": "31cf7ca22cfcf5b8",
+    "qid": 595,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co lidé dělají, když najdou doma velkého pavouka?",
+    "file": "31cf7ca22cfcf5b8.mp3"
+  },
+  {
+    "id": "e425b593f78ba00b",
+    "qid": 596,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jakou přísadu si Češi nejčastěji dávají do čaje?",
+    "file": "e425b593f78ba00b.mp3"
+  },
+  {
+    "id": "8343037c7fbe2ac6",
+    "qid": 597,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co lidé nejčastěji zkontrolují, než usnou v posteli?",
+    "file": "8343037c7fbe2ac6.mp3"
+  },
+  {
+    "id": "fa77527573dc1c40",
+    "qid": 598,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou barvu auta považují Češi za nejpraktičtější?",
+    "file": "fa77527573dc1c40.mp3"
+  },
+  {
+    "id": "0e70c8445c94cd58",
+    "qid": 599,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Co si lidé nejčastěji objednávají domů rozvozem jídla?",
+    "file": "0e70c8445c94cd58.mp3"
+  },
+  {
+    "id": "8eab451aeb121244",
+    "qid": 600,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaké místo v bytě se podle lidí uklízí nejhůř?",
+    "file": "8eab451aeb121244.mp3"
+  },
+  {
+    "id": "c5d2851a480d0b5c",
+    "qid": 601,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Který řetězec supermarketů navštěvují Češi nejčastěji?",
+    "file": "c5d2851a480d0b5c.mp3"
+  },
+  {
+    "id": "77e3eee5e9448d0d",
+    "qid": 602,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Který cizí jazyk ovládají Češi podle průzkumů nejčastěji?",
+    "file": "77e3eee5e9448d0d.mp3"
+  },
+  {
+    "id": "963c7920c4d7f750",
+    "qid": 603,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký druh masa jedí Češi podle statistik nejvíce?",
+    "file": "963c7920c4d7f750.mp3"
+  },
+  {
+    "id": "a20cae49e85e4426",
+    "qid": 604,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou banku používají Češi nejčastěji jako svou hlavní?",
+    "file": "a20cae49e85e4426.mp3"
+  },
+  {
+    "id": "dea8b2dfe1bf551e",
+    "qid": 605,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Který druh ořechů mají Češi nejraději?",
+    "file": "dea8b2dfe1bf551e.mp3"
+  },
+  {
+    "id": "1852d8594af0e32e",
+    "qid": 606,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Které základní koření nesmí chybět v české kuchyni?",
+    "file": "1852d8594af0e32e.mp3"
+  },
+  {
+    "id": "a930078ca6fb6aa9",
+    "qid": 607,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou lesní houbu sbírají Češi nejraději?",
+    "file": "a930078ca6fb6aa9.mp3"
+  },
+  {
+    "id": "224b930745a1a28c",
+    "qid": 608,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou značku českého piva mají lidé podle anket nejraději?",
+    "file": "224b930745a1a28c.mp3"
+  },
+  {
+    "id": "bb9fa3892ff93db0",
+    "qid": 609,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Který český hrad nebo zámek je podle lidí nejznámější?",
+    "file": "bb9fa3892ff93db0.mp3"
+  },
+  {
+    "id": "f696728db9c7d368",
+    "qid": 610,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Který předmět ve škole měli Češi nejraději?",
+    "file": "f696728db9c7d368.mp3"
+  },
+  {
+    "id": "71154bf33921c43e",
+    "qid": 611,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Který předmět ve škole měli lidé naopak nejméně rádi?",
+    "file": "71154bf33921c43e.mp3"
+  },
+  {
+    "id": "6f067c086992fdbd",
+    "qid": 612,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou aplikaci nebo službu používají Češi nejčastěji na psaní zpráv?",
+    "file": "6f067c086992fdbd.mp3"
+  },
+  {
+    "id": "30f5d6a3837da6ba",
+    "qid": 613,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Který mléčný výrobek (kromě mléka a másla) jedí Češi nejčastěji?",
+    "file": "30f5d6a3837da6ba.mp3"
+  },
+  {
+    "id": "52424bf2e2212853",
+    "qid": 614,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jakou barvu očí považují lidé za nejběžnější nebo nejhezčí?",
+    "file": "52424bf2e2212853.mp3"
+  },
+  {
+    "id": "0088c088e331c536",
+    "qid": 615,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou barvu oblečení mají Češi ve skříni nejčastěji?",
+    "file": "0088c088e331c536.mp3"
+  },
+  {
+    "id": "91be4e3d40ba222e",
+    "qid": 616,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Na který hudební nástroj by se lidé nejraději naučili hrát?",
+    "file": "91be4e3d40ba222e.mp3"
+  },
+  {
+    "id": "7c6043421b070a90",
+    "qid": 617,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Který zimní sport provozují Češi na horách nejčastěji?",
+    "file": "7c6043421b070a90.mp3"
+  },
+  {
+    "id": "ed25fc76414eedec",
+    "qid": 618,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou část těla si lidé při sportu nebo doma nejčastěji zraní?",
+    "file": "ed25fc76414eedec.mp3"
+  },
+  {
+    "id": "7cd6c5b9b99efb77",
+    "qid": 619,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Který den v týdnu mají Češi podle anket nejraději?",
+    "file": "7cd6c5b9b99efb77.mp3"
+  },
+  {
+    "id": "e616cfd06abd4354",
+    "qid": 620,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou českou zoologickou zahradu navštěvují lidé nejčastěji?",
+    "file": "e616cfd06abd4354.mp3"
+  },
+  {
+    "id": "236c958e6e7e4e28",
+    "qid": 621,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou rybu jedí Češi v průběhu roku nejčastěji?",
+    "file": "236c958e6e7e4e28.mp3"
+  },
+  {
+    "id": "794efb9dd13a5a01",
+    "qid": 622,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Která klasická česká omáčka je podle anket nejoblíbenější?",
+    "file": "794efb9dd13a5a01.mp3"
+  },
+  {
+    "id": "841a5c4806cc537e",
+    "qid": 623,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Kterou značku mobilního telefonu používají Češi nejčastěji?",
+    "file": "841a5c4806cc537e.mp3"
+  },
+  {
+    "id": "c21dc43fc65870a1",
+    "qid": 624,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jak Češi nejčastěji platí při běžném nákupu v obchodě?",
+    "file": "c21dc43fc65870a1.mp3"
+  },
+  {
+    "id": "8f8894b91514c213",
+    "qid": 625,
+    "category": "question_new",
+    "priority": "new_200",
+    "text": "Jaký druh čaje pijí Češi doma nejčastěji?",
+    "file": "8f8894b91514c213.mp3"
+  }
+]

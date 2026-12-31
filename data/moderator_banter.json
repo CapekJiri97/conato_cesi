@@ -1,0 +1,3190 @@
+{
+  "meta": {
+    "title": "Tomi Paci Interactive A/B/C/D Moderator Banter",
+    "version": 1,
+    "created": "2026-12-27",
+    "stats": {
+      "reactionKeys": 30,
+      "totalReactions": 60,
+      "questions": 50,
+      "options": 200,
+      "mappedQuestions": 370
+    }
+  },
+  "reactions": {
+    "ozzak_pivo": [
+      {
+        "lead": "{player} jasně bere {choice}!",
+        "punchline": "Ozzák by vám za tuhle odpověď hned nabídl funkci kulturního pracovníka v oboru pivovarnictví. A jako bonus teplé lidské slovo, což je u něj teda ohřátý párek."
+      },
+      {
+        "lead": "{player} míří rovnou na pípu!",
+        "punchline": "Tohle by podepsal i můj brácha. Tvrdí, že dobrá desítka vyřeší víc problémů než celá vláda, a ještě u toho nikdo nemluví o daních."
+      }
+    ],
+    "ozzak_fernet": [
+      {
+        "lead": "{player} sází na {choice}!",
+        "punchline": "Ozzákova klasická medicína. Podle něj totiž půllitr Ferneta vyléčí úplně každou nemoc, a když ne, tak si aspoň nevzpomenete, co vás původně bolelo."
+      },
+      {
+        "lead": "{player} volí tvrdou léčbu!",
+        "punchline": "Přesně tohle ordinoval Ozzák, když jsem měl rýmičku. Říkal, že bacily se musí utopit v bylinkách, ideálně v těch, co mají čtyřicet procent."
+      }
+    ],
+    "ozzak_rock": [
+      {
+        "lead": "{player} to rozbalil s {choice}!",
+        "punchline": "Ozzák vždycky říká, že pořádná muzika má být jako bouchačka, musí to mít ránu. A kdybyste mu na to pustili Chinaski, zařve jen jedno slovo: nasrat!"
+      },
+      {
+        "lead": "{player} má uši pro pořádný nářez!",
+        "punchline": "Tak na tohle by brácha vytáhl elektrickou kytaru a rozmlátil půlku našeho krámu. Pro něj totiž hudba končí tam, kde začíná zpívat nějaký kluk v čistém svetru."
+      }
+    ],
+    "ozzak_pila": [
+      {
+        "lead": "{player} bez váhání volí {choice}!",
+        "punchline": "Odvážná volba! Připomíná mi to dobu, kdy Ozzák schovával motorovou pilu pod vanou, protože prý nikdy nevíte, kdy vás při koupání přepadne les."
+      },
+      {
+        "lead": "{player} jde do toho naplno!",
+        "punchline": "Takhle prakticky přemýšlí jen můj brácha. Kutilství v jeho podání znamená vzít pilu, udělat z obýváku třísky a pak se divit, proč Ivuška křičí."
+      }
+    ],
+    "ozzak_losos": [
+      {
+        "lead": "{player} překvapivě bere {choice}!",
+        "punchline": "To mi připomíná Ozzákovu zoologii. Jednou nám s naprosto vážnou tváří vysvětloval, že losos je vlastně kráva s parohama, akorát žije ve vodě."
+      },
+      {
+        "lead": "{player} si vybral {choice}!",
+        "punchline": "Zajímavý pohled na svět! Zní to skoro jako když Ozzák v obchodě sháněl čerstvého lososa a ptal se řezníka, z jaké části paroží je nejlepší řízek."
+      }
+    ],
+    "ozzak_polivka": [
+      {
+        "lead": "{player} vybírá {choice}!",
+        "punchline": "Geniální tah! Skoro jako když Ozzák jedl písmenkovou polívku a spal s glóbusem pod polštářem, aby do rána nasál všechny znalosti světa."
+      },
+      {
+        "lead": "{player} dneska jede na chytrost!",
+        "punchline": "Vidím, že tady někdo studoval na stejné univerzitě jako můj brácha. Glóbus pod hlavou, lžíce plná abecedy a pak rovnou rozdávat rozumy u piva."
+      }
+    ],
+    "ozzak_zdrobneliny": [
+      {
+        "lead": "{player} něžně volí {choice}!",
+        "punchline": "Pozor, ať to neslyší Ozzák! Jakmile v jedné větě padnou zdrobněliny a měkká slova, naskáčou mu osypky a musí to okamžitě přebít syrovým rockem."
+      },
+      {
+        "lead": "{player} zkusil jemnější cestu!",
+        "punchline": "Kdyby teď vedle mě stál Ozzák, tak by si zacpal uši. Žádné kafíčko, žádné pivíčko, u nás doma se smí mluvit jen tvrdě a nahlas."
+      }
+    ],
+    "ozzak_dzban": [
+      {
+        "lead": "{player} sází na {choice}!",
+        "punchline": "Ozzákova zlatá filosofie: voda patří leda pod most, a když už si někam berete džbán, tak jedině pro točené k Simoně."
+      },
+      {
+        "lead": "{player} ví, co do džbánu patří!",
+        "punchline": "Přesně! Brácha jednou zkoušel pít čistou vodu, ale prý mu z toho rezavěl žaludek, tak se rychle vrátil k poctivému džbánu s pěnou."
+      }
+    ],
+    "tomi_ego": [
+      {
+        "lead": "{player} si troufá na {choice}!",
+        "punchline": "Tohle oceňuju, i já jako bývalá popová hvězda vím, že skromnost je jen pro lidi, kteří nikdy nevyprodali kulturák s Beruškama. I když to bylo v osmdesátkách."
+      },
+      {
+        "lead": "{player} ukazuje hvězdný instinkt!",
+        "punchline": "Skvělý vkus! Přesně takhle jsem přemýšlel, když mi fanynky házely na pódium plyšáky. Dneska už teda házejí spíš letáky ze supermarketu, ale sláva je věčná."
+      }
+    ],
+    "tomi_pradlena": [
+      {
+        "lead": "{player} bere poctivé {choice}!",
+        "punchline": "S tímhle mám bohaté zkušenosti! Jako ostřílená domácí pradlena znám všechny fáze: máchání, věšení i profesionální motání šňůry, aby mě Ivuška neseřvala."
+      },
+      {
+        "lead": "{player} nezapomíná na pořádek!",
+        "punchline": "Konečně někdo, kdo chápe dřinu v domácnosti. Lidi si pamatují moje hity, ale nikdo neocení, jak dokonale umím vyždímat záclony a srovnat kolíčky podle barev."
+      }
+    ],
+    "tomi_bourak": [
+      {
+        "lead": "{player} jde rovnou po {choice}!",
+        "punchline": "Přesně podle mého gusta! Však mě znáte, Bourák Tom, chlap, co se v lese klidně popere i s medvědy, a to i kdyby měli peří."
+      },
+      {
+        "lead": "{player} probudil vnitřního drsňáka!",
+        "punchline": "Takhle se mi to líbí! Když jsem si tenkrát hrál na Bouráka Toma, nikdo mi nevěřil, ale srdce lva poznáte právě v takovýchhle rozhodnutích."
+      }
+    ],
+    "tomi_bruntal": [
+      {
+        "lead": "{player} riskuje {choice}!",
+        "punchline": "Jen opatrně! V životě existuje jedno svaté pravidlo, které mě naučil už šoubyznys: berte cokoliv, ale Bruntál opravdu nebrat!"
+      },
+      {
+        "lead": "{player} má pro strach uděláno!",
+        "punchline": "Fajn, odvaha se cení, ale kdyby mě někdo poslal na šňůru do Bruntálu, radši si doma třicetkrát vydrbu vanu drátěnkou."
+      }
+    ],
+    "tomi_cd_bazar": [
+      {
+        "lead": "{player} volí {choice}!",
+        "punchline": "To znám až moc dobře. U nás v krámě U Dvou Akordů se cédečka taky moc neprodávají, občas se bojím, že po mně zbude jen malá hydra, hřib satan a prázdná kasa."
+      },
+      {
+        "lead": "{player} zkouší štěstí s {choice}!",
+        "punchline": "Držím palce, ať vám to vyjde líp než moje výprodeje cédéček. Už jsem je nabízel i zadarmo k igelitce, a lidi si radši vzali jen tu igelitku."
+      }
+    ],
+    "iva_realita": [
+      {
+        "lead": "{player} střízlivě bere {choice}!",
+        "punchline": "To zní jako moje dcera Ivuška. Zatímco já s Ozzákem lítáme v oblacích, ona jediná si pamatuje šestimístný kód na sedmizrnný rohlík a hlídá, aby nám nevypnuli proud."
+      },
+      {
+        "lead": "{player} drží nohy na zemi!",
+        "punchline": "Hlas rozumu! Přesně takhle mě Iva vrací do reality, když si plánuju velký hudební návrat a ona mi připomene, že doma zase došel toaletní papír."
+      }
+    ],
+    "iva_mekke_darky": [
+      {
+        "lead": "{player} vybírá {choice}!",
+        "punchline": "Doufám, že to nebalíte do papíru jako ponožky! Ivuška totiž měkké dárky bytostně nesnáší, a naposledy kvůli takovému překvapení vzpomínala na Vánoce i městská policie."
+      },
+      {
+        "lead": "{player} si zahrává s ohněm!",
+        "punchline": "Opatrně s tím! Dát mojí dceři měkký dárek je asi stejně bezpečné jako zamknout Ozzáka v čajovně bez klíčů."
+      }
+    ],
+    "iva_plyn": [
+      {
+        "lead": "{player} rozhazuje za {choice}!",
+        "punchline": "Jejda, to mě píchlo u peněženky! Přesně takhle Ivuška jednou koupila šaty za celý náš přeplatek za plyn a já pak celou zimu seděl v kuchyni v zimní bundě."
+      },
+      {
+        "lead": "{player} na ničem nešetří!",
+        "punchline": "Styl za každou cenu! Moje dcera tomu říká nezbytná investice do sebevědomí, já tomu říkám finanční katastrofa na úrovni našeho vyúčtování za plyn."
+      }
+    ],
+    "lexa_hloupost": [
+      {
+        "lead": "{player} zkusil {choice}!",
+        "punchline": "No, to má takovou lehkou příchuť Lexovy logiky. Ten kluk pořád čeká, že se stane novou Ewou Farnou, a když má něco vyslovit, zní to spíš jako pfeed-nhim."
+      },
+      {
+        "lead": "{player} nás všechny zaskočil!",
+        "punchline": "Lexa by teď nadšeně tleskal a zeptal se, jestli se to dá namazat na chleba. Ten hoch má srdce ze zlata, jen mu občas v hlavě vypadne jistič."
+      }
+    ],
+    "lexa_esperantsko": [
+      {
+        "lead": "{player} míří za {choice}!",
+        "punchline": "Smělý plán! Lexa by si na to hned vzal atlas a začal hledat na mapě Esperantsko, protože prý slyšel, že se tam bezvadně domluví."
+      },
+      {
+        "lead": "{player} má dobrodružného ducha!",
+        "punchline": "Jen si před odjezdem zkontrolujte mapu, ať nedopadnete jako Lexa. Ten dodnes věří, že Esperantsko sousedí hned vedle Chorvatska."
+      }
+    ],
+    "sasa_zralok": [
+      {
+        "lead": "{player} tiše volí {choice}!",
+        "punchline": "Pozor na tichou vodu! Saša taky vypadá jako neškodná myška, co o Vánocích zdobí fíkus, ale uvnitř je to tichý žralok, který vás bez mrknutí oka rozcupuje."
+      },
+      {
+        "lead": "{player} to hraje nenápadně!",
+        "punchline": "Přesně styl naší Saši. Nikdo o ní půl hodiny neví, stojí potichu v rohu, a pak jedinou větou zařízne všechny kolem sebe."
+      }
+    ],
+    "sasa_adventiste": [
+      {
+        "lead": "{player} sází na {choice}!",
+        "punchline": "Tady je cítit velké očekávání! Přesně takhle Saša s Lexou zakládali Adventisty osmnáctých narozenin a pořád nadšeně křičeli: už jenom dva roky!"
+      },
+      {
+        "lead": "{player} se nemůže dočkat!",
+        "punchline": "Ta nedočkavost mi připomíná Sašu, když odpočítávala dny do plnoletosti. Člověk by řekl, že hned jak jí bude osmnáct, koupí si letadlo a odletí od Simony."
+      }
+    ],
+    "simona_drsna": [
+      {
+        "lead": "{player} drsně volí {choice}!",
+        "punchline": "Tohle by Simona okamžitě schválila! Žádné fňukání, žádná romantika, život je podle ní drsný a kdo chce pohlazení, ať si koupí křečka."
+      },
+      {
+        "lead": "{player} se s tím nepáře!",
+        "punchline": "Tvrdý přístup jako ze školy naší Simony. Když jí někdo v hospodě moc mudruje, stačí jeden její pohled a z chlapů jsou rázem vzorní skauti."
+      }
+    ],
+    "simona_jezevec": [
+      {
+        "lead": "{player} vybírá {choice}!",
+        "punchline": "Hned jsem si vzpomněl na Simonin legendární pajzl U Jezevce. Platí tam jediná hygienická zásada: když si někdo kýchne, musíte včas posunout půllitr."
+      },
+      {
+        "lead": "{player} má rád pravou atmosféru!",
+        "punchline": "Přesně jako U Jezevce! Simona sama přiznává, že je to hnusnej pajzl, ale má svoje kouzlo, hlavně když vám na stole přistane utopenec, co pamatuje minulé století."
+      }
+    ],
+    "simona_zip": [
+      {
+        "lead": "{player} riskuje s {choice}!",
+        "punchline": "Uf, to zavání průšvihem! Simona vždycky říká, že v životě jsou jen tři skutečné tragédie: zaseklej zip, předčasná ejakulace a smrt."
+      },
+      {
+        "lead": "{player} jde rovnou na hranu!",
+        "punchline": "Tak hlavně ať se nic nezasekne! Podle Simony totiž stačí jeden blbě zaseklej zip v nepravou chvíli a celá romantika je nadobro v háji."
+      }
+    ],
+    "marcelka_dieta": [
+      {
+        "lead": "{player} opatrně volí {choice}!",
+        "punchline": "Moje prodavačka Marcelka by z vás měla radost. Ta drží diety už celý život, a pokaždé když se nikdo nedívá, zajídá ten stres krabicí větrníků."
+      },
+      {
+        "lead": "{player} si hlídá linii!",
+        "punchline": "Zní to jako pondělní předsevzetí naší Marcelky. Do oběda chroupe jeden list salátu a večer z ledničky zmizí celá štangle uheráku."
+      }
+    ],
+    "marcelka_mirecek": [
+      {
+        "lead": "{player} bere {choice}!",
+        "punchline": "Marcelka by se hned rozplývala! Ta když si pustí do uší svého milovaného Mirečka, úplně vypne realitu a neřeší ani to, že nám v krámě zrovna nikdo nekupuje."
+      },
+      {
+        "lead": "{player} ladí na jemnou notu!",
+        "punchline": "Vidím, že tady někdo umí ocenit romantiku. Marcelka by k tomu ještě přidala Mirečka ve sluchátkách a zasněný pohled z okna na popelnice."
+      }
+    ],
+    "zoran_byznys": [
+      {
+        "lead": "{player} má čich na {choice}!",
+        "punchline": "To je byznys přesně ve stylu Marcelčina manžela Zorana! Kreativní účetnictví Alexis dva tisíce osm, ocelárna v Trogiru a k tomu nenápadné pole máku v Afghánistánu."
+      },
+      {
+        "lead": "{player} hraje vysokou hru!",
+        "punchline": "Zoran by vás okamžitě nabral jako společníka. Stačí neklást moc otázek kolem faktur, usmívat se na celníky a zisky prý porostou samy."
+      }
+    ],
+    "zoran_ryba": [
+      {
+        "lead": "{player} volí {choice}!",
+        "punchline": "Stručné a k věci, přesně jako Zoranovy milostné dopisy! Jednou Marcelce napsal celé vyznání lásky v jediné větě: draga Marcela, nakrm rybu, Zoran."
+      },
+      {
+        "lead": "{player} zbytečně neplýtvá slovy!",
+        "punchline": "Krátké, jasné, balkánská romantika! Kdyby Zoran psal pozvánky na večeři, stálo by tam jen nakrm rybu a zhasni v chodbě."
+      }
+    ],
+    "vasut_chlapak": [
+      {
+        "lead": "{player} jasně bere {choice}!",
+        "punchline": "Bravo! Marek Vašut jako prezident všech chlapáků by si vás hned pozval na svoje instruktážní dévédéčko, jak být pravý malý Bejk."
+      },
+      {
+        "lead": "{player} ukázal pořádný testosteron!",
+        "punchline": "Tohle má sílu! Přesně takové chlapácké sebevědomí jsem se snažil okoukat od Marka Vašuta, akorát u mě to vždycky skončilo nataženými zády."
+      }
+    ],
+    "vasut_liberec": [
+      {
+        "lead": "{player} nasazuje {choice}!",
+        "punchline": "Skvělá taktika! Marek Vašut přece vždycky radil: když nezaberou melouny, výlet do Liberce to spolehlivě jistí!"
+      },
+      {
+        "lead": "{player} má v rukávu tajný trumf!",
+        "punchline": "Jestli tohle nezabere, tak už zbývá jen stará dobrá rada od Marka Vašuta: přibalit melouny a vyrazit na romantický výlet do Liberce."
+      }
+    ],
+    "eva_zelva": [
+      {
+        "lead": "{player} dramaticky volí {choice}!",
+        "punchline": "Tolik prožitku! To je čistá Stanislavského metoda jako od Evy a Daniela, když se s uplakaným pohledem vžívali do umírající želvy u posledních lístků salátu."
+      },
+      {
+        "lead": "{player} do toho dal celé srdce!",
+        "punchline": "Klobouk dolů za takové drama! Eva by vás hned obsadila do avantgardního představení, kde půl hodiny jen zíráte na zvadlý salát a trpíte za celé lidstvo."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "b01",
+      "topics": [
+        "hospoda",
+        "party"
+      ],
+      "prompt": "Je pátek večer a vyrážíte na tah. Kde vás zaručeně najdeme kolem půlnoci?",
+      "options": [
+        {
+          "key": "A",
+          "label": "U pípy s oroseným půllitrem",
+          "reactionId": "ozzak_pivo"
+        },
+        {
+          "key": "B",
+          "label": "V poctivém pajzlu u utopence",
+          "reactionId": "simona_jezevec"
+        },
+        {
+          "key": "C",
+          "label": "Na VIP akci s pochybným byznysem",
+          "reactionId": "zoran_byznys"
+        },
+        {
+          "key": "D",
+          "label": "Na pódiu u karaoke mikrofonu",
+          "reactionId": "tomi_ego"
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "topics": [
+        "jidlo",
+        "hospoda"
+      ],
+      "prompt": "Ráno po divokém večírku třeští hlava. Jaký vyprošťovák vás postaví na nohy?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Velký panák hořkého Ferneta",
+          "reactionId": "ozzak_fernet"
+        },
+        {
+          "key": "B",
+          "label": "Kouřící talíř písmenkové polívky",
+          "reactionId": "ozzak_polivka"
+        },
+        {
+          "key": "C",
+          "label": "List salátu a výčitky svědomí",
+          "reactionId": "marcelka_dieta"
+        },
+        {
+          "key": "D",
+          "label": "Voda s citronem a studený obklad",
+          "reactionId": "iva_realita"
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "topics": [
+        "hudba",
+        "party"
+      ],
+      "prompt": "Kdybyste měli pustit jednu písničku na rozjetí mrtvé oslavy, co tam šoupnete?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Tvrdý rock na plné pecky",
+          "reactionId": "ozzak_rock"
+        },
+        {
+          "key": "B",
+          "label": "Nesmrtelný popový hit z osmdesátek",
+          "reactionId": "tomi_ego"
+        },
+        {
+          "key": "C",
+          "label": "Něco dojemného rovnou do sluchátek",
+          "reactionId": "marcelka_mirecek"
+        },
+        {
+          "key": "D",
+          "label": "Aktuální teen hit z hitparády",
+          "reactionId": "lexa_hloupost"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "topics": [
+        "rodina",
+        "domov"
+      ],
+      "prompt": "Blíží se Vánoce a vy vybíráte dárek pro nejbližší. Čím to zaručeně rozseknete?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Praktický svetr a teplé ponožky",
+          "reactionId": "iva_mekke_darky"
+        },
+        {
+          "key": "B",
+          "label": "Ozdobený fíkus v obýváku",
+          "reactionId": "sasa_zralok"
+        },
+        {
+          "key": "C",
+          "label": "Motorová pila do každé rodiny",
+          "reactionId": "ozzak_pila"
+        },
+        {
+          "key": "D",
+          "label": "Nablýskané cédéčko z výprodeje",
+          "reactionId": "tomi_cd_bazar"
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "topics": [
+        "vztahy",
+        "cestovani"
+      ],
+      "prompt": "Chcete na rande udělat dojem, ale romantika trochu vázne. Co vytáhnete z rukávu?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Rychlý výlet do Liberce",
+          "reactionId": "vasut_liberec"
+        },
+        {
+          "key": "B",
+          "label": "Lístky na hluboké avantgardní drama",
+          "reactionId": "eva_zelva"
+        },
+        {
+          "key": "C",
+          "label": "Stručnou zprávu o krmení rybiček",
+          "reactionId": "zoran_ryba"
+        },
+        {
+          "key": "D",
+          "label": "Zkoušku chlapáckého sebevědomí",
+          "reactionId": "vasut_chlapak"
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "topics": [
+        "penize",
+        "prace"
+      ],
+      "prompt": "Přišel nečekaný přeplatek a na účtu svítí pěkná suma. Kam ty peníze hned poletí?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Na luxusní šaty do posledního haléře",
+          "reactionId": "iva_plyn"
+        },
+        {
+          "key": "B",
+          "label": "Do kreativního účetnictví na jihu",
+          "reactionId": "zoran_byznys"
+        },
+        {
+          "key": "C",
+          "label": "Do zásob točeného ve džbánu",
+          "reactionId": "ozzak_dzban"
+        },
+        {
+          "key": "D",
+          "label": "Do záchrany malého krámku s hudbou",
+          "reactionId": "tomi_cd_bazar"
+        }
+      ]
+    },
+    {
+      "id": "b07",
+      "topics": [
+        "cestovani",
+        "obecne"
+      ],
+      "prompt": "Máte týden dovolené a můžete jet kamkoliv na mapě. Kam ukáže váš prst?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Do bájného Esperantska za sluncem",
+          "reactionId": "lexa_esperantsko"
+        },
+        {
+          "key": "B",
+          "label": "Do divočiny za drsnými medvědy",
+          "reactionId": "tomi_bourak"
+        },
+        {
+          "key": "C",
+          "label": "Hlavně obloukem mimo Bruntál",
+          "reactionId": "tomi_bruntal"
+        },
+        {
+          "key": "D",
+          "label": "Do přístavní ocelárny u moře",
+          "reactionId": "zoran_byznys"
+        }
+      ]
+    },
+    {
+      "id": "b08",
+      "topics": [
+        "domov",
+        "prace"
+      ],
+      "prompt": "V sobotu dopoledne je potřeba dát do kupy celý byt. Jakou roli si zaberete?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Máchání, věšení a motání šňůry",
+          "reactionId": "tomi_pradlena"
+        },
+        {
+          "key": "B",
+          "label": "Hrubé řezání a přestavba pilou",
+          "reactionId": "ozzak_pila"
+        },
+        {
+          "key": "C",
+          "label": "Seznam úkolů a přísný dohled",
+          "reactionId": "iva_realita"
+        },
+        {
+          "key": "D",
+          "label": "Tichý přesun do rohu se sluchátky",
+          "reactionId": "marcelka_mirecek"
+        }
+      ]
+    },
+    {
+      "id": "b09",
+      "topics": [
+        "jidlo",
+        "domov"
+      ],
+      "prompt": "V lednici zbývá pár surovin a vy musíte uvařit večeři. Co z toho vykouzlíte?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Porci lososa s parohama",
+          "reactionId": "ozzak_losos"
+        },
+        {
+          "key": "B",
+          "label": "Zdravý salát pro štíhlou linii",
+          "reactionId": "marcelka_dieta"
+        },
+        {
+          "key": "C",
+          "label": "Párek jako teplé lidské slovo",
+          "reactionId": "ozzak_pivo"
+        },
+        {
+          "key": "D",
+          "label": "Poctivou písmenkovou polívku",
+          "reactionId": "ozzak_polivka"
+        }
+      ]
+    },
+    {
+      "id": "b10",
+      "topics": [
+        "skola",
+        "obecne"
+      ],
+      "prompt": "Zítra vás čeká těžká zkouška a ještě jste neotevřeli sešit. Jaká je vaše taktika?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Glóbus pod polštář a jít spát",
+          "reactionId": "ozzak_polivka"
+        },
+        {
+          "key": "B",
+          "label": "Spolehnout se na tichý útok",
+          "reactionId": "sasa_zralok"
+        },
+        {
+          "key": "C",
+          "label": "Zkoušet to nějak vymluvit u tabule",
+          "reactionId": "lexa_hloupost"
+        },
+        {
+          "key": "D",
+          "label": "Našprtat i šestimístné kódy",
+          "reactionId": "iva_realita"
+        }
+      ]
+    },
+    {
+      "id": "b11",
+      "topics": [
+        "vztahy",
+        "obecne"
+      ],
+      "prompt": "Co je podle vás úplně největší pohroma, která může člověka potkat na prvním rande?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Zaseknutý zip v nepravou chvíli",
+          "reactionId": "simona_zip"
+        },
+        {
+          "key": "B",
+          "label": "Když protějšek mluví samé zdrobněliny",
+          "reactionId": "ozzak_zdrobneliny"
+        },
+        {
+          "key": "C",
+          "label": "Výlet do Bruntálu místo večeře",
+          "reactionId": "tomi_bruntal"
+        },
+        {
+          "key": "D",
+          "label": "Přednáška o umírající želvě",
+          "reactionId": "eva_zelva"
+        }
+      ]
+    },
+    {
+      "id": "b12",
+      "topics": [
+        "rodina",
+        "vztahy"
+      ],
+      "prompt": "Čeká vás velké rodinné setkání, kde se všichni hádají. Jak to v klidu přežijete?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Se džbánem něčeho ostřejšího",
+          "reactionId": "ozzak_dzban"
+        },
+        {
+          "key": "B",
+          "label": "Nasadím sluchátka a vypnu zvuk",
+          "reactionId": "marcelka_mirecek"
+        },
+        {
+          "key": "C",
+          "label": "Zavelím drsným hlasem a je ticho",
+          "reactionId": "simona_drsna"
+        },
+        {
+          "key": "D",
+          "label": "Počítám roky, než odtamtud zmizím",
+          "reactionId": "sasa_adventiste"
+        }
+      ]
+    },
+    {
+      "id": "b13",
+      "topics": [
+        "prace",
+        "penize"
+      ],
+      "prompt": "Šéf chce po vás přesčas v pátek odpoledne. Jaká bude vaše okamžitá reakce?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Drsný pohled a jasné ne",
+          "reactionId": "simona_drsna"
+        },
+        {
+          "key": "B",
+          "label": "Fakturu vystavím přes Trogir",
+          "reactionId": "zoran_byznys"
+        },
+        {
+          "key": "C",
+          "label": "Připomenu mu svůj hvězdný status",
+          "reactionId": "tomi_ego"
+        },
+        {
+          "key": "D",
+          "label": "Tiše kývnu a pak ho zničím",
+          "reactionId": "sasa_zralok"
+        }
+      ]
+    },
+    {
+      "id": "b14",
+      "topics": [
+        "hudba",
+        "skola"
+      ],
+      "prompt": "Kdybyste se měli přihlásit do televizní talentové soutěže, čím porotu ohromíte?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Kytarovým sólem co urve střechu",
+          "reactionId": "ozzak_rock"
+        },
+        {
+          "key": "B",
+          "label": "Dramatickým výstupem z divadla",
+          "reactionId": "eva_zelva"
+        },
+        {
+          "key": "C",
+          "label": "Napodobením slavné popové zpěvačky",
+          "reactionId": "lexa_hloupost"
+        },
+        {
+          "key": "D",
+          "label": "Instruktáží jak být správný chlapák",
+          "reactionId": "vasut_chlapak"
+        }
+      ]
+    },
+    {
+      "id": "b15",
+      "topics": [
+        "hospoda",
+        "vztahy"
+      ],
+      "prompt": "V hospodě si k vašemu stolu přisedne otravný mudrlant. Jak ho elegantně vyprovodíte?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Kýchnu a posunu si půllitr",
+          "reactionId": "simona_jezevec"
+        },
+        {
+          "key": "B",
+          "label": "Pustím na něj tvrdé rokenrolové řeči",
+          "reactionId": "ozzak_rock"
+        },
+        {
+          "key": "C",
+          "label": "Řeknu mu historku o medvědech s peřím",
+          "reactionId": "tomi_bourak"
+        },
+        {
+          "key": "D",
+          "label": "Pošlu ho jedním pohledem k dveřím",
+          "reactionId": "simona_drsna"
+        }
+      ]
+    },
+    {
+      "id": "b16",
+      "topics": [
+        "jidlo",
+        "cestovani"
+      ],
+      "prompt": "V cizině dostanete jídelní lístek, kterému vůbec nerozumíte. Podle čeho si objednáte?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Hledám něco co zní jako losos",
+          "reactionId": "ozzak_losos"
+        },
+        {
+          "key": "B",
+          "label": "Zkouším to domluvit v esperantu",
+          "reactionId": "lexa_esperantsko"
+        },
+        {
+          "key": "C",
+          "label": "Ukážu prstem na nejlehčí salát",
+          "reactionId": "marcelka_dieta"
+        },
+        {
+          "key": "D",
+          "label": "Objednám jen velký džbán točeného",
+          "reactionId": "ozzak_dzban"
+        }
+      ]
+    },
+    {
+      "id": "b17",
+      "topics": [
+        "domov",
+        "penize"
+      ],
+      "prompt": "Rozbila se pračka zrovna v týdnu před výplatou. Jak to celé vyřešíte?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Všechno vymáchám poctivě v ruce",
+          "reactionId": "tomi_pradlena"
+        },
+        {
+          "key": "B",
+          "label": "Vytáhnu z pod vany motorovou pilu",
+          "reactionId": "ozzak_pila"
+        },
+        {
+          "key": "C",
+          "label": "Nasadím krizový rozpočet na haléř",
+          "reactionId": "iva_realita"
+        },
+        {
+          "key": "D",
+          "label": "Koupím nové oblečení místo praní",
+          "reactionId": "iva_plyn"
+        }
+      ]
+    },
+    {
+      "id": "b18",
+      "topics": [
+        "party",
+        "rodina"
+      ],
+      "prompt": "Oslavujete kulaté narozeniny a všichni čekají velkou řeč. Jaký přípitek pronesete?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Krátký vzkaz o krmení ryby",
+          "reactionId": "zoran_ryba"
+        },
+        {
+          "key": "B",
+          "label": "Křiknu radostí že už jen dva roky",
+          "reactionId": "sasa_adventiste"
+        },
+        {
+          "key": "C",
+          "label": "Něco sladkého plného zdrobnělin",
+          "reactionId": "ozzak_zdrobneliny"
+        },
+        {
+          "key": "D",
+          "label": "Přípitek na zdraví velkým Fernetem",
+          "reactionId": "ozzak_fernet"
+        }
+      ]
+    },
+    {
+      "id": "b19",
+      "topics": [
+        "prace",
+        "skola"
+      ],
+      "prompt": "Musíte prezentovat před plnou místností, ale vypadl projektor. Co uděláte?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Zahraju to metodou jako v divadle",
+          "reactionId": "eva_zelva"
+        },
+        {
+          "key": "B",
+          "label": "Nahodím pózu jako prezident chlapáků",
+          "reactionId": "vasut_chlapak"
+        },
+        {
+          "key": "C",
+          "label": "Zkusím to zamluvit slovem pfeed-nhim",
+          "reactionId": "lexa_hloupost"
+        },
+        {
+          "key": "D",
+          "label": "Vytáhnu staré hity z rukávu",
+          "reactionId": "tomi_ego"
+        }
+      ]
+    },
+    {
+      "id": "b20",
+      "topics": [
+        "cestovani",
+        "vztahy"
+      ],
+      "prompt": "Partner chce na víkend někam vypadnout a nechává výběr na vás. Kam pojedete?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Na osvědčený výlet do Liberce",
+          "reactionId": "vasut_liberec"
+        },
+        {
+          "key": "B",
+          "label": "Do lesa zkoušet svaly na medvědech",
+          "reactionId": "tomi_bourak"
+        },
+        {
+          "key": "C",
+          "label": "Do zapadlé hospody na konci světa",
+          "reactionId": "simona_jezevec"
+        },
+        {
+          "key": "D",
+          "label": "Hlavně pryč od směrovky Bruntál",
+          "reactionId": "tomi_bruntal"
+        }
+      ]
+    },
+    {
+      "id": "b21",
+      "topics": [
+        "penize",
+        "obecne"
+      ],
+      "prompt": "Našli jste na půdě starou krabici plnou zaprášených věcí. Co s tím pokladem provedete?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Zkusím to prodat v bazaru s deskami",
+          "reactionId": "tomi_cd_bazar"
+        },
+        {
+          "key": "B",
+          "label": "Zabalím to rodině jako měkké dárky",
+          "reactionId": "iva_mekke_darky"
+        },
+        {
+          "key": "C",
+          "label": "Rozřežu to na podpal pod kotel",
+          "reactionId": "ozzak_pila"
+        },
+        {
+          "key": "D",
+          "label": "Sepíšu z toho chytrý byznys plán",
+          "reactionId": "zoran_byznys"
+        }
+      ]
+    },
+    {
+      "id": "b22",
+      "topics": [
+        "hudba",
+        "domov"
+      ],
+      "prompt": "Soused nad vámi v neděli ráno vrtá do zdi. Jak mu dáte najevo svůj názor?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Osolím repráky pořádným rockem",
+          "reactionId": "ozzak_rock"
+        },
+        {
+          "key": "B",
+          "label": "Nasadím sluchátka s romantikou",
+          "reactionId": "marcelka_mirecek"
+        },
+        {
+          "key": "C",
+          "label": "Jdu nahoru udělat krátký proces",
+          "reactionId": "simona_drsna"
+        },
+        {
+          "key": "D",
+          "label": "Zazvoním a zahraju zničenou želvu",
+          "reactionId": "eva_zelva"
+        }
+      ]
+    },
+    {
+      "id": "b23",
+      "topics": [
+        "skola",
+        "rodina"
+      ],
+      "prompt": "Když si vzpomenete na svoje dospívání, na co jste se tenkrát těšili úplně nejvíc?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Na osmnáctiny a velkou svobodu",
+          "reactionId": "sasa_adventiste"
+        },
+        {
+          "key": "B",
+          "label": "Na první legální půllitr u stolu",
+          "reactionId": "ozzak_pivo"
+        },
+        {
+          "key": "C",
+          "label": "Na výlet do vysněného Esperantska",
+          "reactionId": "lexa_esperantsko"
+        },
+        {
+          "key": "D",
+          "label": "Na konec všech měkkých dárků",
+          "reactionId": "iva_mekke_darky"
+        }
+      ]
+    },
+    {
+      "id": "b24",
+      "topics": [
+        "jidlo",
+        "party"
+      ],
+      "prompt": "Chystáte pohoštění na velkou domácí oslavu. Co nesmí na stole za žádnou cenu chybět?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Kýbl Ferneta na každou chřipku",
+          "reactionId": "ozzak_fernet"
+        },
+        {
+          "key": "B",
+          "label": "Mísa dietního salátu a tajný dezert",
+          "reactionId": "marcelka_dieta"
+        },
+        {
+          "key": "C",
+          "label": "Pořádný kus lososa pro fajnšmekry",
+          "reactionId": "ozzak_losos"
+        },
+        {
+          "key": "D",
+          "label": "Plný džbán piva přímo z pípy",
+          "reactionId": "ozzak_dzban"
+        }
+      ]
+    },
+    {
+      "id": "b25",
+      "topics": [
+        "obecne",
+        "vztahy"
+      ],
+      "prompt": "Kdybyste měli dát lidem jednu životní radu do nepohody, jaká by zněla?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Hlavně ať se vám nezasekne zip",
+          "reactionId": "simona_zip"
+        },
+        {
+          "key": "B",
+          "label": "Mluvte tvrdě a bez zdrobnělin",
+          "reactionId": "ozzak_zdrobneliny"
+        },
+        {
+          "key": "C",
+          "label": "Když je nejhůř, zachrání vás Liberec",
+          "reactionId": "vasut_liberec"
+        },
+        {
+          "key": "D",
+          "label": "Buďte potichu a udeřte jako žralok",
+          "reactionId": "sasa_zralok"
+        }
+      ]
+    },
+    {
+      "id": "b26",
+      "topics": [
+        "cestovani",
+        "obecne"
+      ],
+      "prompt": "Stojíte dvě hodiny v koloně na D1. Co v autě vytáhnete jako první?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Řízek z alobalu a okurku",
+          "reactionId": "ozzak_polivka"
+        },
+        {
+          "key": "B",
+          "label": "Moje staré CD z bazaru",
+          "reactionId": "tomi_cd_bazar"
+        },
+        {
+          "key": "C",
+          "label": "Sprostý slovník na zrcátko",
+          "reactionId": "simona_drsna"
+        },
+        {
+          "key": "D",
+          "label": "Knihu o esperantu",
+          "reactionId": "lexa_esperantsko"
+        }
+      ]
+    },
+    {
+      "id": "b27",
+      "topics": [
+        "rodina",
+        "domov"
+      ],
+      "prompt": "Štědrý večer! Jaký dárek pod stromečkem zaručeně zkazí náladu?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Ponožky a pyžamo v měkkém balíku",
+          "reactionId": "iva_mekke_darky"
+        },
+        {
+          "key": "B",
+          "label": "Kniha o zdravé dietě",
+          "reactionId": "marcelka_dieta"
+        },
+        {
+          "key": "C",
+          "label": "Živý kapr v igelitce",
+          "reactionId": "zoran_ryba"
+        },
+        {
+          "key": "D",
+          "label": "Moje podepsaná fotka z devadesátek",
+          "reactionId": "tomi_ego"
+        }
+      ]
+    },
+    {
+      "id": "b28",
+      "topics": [
+        "hospoda",
+        "party"
+      ],
+      "prompt": "Neděle ráno a hlava třeští po tahu. Co je jediný pravý vyprošťovák?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Jedno orosené z lednice",
+          "reactionId": "ozzak_pivo"
+        },
+        {
+          "key": "B",
+          "label": "Pořádná horká česnečka",
+          "reactionId": "ozzak_polivka"
+        },
+        {
+          "key": "C",
+          "label": "Zelený čaj a výčitky",
+          "reactionId": "iva_realita"
+        },
+        {
+          "key": "D",
+          "label": "Ranní panák fernetku",
+          "reactionId": "ozzak_fernet"
+        }
+      ]
+    },
+    {
+      "id": "b29",
+      "topics": [
+        "prace",
+        "penize"
+      ],
+      "prompt": "Šéf vás vytočil doběla. Jak stylově podáte výpověď?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Prásknu dveřmi jako chlapák",
+          "reactionId": "vasut_chlapak"
+        },
+        {
+          "key": "B",
+          "label": "Slušně mailem v pátek odpoledne",
+          "reactionId": "iva_realita"
+        },
+        {
+          "key": "C",
+          "label": "Rozjedu hned vlastní kšeft",
+          "reactionId": "zoran_byznys"
+        },
+        {
+          "key": "D",
+          "label": "Zazpívám mu hit a zmizím",
+          "reactionId": "tomi_bourak"
+        }
+      ]
+    },
+    {
+      "id": "b30",
+      "topics": [
+        "jidlo",
+        "domov"
+      ],
+      "prompt": "Od pondělí držíte přísnou dietu. Jak dlouho vám to reálně vydrží?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Do pondělního oběda, maximálně",
+          "reactionId": "marcelka_dieta"
+        },
+        {
+          "key": "B",
+          "label": "Zkusím salát a večer lososa",
+          "reactionId": "ozzak_losos"
+        },
+        {
+          "key": "C",
+          "label": "Dieta je sprosté slovo",
+          "reactionId": "ozzak_pivo"
+        },
+        {
+          "key": "D",
+          "label": "Jím jen suchary a modlím se",
+          "reactionId": "sasa_adventiste"
+        }
+      ]
+    },
+    {
+      "id": "b31",
+      "topics": [
+        "domov",
+        "obecne"
+      ],
+      "prompt": "Soused nad vámi v neděli v sedm ráno vrtá poličku. Jak zasáhnete?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Pustím naplno tvrdý rock",
+          "reactionId": "ozzak_rock"
+        },
+        {
+          "key": "B",
+          "label": "Nastartuju motorovou pilu",
+          "reactionId": "ozzak_pila"
+        },
+        {
+          "key": "C",
+          "label": "Naběhnu nahoru a seřvu ho",
+          "reactionId": "simona_drsna"
+        },
+        {
+          "key": "D",
+          "label": "Napíšu naštvaný vzkaz na výtah",
+          "reactionId": "iva_realita"
+        }
+      ]
+    },
+    {
+      "id": "b32",
+      "topics": [
+        "vztahy",
+        "rodina"
+      ],
+      "prompt": "Zvoní zvonek a za dveřmi stojí neohlášená tchyně s kufrem. Co děláte?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Dělám, že nejsme doma",
+          "reactionId": "eva_zelva"
+        },
+        {
+          "key": "B",
+          "label": "Otevřu a rovnou naleju fernet",
+          "reactionId": "ozzak_fernet"
+        },
+        {
+          "key": "C",
+          "label": "Rychle schovám nepořádek pod gauč",
+          "reactionId": "tomi_pradlena"
+        },
+        {
+          "key": "D",
+          "label": "Vytáhnu historku o Mirečkovi",
+          "reactionId": "marcelka_mirecek"
+        }
+      ]
+    },
+    {
+      "id": "b33",
+      "topics": [
+        "hudba",
+        "party"
+      ],
+      "prompt": "Kámoši vás strčili na pódium ke karaoke. Co tam vypálíte za bombu?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Osmnáctý ráj od Tomiho Paciho",
+          "reactionId": "tomi_ego"
+        },
+        {
+          "key": "B",
+          "label": "Pořádnou metalovou vypalovačku",
+          "reactionId": "ozzak_rock"
+        },
+        {
+          "key": "C",
+          "label": "Zapomenu text a jen mručím",
+          "reactionId": "lexa_hloupost"
+        },
+        {
+          "key": "D",
+          "label": "Zdrhnu z pódia rovnou na bar",
+          "reactionId": "ozzak_dzban"
+        }
+      ]
+    },
+    {
+      "id": "b34",
+      "topics": [
+        "penize",
+        "prace"
+      ],
+      "prompt": "Blíží se termín daňového přiznání. V jakém stavu jsou vaše účtenky?",
+      "options": [
+        {
+          "key": "A",
+          "label": "V krabici od bot podle nálady",
+          "reactionId": "zoran_byznys"
+        },
+        {
+          "key": "B",
+          "label": "Všechno v excelu do haléře",
+          "reactionId": "iva_realita"
+        },
+        {
+          "key": "C",
+          "label": "Jaké účtenky, já platím v pivu",
+          "reactionId": "ozzak_pivo"
+        },
+        {
+          "key": "D",
+          "label": "Radši odjedu do Bruntálu",
+          "reactionId": "tomi_bruntal"
+        }
+      ]
+    },
+    {
+      "id": "b35",
+      "topics": [
+        "skola",
+        "obecne"
+      ],
+      "prompt": "Zítra máte těžkou zkoušku a neotevřeli jste skripta. Jaký je plán?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Zkusím to okecat šarmem",
+          "reactionId": "tomi_bourak"
+        },
+        {
+          "key": "B",
+          "label": "Nějak to dopadne, nejsem žralok",
+          "reactionId": "sasa_zralok"
+        },
+        {
+          "key": "C",
+          "label": "Vymyslím novou teorii z hlavy",
+          "reactionId": "lexa_hloupost"
+        },
+        {
+          "key": "D",
+          "label": "Celou noc piju kafe a šprtám",
+          "reactionId": "iva_realita"
+        }
+      ]
+    },
+    {
+      "id": "b36",
+      "topics": [
+        "vztahy",
+        "party"
+      ],
+      "prompt": "Jdete na první rande a chcete udělat dojem. Kam svůj objev vezmete?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Na romantickou procházku v Liberci",
+          "reactionId": "vasut_liberec"
+        },
+        {
+          "key": "B",
+          "label": "Do poctivé hospody na džbánek",
+          "reactionId": "ozzak_dzban"
+        },
+        {
+          "key": "C",
+          "label": "Na večeři s čerstvou rybou",
+          "reactionId": "zoran_ryba"
+        },
+        {
+          "key": "D",
+          "label": "Domů pustit moje staré klipy",
+          "reactionId": "tomi_ego"
+        }
+      ]
+    },
+    {
+      "id": "b37",
+      "topics": [
+        "cestovani",
+        "jidlo"
+      ],
+      "prompt": "Jedete v létě do Chorvatska. Bez čeho z Česka prostě neodjedete?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Basa piva v kufru auta",
+          "reactionId": "ozzak_pivo"
+        },
+        {
+          "key": "B",
+          "label": "Paštika a deset řízků na cestu",
+          "reactionId": "ozzak_polivka"
+        },
+        {
+          "key": "C",
+          "label": "Sandály, ponožky a dobrá nálada",
+          "reactionId": "lexa_esperantsko"
+        },
+        {
+          "key": "D",
+          "label": "Šnorchl proti žralokům",
+          "reactionId": "sasa_zralok"
+        }
+      ]
+    },
+    {
+      "id": "b38",
+      "topics": [
+        "domov",
+        "rodina"
+      ],
+      "prompt": "Sobota dopoledne a čeká vás velký úklid bytu. Jakou taktiku zvolíte?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Vezmu zástěru a jedu jak pradlena",
+          "reactionId": "tomi_pradlena"
+        },
+        {
+          "key": "B",
+          "label": "Hodím prádlo do skříně na zip",
+          "reactionId": "simona_zip"
+        },
+        {
+          "key": "C",
+          "label": "Zkontroluju plyn a jdu na kafe",
+          "reactionId": "iva_plyn"
+        },
+        {
+          "key": "D",
+          "label": "Uklízí se přece jen před Vánoci",
+          "reactionId": "simona_jezevec"
+        }
+      ]
+    },
+    {
+      "id": "b39",
+      "topics": [
+        "party",
+        "vztahy"
+      ],
+      "prompt": "Česká svatba po půlnoci je v plném proudu. Kde vás hosté najdou?",
+      "options": [
+        {
+          "key": "A",
+          "label": "U rautu, jak hlídám řízky",
+          "reactionId": "ozzak_losos"
+        },
+        {
+          "key": "B",
+          "label": "S mikrofonem uprostřed parketu",
+          "reactionId": "tomi_ego"
+        },
+        {
+          "key": "C",
+          "label": "Na baru u páté rundy fernetu",
+          "reactionId": "ozzak_fernet"
+        },
+        {
+          "key": "D",
+          "label": "Venku na lavičce jak drsný vlk",
+          "reactionId": "vasut_chlapak"
+        }
+      ]
+    },
+    {
+      "id": "b40",
+      "topics": [
+        "penize",
+        "domov"
+      ],
+      "prompt": "V supermarketu mají máslo v akci za půlku. Jak vypadá váš košík?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Beru dvacet kusů do mrazáku",
+          "reactionId": "zoran_byznys"
+        },
+        {
+          "key": "B",
+          "label": "Lokty ven a bojuji o poslední kus",
+          "reactionId": "simona_drsna"
+        },
+        {
+          "key": "C",
+          "label": "Koupím jen jedno a k tomu mrkev",
+          "reactionId": "marcelka_dieta"
+        },
+        {
+          "key": "D",
+          "label": "Jdu rovnou do uličky s pivem",
+          "reactionId": "ozzak_pivo"
+        }
+      ]
+    },
+    {
+      "id": "b41",
+      "topics": [
+        "hospoda",
+        "hudba"
+      ],
+      "prompt": "Výčepní hlásí poslední rundu před zavíračkou. Jak reagujete?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Objednám rovnou celý džbán",
+          "reactionId": "ozzak_dzban"
+        },
+        {
+          "key": "B",
+          "label": "Zaplatím a spořádaně jdu spát",
+          "reactionId": "iva_realita"
+        },
+        {
+          "key": "C",
+          "label": "Přemluvím ho ještě na jednu píseň",
+          "reactionId": "ozzak_rock"
+        },
+        {
+          "key": "D",
+          "label": "Zůstávám u stolu jako jezevec",
+          "reactionId": "simona_jezevec"
+        }
+      ]
+    },
+    {
+      "id": "b42",
+      "topics": [
+        "obecne",
+        "domov"
+      ],
+      "prompt": "Večer doma zničehonic vypadne Wi-Fi. Co nastane během pěti minut?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Restartuju router pětkrát za sebou",
+          "reactionId": "iva_plyn"
+        },
+        {
+          "key": "B",
+          "label": "Koukám na želvu, jestli se hýbe",
+          "reactionId": "eva_zelva"
+        },
+        {
+          "key": "C",
+          "label": "Volám na linku a seřvu operátora",
+          "reactionId": "simona_drsna"
+        },
+        {
+          "key": "D",
+          "label": "Konečně si pokecám s rodinou",
+          "reactionId": "sasa_adventiste"
+        }
+      ]
+    },
+    {
+      "id": "b43",
+      "topics": [
+        "prace",
+        "obecne"
+      ],
+      "prompt": "Pondělí ráno šest nula nula, budík řve jak siréna. Co je váš první pohyb?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Třikrát odložím a spím dál",
+          "reactionId": "eva_zelva"
+        },
+        {
+          "key": "B",
+          "label": "Vyskočím s úsměvem a elánem",
+          "reactionId": "tomi_bourak"
+        },
+        {
+          "key": "C",
+          "label": "Něco sprostého zašeptám do peřiny",
+          "reactionId": "ozzak_zdrobneliny"
+        },
+        {
+          "key": "D",
+          "label": "Jdu rovnou na silné kafe",
+          "reactionId": "iva_realita"
+        }
+      ]
+    },
+    {
+      "id": "b44",
+      "topics": [
+        "jidlo",
+        "hospoda"
+      ],
+      "prompt": "Vracíte se ve dvě ráno z večírku a máte vlčí hlad. Co skončí na talíři?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Studený guláš přímo z hrnce",
+          "reactionId": "ozzak_polivka"
+        },
+        {
+          "key": "B",
+          "label": "Kebab s extra česnekem na cestu",
+          "reactionId": "ozzak_fernet"
+        },
+        {
+          "key": "C",
+          "label": "Tři kolečka okurky bez pečiva",
+          "reactionId": "marcelka_dieta"
+        },
+        {
+          "key": "D",
+          "label": "Cokoliv, co najdu v lednici",
+          "reactionId": "lexa_hloupost"
+        }
+      ]
+    },
+    {
+      "id": "b45",
+      "topics": [
+        "cestovani",
+        "obecne"
+      ],
+      "prompt": "Máte před sebou nečekaný prodloužený víkend. Kam vyrazíte?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Na legendární výlet do Bruntálu",
+          "reactionId": "tomi_bruntal"
+        },
+        {
+          "key": "B",
+          "label": "Do hor u Liberce na čerstvý vzduch",
+          "reactionId": "vasut_liberec"
+        },
+        {
+          "key": "C",
+          "label": "Na chatu řezat dřevo na zimu",
+          "reactionId": "ozzak_pila"
+        },
+        {
+          "key": "D",
+          "label": "Nikam, nejlepší výlet je gauč",
+          "reactionId": "simona_jezevec"
+        }
+      ]
+    },
+    {
+      "id": "b46",
+      "topics": [
+        "hudba",
+        "cestovani"
+      ],
+      "prompt": "Jedete pět hodin autem k babičce. Co musí hrát z reproduktorů?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Poctivý bigbít a kytarová sóla",
+          "reactionId": "ozzak_rock"
+        },
+        {
+          "key": "B",
+          "label": "Výběr mých největších hitů",
+          "reactionId": "tomi_cd_bazar"
+        },
+        {
+          "key": "C",
+          "label": "Ticho, ať slyším motor",
+          "reactionId": "vasut_chlapak"
+        },
+        {
+          "key": "D",
+          "label": "Rádio a společný falešný zpěv",
+          "reactionId": "marcelka_mirecek"
+        }
+      ]
+    },
+    {
+      "id": "b47",
+      "topics": [
+        "rodina",
+        "jidlo"
+      ],
+      "prompt": "Nedělní oběd u babičky a na stole je svíčková s osmi. Jak si vedete?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Přidám si ještě dvakrát",
+          "reactionId": "ozzak_polivka"
+        },
+        {
+          "key": "B",
+          "label": "Povolím knoflík a zip u kalhot",
+          "reactionId": "simona_zip"
+        },
+        {
+          "key": "C",
+          "label": "Omlouvám se, držím linii",
+          "reactionId": "marcelka_dieta"
+        },
+        {
+          "key": "D",
+          "label": "Babičce pochválím polívčičku",
+          "reactionId": "ozzak_zdrobneliny"
+        }
+      ]
+    },
+    {
+      "id": "b48",
+      "topics": [
+        "prace",
+        "party"
+      ],
+      "prompt": "Firemní vánoční večírek je v plném proudu. Jakou pověst si odnesete?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Král parketu a hvězda večera",
+          "reactionId": "tomi_bourak"
+        },
+        {
+          "key": "B",
+          "label": "V deset tiše zmizím po anglicku",
+          "reactionId": "iva_realita"
+        },
+        {
+          "key": "C",
+          "label": "Domluvím si u baru lepší kšeft",
+          "reactionId": "zoran_byznys"
+        },
+        {
+          "key": "D",
+          "label": "Druhý den si radši beru dovolenou",
+          "reactionId": "ozzak_fernet"
+        }
+      ]
+    },
+    {
+      "id": "b49",
+      "topics": [
+        "skola",
+        "vztahy"
+      ],
+      "prompt": "Třídní sraz po deseti letech. Čím se nejraději pochlubíte spolužákům?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Že jsem pořád slavný a v kurzu",
+          "reactionId": "tomi_ego"
+        },
+        {
+          "key": "B",
+          "label": "Fotkami dětí a novou kuchyní",
+          "reactionId": "marcelka_mirecek"
+        },
+        {
+          "key": "C",
+          "label": "Že už umím skoro esperanto",
+          "reactionId": "lexa_esperantsko"
+        },
+        {
+          "key": "D",
+          "label": "Ničím, hlavně ať teče pivo",
+          "reactionId": "ozzak_pivo"
+        }
+      ]
+    },
+    {
+      "id": "b50",
+      "topics": [
+        "penize",
+        "obecne"
+      ],
+      "prompt": "Vyhráli jste v loterii rovný milion! Za co utratíte první peníze?",
+      "options": [
+        {
+          "key": "A",
+          "label": "Koupím vlastní pivovar i s výčepem",
+          "reactionId": "ozzak_dzban"
+        },
+        {
+          "key": "B",
+          "label": "Všechno rozumně uložím na horší časy",
+          "reactionId": "iva_plyn"
+        },
+        {
+          "key": "C",
+          "label": "Investuju do super tajného byznysu",
+          "reactionId": "zoran_byznys"
+        },
+        {
+          "key": "D",
+          "label": "Natočím velkolepý comebackový klip",
+          "reactionId": "tomi_cd_bazar"
+        }
+      ]
+    }
+  ],
+  "questionMap": {
+    "2": [
+      "b01",
+      "b41"
+    ],
+    "3": [
+      "b09",
+      "b44"
+    ],
+    "4": [
+      "b23"
+    ],
+    "5": [
+      "b25"
+    ],
+    "6": [
+      "b01",
+      "b41"
+    ],
+    "7": [
+      "b04",
+      "b14",
+      "b27"
+    ],
+    "9": [
+      "b25",
+      "b30"
+    ],
+    "10": [
+      "b37"
+    ],
+    "11": [
+      "b07",
+      "b20",
+      "b45"
+    ],
+    "12": [
+      "b07",
+      "b20",
+      "b37"
+    ],
+    "15": [
+      "b23"
+    ],
+    "16": [
+      "b13"
+    ],
+    "17": [
+      "b05",
+      "b11",
+      "b36"
+    ],
+    "18": [
+      "b09"
+    ],
+    "20": [
+      "b05"
+    ],
+    "22": [
+      "b29"
+    ],
+    "23": [
+      "b10",
+      "b23"
+    ],
+    "25": [
+      "b13",
+      "b29",
+      "b48"
+    ],
+    "26": [
+      "b09"
+    ],
+    "27": [
+      "b06",
+      "b50"
+    ],
+    "28": [
+      "b02",
+      "b28"
+    ],
+    "29": [
+      "b14"
+    ],
+    "31": [
+      "b18",
+      "b24",
+      "b39"
+    ],
+    "33": [
+      "b47",
+      "b09"
+    ],
+    "36": [
+      "b01"
+    ],
+    "37": [
+      "b04",
+      "b27"
+    ],
+    "38": [
+      "b26",
+      "b46"
+    ],
+    "39": [
+      "b17"
+    ],
+    "40": [
+      "b04",
+      "b27"
+    ],
+    "42": [
+      "b42"
+    ],
+    "44": [
+      "b14"
+    ],
+    "45": [
+      "b07"
+    ],
+    "46": [
+      "b18",
+      "b24"
+    ],
+    "47": [
+      "b09",
+      "b44"
+    ],
+    "48": [
+      "b07"
+    ],
+    "49": [
+      "b43"
+    ],
+    "51": [
+      "b24"
+    ],
+    "52": [
+      "b06",
+      "b50"
+    ],
+    "53": [
+      "b26",
+      "b46"
+    ],
+    "54": [
+      "b10",
+      "b23",
+      "b35"
+    ],
+    "55": [
+      "b08",
+      "b21",
+      "b38"
+    ],
+    "56": [
+      "b01",
+      "b15",
+      "b41"
+    ],
+    "58": [
+      "b13",
+      "b23"
+    ],
+    "60": [
+      "b27",
+      "b45"
+    ],
+    "61": [
+      "b20",
+      "b45",
+      "b46"
+    ],
+    "62": [
+      "b05",
+      "b11",
+      "b36"
+    ],
+    "63": [
+      "b12",
+      "b24",
+      "b32"
+    ],
+    "65": [
+      "b22",
+      "b31"
+    ],
+    "66": [
+      "b16",
+      "b09"
+    ],
+    "67": [
+      "b05",
+      "b11",
+      "b20"
+    ],
+    "68": [
+      "b26"
+    ],
+    "70": [
+      "b21"
+    ],
+    "71": [
+      "b18",
+      "b24"
+    ],
+    "72": [
+      "b14"
+    ],
+    "74": [
+      "b08",
+      "b38"
+    ],
+    "75": [
+      "b07",
+      "b37"
+    ],
+    "76": [
+      "b43"
+    ],
+    "78": [
+      "b26",
+      "b34"
+    ],
+    "79": [
+      "b01",
+      "b24"
+    ],
+    "80": [
+      "b17",
+      "b44"
+    ],
+    "81": [
+      "b47"
+    ],
+    "82": [
+      "b09",
+      "b47"
+    ],
+    "83": [
+      "b25"
+    ],
+    "84": [
+      "b40"
+    ],
+    "85": [
+      "b03",
+      "b23"
+    ],
+    "86": [
+      "b12",
+      "b25",
+      "b32"
+    ],
+    "87": [
+      "b01",
+      "b48"
+    ],
+    "88": [
+      "b09",
+      "b47"
+    ],
+    "90": [
+      "b13",
+      "b29",
+      "b19"
+    ],
+    "91": [
+      "b20",
+      "b45"
+    ],
+    "92": [
+      "b16",
+      "b41"
+    ],
+    "93": [
+      "b30",
+      "b43"
+    ],
+    "94": [
+      "b11",
+      "b19",
+      "b48"
+    ],
+    "95": [
+      "b12"
+    ],
+    "97": [
+      "b16",
+      "b30"
+    ],
+    "98": [
+      "b18",
+      "b28",
+      "b39"
+    ],
+    "99": [
+      "b07",
+      "b37"
+    ],
+    "100": [
+      "b13",
+      "b29"
+    ],
+    "102": [
+      "b05",
+      "b11",
+      "b20"
+    ],
+    "103": [
+      "b05",
+      "b11",
+      "b20"
+    ],
+    "105": [
+      "b12"
+    ],
+    "106": [
+      "b32"
+    ],
+    "107": [
+      "b05",
+      "b11",
+      "b20"
+    ],
+    "109": [
+      "b09",
+      "b47"
+    ],
+    "110": [
+      "b12",
+      "b40"
+    ],
+    "111": [
+      "b17",
+      "b39"
+    ],
+    "112": [
+      "b05",
+      "b11",
+      "b20"
+    ],
+    "114": [
+      "b23"
+    ],
+    "115": [
+      "b04",
+      "b27"
+    ],
+    "116": [
+      "b12"
+    ],
+    "117": [
+      "b05",
+      "b11",
+      "b36"
+    ],
+    "120": [
+      "b11",
+      "b15"
+    ],
+    "121": [
+      "b40"
+    ],
+    "122": [
+      "b20",
+      "b45"
+    ],
+    "123": [
+      "b42"
+    ],
+    "124": [
+      "b12"
+    ],
+    "126": [
+      "b17"
+    ],
+    "127": [
+      "b17"
+    ],
+    "128": [
+      "b17"
+    ],
+    "129": [
+      "b21"
+    ],
+    "130": [
+      "b17"
+    ],
+    "131": [
+      "b17"
+    ],
+    "133": [
+      "b17"
+    ],
+    "134": [
+      "b13",
+      "b19",
+      "b25"
+    ],
+    "135": [
+      "b20",
+      "b45",
+      "b46"
+    ],
+    "136": [
+      "b22",
+      "b31"
+    ],
+    "139": [
+      "b17",
+      "b40"
+    ],
+    "141": [
+      "b17"
+    ],
+    "142": [
+      "b17"
+    ],
+    "143": [
+      "b17"
+    ],
+    "144": [
+      "b42"
+    ],
+    "147": [
+      "b26",
+      "b46"
+    ],
+    "148": [
+      "b22",
+      "b31"
+    ],
+    "149": [
+      "b20",
+      "b45",
+      "b46"
+    ],
+    "150": [
+      "b17"
+    ],
+    "151": [
+      "b09",
+      "b44",
+      "b47"
+    ],
+    "152": [
+      "b09",
+      "b47"
+    ],
+    "153": [
+      "b09",
+      "b44"
+    ],
+    "154": [
+      "b09"
+    ],
+    "156": [
+      "b16",
+      "b09",
+      "b10"
+    ],
+    "157": [
+      "b09"
+    ],
+    "159": [
+      "b44"
+    ],
+    "163": [
+      "b09",
+      "b47"
+    ],
+    "164": [
+      "b16"
+    ],
+    "165": [
+      "b16"
+    ],
+    "166": [
+      "b04"
+    ],
+    "167": [
+      "b16"
+    ],
+    "168": [
+      "b16"
+    ],
+    "169": [
+      "b12",
+      "b25",
+      "b32"
+    ],
+    "170": [
+      "b14"
+    ],
+    "171": [
+      "b01",
+      "b41"
+    ],
+    "172": [
+      "b09",
+      "b44",
+      "b47"
+    ],
+    "174": [
+      "b09",
+      "b44"
+    ],
+    "176": [
+      "b07"
+    ],
+    "177": [
+      "b01",
+      "b15",
+      "b41"
+    ],
+    "178": [
+      "b20",
+      "b45"
+    ],
+    "179": [
+      "b03",
+      "b33"
+    ],
+    "180": [
+      "b23"
+    ],
+    "181": [
+      "b06",
+      "b50"
+    ],
+    "182": [
+      "b42"
+    ],
+    "185": [
+      "b22",
+      "b25",
+      "b31"
+    ],
+    "186": [
+      "b43",
+      "b44",
+      "b47"
+    ],
+    "187": [
+      "b01",
+      "b15",
+      "b39"
+    ],
+    "188": [
+      "b12",
+      "b24",
+      "b32"
+    ],
+    "189": [
+      "b07",
+      "b20",
+      "b37"
+    ],
+    "190": [
+      "b07",
+      "b37"
+    ],
+    "191": [
+      "b46",
+      "b07",
+      "b12"
+    ],
+    "192": [
+      "b30"
+    ],
+    "195": [
+      "b17"
+    ],
+    "196": [
+      "b42"
+    ],
+    "198": [
+      "b13"
+    ],
+    "199": [
+      "b17"
+    ],
+    "201": [
+      "b23"
+    ],
+    "203": [
+      "b23"
+    ],
+    "204": [
+      "b34"
+    ],
+    "206": [
+      "b23",
+      "b12",
+      "b25"
+    ],
+    "207": [
+      "b12"
+    ],
+    "208": [
+      "b09",
+      "b21",
+      "b44"
+    ],
+    "209": [
+      "b14",
+      "b40"
+    ],
+    "210": [
+      "b05"
+    ],
+    "211": [
+      "b23"
+    ],
+    "212": [
+      "b04",
+      "b12",
+      "b27"
+    ],
+    "214": [
+      "b12",
+      "b24",
+      "b32"
+    ],
+    "215": [
+      "b22",
+      "b31"
+    ],
+    "216": [
+      "b12",
+      "b32"
+    ],
+    "217": [
+      "b23"
+    ],
+    "218": [
+      "b23"
+    ],
+    "219": [
+      "b23"
+    ],
+    "223": [
+      "b23"
+    ],
+    "224": [
+      "b12",
+      "b23"
+    ],
+    "225": [
+      "b12",
+      "b32"
+    ],
+    "226": [
+      "b10",
+      "b23",
+      "b35"
+    ],
+    "227": [
+      "b07",
+      "b12",
+      "b20"
+    ],
+    "228": [
+      "b23"
+    ],
+    "230": [
+      "b09",
+      "b44"
+    ],
+    "231": [
+      "b19"
+    ],
+    "234": [
+      "b19"
+    ],
+    "235": [
+      "b11",
+      "b15",
+      "b36"
+    ],
+    "236": [
+      "b40"
+    ],
+    "237": [
+      "b06",
+      "b09"
+    ],
+    "238": [
+      "b13",
+      "b19",
+      "b29"
+    ],
+    "240": [
+      "b19"
+    ],
+    "241": [
+      "b42"
+    ],
+    "242": [
+      "b42"
+    ],
+    "245": [
+      "b40"
+    ],
+    "247": [
+      "b15"
+    ],
+    "248": [
+      "b10",
+      "b26",
+      "b35"
+    ],
+    "249": [
+      "b40"
+    ],
+    "251": [
+      "b26"
+    ],
+    "252": [
+      "b42"
+    ],
+    "254": [
+      "b10",
+      "b35"
+    ],
+    "256": [
+      "b07"
+    ],
+    "257": [
+      "b26",
+      "b46"
+    ],
+    "258": [
+      "b07",
+      "b20",
+      "b37"
+    ],
+    "260": [
+      "b07",
+      "b45",
+      "b46"
+    ],
+    "261": [
+      "b26"
+    ],
+    "264": [
+      "b19",
+      "b13",
+      "b29"
+    ],
+    "265": [
+      "b10",
+      "b35"
+    ],
+    "267": [
+      "b14"
+    ],
+    "268": [
+      "b39"
+    ],
+    "269": [
+      "b13",
+      "b14",
+      "b19"
+    ],
+    "270": [
+      "b26",
+      "b40",
+      "b46"
+    ],
+    "271": [
+      "b13",
+      "b19",
+      "b25"
+    ],
+    "272": [
+      "b14"
+    ],
+    "273": [
+      "b25"
+    ],
+    "275": [
+      "b14"
+    ],
+    "276": [
+      "b21"
+    ],
+    "277": [
+      "b13",
+      "b15",
+      "b19"
+    ],
+    "278": [
+      "b49"
+    ],
+    "279": [
+      "b26"
+    ],
+    "280": [
+      "b03",
+      "b33"
+    ],
+    "281": [
+      "b42"
+    ],
+    "282": [
+      "b26"
+    ],
+    "283": [
+      "b15"
+    ],
+    "284": [
+      "b04",
+      "b27"
+    ],
+    "285": [
+      "b03",
+      "b33"
+    ],
+    "286": [
+      "b50"
+    ],
+    "287": [
+      "b20"
+    ],
+    "288": [
+      "b07",
+      "b45",
+      "b46"
+    ],
+    "289": [
+      "b18",
+      "b24"
+    ],
+    "290": [
+      "b21",
+      "b40"
+    ],
+    "291": [
+      "b40"
+    ],
+    "292": [
+      "b18",
+      "b12",
+      "b24"
+    ],
+    "293": [
+      "b47"
+    ],
+    "294": [
+      "b07",
+      "b16",
+      "b37"
+    ],
+    "296": [
+      "b21"
+    ],
+    "297": [
+      "b04",
+      "b09"
+    ],
+    "299": [
+      "b14",
+      "b47"
+    ],
+    "300": [
+      "b06",
+      "b43"
+    ],
+    "307": [
+      "b26"
+    ],
+    "314": [
+      "b20"
+    ],
+    "317": [
+      "b23"
+    ],
+    "320": [
+      "b30"
+    ],
+    "325": [
+      "b09"
+    ],
+    "326": [
+      "b15"
+    ],
+    "328": [
+      "b07",
+      "b20"
+    ],
+    "331": [
+      "b10",
+      "b23",
+      "b35"
+    ],
+    "335": [
+      "b23"
+    ],
+    "338": [
+      "b16"
+    ],
+    "339": [
+      "b26",
+      "b46"
+    ],
+    "340": [
+      "b23"
+    ],
+    "347": [
+      "b20",
+      "b45"
+    ],
+    "348": [
+      "b04",
+      "b18",
+      "b24"
+    ],
+    "353": [
+      "b07",
+      "b20",
+      "b37"
+    ],
+    "354": [
+      "b42"
+    ],
+    "355": [
+      "b44"
+    ],
+    "357": [
+      "b26"
+    ],
+    "358": [
+      "b04",
+      "b27"
+    ],
+    "359": [
+      "b44"
+    ],
+    "361": [
+      "b20",
+      "b45"
+    ],
+    "362": [
+      "b12",
+      "b17",
+      "b24"
+    ],
+    "363": [
+      "b03",
+      "b33"
+    ],
+    "364": [
+      "b04",
+      "b07",
+      "b16"
+    ],
+    "366": [
+      "b04",
+      "b27"
+    ],
+    "367": [
+      "b26",
+      "b46"
+    ],
+    "368": [
+      "b17",
+      "b37"
+    ],
+    "369": [
+      "b16"
+    ],
+    "370": [
+      "b07",
+      "b20",
+      "b37"
+    ],
+    "371": [
+      "b40"
+    ],
+    "372": [
+      "b42"
+    ],
+    "373": [
+      "b40"
+    ],
+    "374": [
+      "b40"
+    ],
+    "377": [
+      "b40"
+    ],
+    "380": [
+      "b04",
+      "b27",
+      "b40"
+    ],
+    "381": [
+      "b37"
+    ],
+    "382": [
+      "b34"
+    ],
+    "383": [
+      "b17",
+      "b24"
+    ],
+    "384": [
+      "b04",
+      "b18",
+      "b24"
+    ],
+    "385": [
+      "b40"
+    ],
+    "386": [
+      "b40"
+    ],
+    "387": [
+      "b40"
+    ],
+    "391": [
+      "b13",
+      "b29"
+    ],
+    "392": [
+      "b10"
+    ],
+    "393": [
+      "b06",
+      "b50"
+    ],
+    "394": [
+      "b26"
+    ],
+    "397": [
+      "b42"
+    ],
+    "399": [
+      "b42"
+    ],
+    "400": [
+      "b42"
+    ],
+    "401": [
+      "b01",
+      "b24"
+    ],
+    "402": [
+      "b24",
+      "b01"
+    ],
+    "403": [
+      "b45"
+    ],
+    "404": [
+      "b01",
+      "b42",
+      "b48"
+    ],
+    "405": [
+      "b03",
+      "b33"
+    ],
+    "406": [
+      "b01"
+    ],
+    "407": [
+      "b01",
+      "b41"
+    ],
+    "408": [
+      "b15",
+      "b01",
+      "b41"
+    ],
+    "409": [
+      "b13",
+      "b18",
+      "b19"
+    ],
+    "411": [
+      "b01",
+      "b24"
+    ],
+    "412": [
+      "b01",
+      "b15",
+      "b17"
+    ],
+    "416": [
+      "b03",
+      "b26",
+      "b33"
+    ],
+    "417": [
+      "b13",
+      "b19",
+      "b29"
+    ],
+    "418": [
+      "b11",
+      "b36",
+      "b42"
+    ],
+    "419": [
+      "b36"
+    ],
+    "420": [
+      "b11",
+      "b25",
+      "b36"
+    ],
+    "421": [
+      "b05",
+      "b11",
+      "b17"
+    ],
+    "422": [
+      "b11",
+      "b36"
+    ],
+    "423": [
+      "b13",
+      "b17",
+      "b19"
+    ],
+    "424": [
+      "b09",
+      "b44",
+      "b47"
+    ],
+    "426": [
+      "b45",
+      "b01",
+      "b13"
+    ],
+    "427": [
+      "b10",
+      "b35"
+    ],
+    "428": [
+      "b10",
+      "b35"
+    ],
+    "429": [
+      "b20",
+      "b45"
+    ],
+    "430": [
+      "b20",
+      "b45"
+    ],
+    "431": [
+      "b01",
+      "b15",
+      "b17"
+    ],
+    "434": [
+      "b01",
+      "b14",
+      "b15"
+    ],
+    "435": [
+      "b42"
+    ],
+    "437": [
+      "b10",
+      "b35"
+    ],
+    "438": [
+      "b07",
+      "b09"
+    ],
+    "439": [
+      "b01",
+      "b24"
+    ],
+    "440": [
+      "b37"
+    ],
+    "441": [
+      "b15",
+      "b01",
+      "b41"
+    ],
+    "442": [
+      "b04",
+      "b17",
+      "b27"
+    ],
+    "443": [
+      "b18",
+      "b12",
+      "b24"
+    ],
+    "444": [
+      "b23"
+    ],
+    "445": [
+      "b07"
+    ],
+    "446": [
+      "b11",
+      "b19",
+      "b48"
+    ],
+    "447": [
+      "b23",
+      "b49"
+    ],
+    "448": [
+      "b03",
+      "b33"
+    ],
+    "449": [
+      "b07"
+    ],
+    "450": [
+      "b01",
+      "b41"
+    ],
+    "451": [
+      "b09",
+      "b20"
+    ],
+    "452": [
+      "b09"
+    ],
+    "454": [
+      "b07",
+      "b16"
+    ],
+    "456": [
+      "b09",
+      "b47"
+    ],
+    "457": [
+      "b20"
+    ],
+    "458": [
+      "b09",
+      "b13",
+      "b19"
+    ],
+    "459": [
+      "b20"
+    ],
+    "461": [
+      "b26",
+      "b46"
+    ],
+    "463": [
+      "b40",
+      "b47"
+    ],
+    "464": [
+      "b44"
+    ],
+    "465": [
+      "b30"
+    ],
+    "466": [
+      "b07",
+      "b37"
+    ],
+    "467": [
+      "b07"
+    ],
+    "468": [
+      "b07",
+      "b37"
+    ],
+    "469": [
+      "b07",
+      "b16",
+      "b37"
+    ],
+    "470": [
+      "b07",
+      "b09",
+      "b16"
+    ],
+    "471": [
+      "b16"
+    ],
+    "472": [
+      "b45",
+      "b07",
+      "b20"
+    ],
+    "473": [
+      "b20"
+    ],
+    "474": [
+      "b16",
+      "b36",
+      "b43"
+    ],
+    "475": [
+      "b07"
+    ],
+    "476": [
+      "b40"
+    ],
+    "477": [
+      "b48"
+    ],
+    "480": [
+      "b20",
+      "b37",
+      "b45"
+    ],
+    "481": [
+      "b20",
+      "b45"
+    ],
+    "483": [
+      "b40"
+    ],
+    "484": [
+      "b42"
+    ],
+    "485": [
+      "b16"
+    ],
+    "486": [
+      "b01",
+      "b24"
+    ],
+    "487": [
+      "b40"
+    ],
+    "488": [
+      "b17"
+    ],
+    "490": [
+      "b15",
+      "b03",
+      "b33"
+    ],
+    "491": [
+      "b01",
+      "b24"
+    ],
+    "492": [
+      "b16"
+    ],
+    "495": [
+      "b01",
+      "b48"
+    ],
+    "496": [
+      "b12"
+    ],
+    "497": [
+      "b24"
+    ],
+    "498": [
+      "b46"
+    ],
+    "499": [
+      "b14",
+      "b44"
+    ],
+    "500": [
+      "b18",
+      "b24",
+      "b28"
+    ]
+  }
+}

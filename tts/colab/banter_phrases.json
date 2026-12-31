@@ -1,0 +1,772 @@
+[
+  {
+    "id": "aa47c7f457e5bf25",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Je pátek večer a vyrážíte na tah. Kde vás zaručeně najdeme kolem půlnoci?",
+    "file": "aa47c7f457e5bf25.mp3"
+  },
+  {
+    "id": "f460da4b50da1b93",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Ráno po divokém večírku třeští hlava. Jaký vyprošťovák vás postaví na nohy?",
+    "file": "f460da4b50da1b93.mp3"
+  },
+  {
+    "id": "78cbe27ac0fd800f",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Kdybyste měli pustit jednu písničku na rozjetí mrtvé oslavy, co tam šoupnete?",
+    "file": "78cbe27ac0fd800f.mp3"
+  },
+  {
+    "id": "389eccd6985f6c0a",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Blíží se Vánoce a vy vybíráte dárek pro nejbližší. Čím to zaručeně rozseknete?",
+    "file": "389eccd6985f6c0a.mp3"
+  },
+  {
+    "id": "869e0c660af91db0",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Chcete na rande udělat dojem, ale romantika trochu vázne. Co vytáhnete z rukávu?",
+    "file": "869e0c660af91db0.mp3"
+  },
+  {
+    "id": "cf8d8f3625f03eb8",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Přišel nečekaný přeplatek a na účtu svítí pěkná suma. Kam ty peníze hned poletí?",
+    "file": "cf8d8f3625f03eb8.mp3"
+  },
+  {
+    "id": "8072ca587c5bfa10",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Máte týden dovolené a můžete jet kamkoliv na mapě. Kam ukáže váš prst?",
+    "file": "8072ca587c5bfa10.mp3"
+  },
+  {
+    "id": "80f8eaf2109f6149",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "V sobotu dopoledne je potřeba dát do kupy celý byt. Jakou roli si zaberete?",
+    "file": "80f8eaf2109f6149.mp3"
+  },
+  {
+    "id": "3bd2c28d244b260d",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "V lednici zbývá pár surovin a vy musíte uvařit večeři. Co z toho vykouzlíte?",
+    "file": "3bd2c28d244b260d.mp3"
+  },
+  {
+    "id": "74b3fd1df39cdc0d",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Zítra vás čeká těžká zkouška a ještě jste neotevřeli sešit. Jaká je vaše taktika?",
+    "file": "74b3fd1df39cdc0d.mp3"
+  },
+  {
+    "id": "04e6f7c51797bca2",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Co je podle vás úplně největší pohroma, která může člověka potkat na prvním rande?",
+    "file": "04e6f7c51797bca2.mp3"
+  },
+  {
+    "id": "53b71836299d1db1",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Čeká vás velké rodinné setkání, kde se všichni hádají. Jak to v klidu přežijete?",
+    "file": "53b71836299d1db1.mp3"
+  },
+  {
+    "id": "7a4441471f4152e7",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Šéf chce po vás přesčas v pátek odpoledne. Jaká bude vaše okamžitá reakce?",
+    "file": "7a4441471f4152e7.mp3"
+  },
+  {
+    "id": "b764ccc2e03e5d04",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Kdybyste se měli přihlásit do televizní talentové soutěže, čím porotu ohromíte?",
+    "file": "b764ccc2e03e5d04.mp3"
+  },
+  {
+    "id": "dce2911c43e4b9a3",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "V hospodě si k vašemu stolu přisedne otravný mudrlant. Jak ho elegantně vyprovodíte?",
+    "file": "dce2911c43e4b9a3.mp3"
+  },
+  {
+    "id": "c6601b37612a269a",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "V cizině dostanete jídelní lístek, kterému vůbec nerozumíte. Podle čeho si objednáte?",
+    "file": "c6601b37612a269a.mp3"
+  },
+  {
+    "id": "fc8d60e4b0fcc641",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Rozbila se pračka zrovna v týdnu před výplatou. Jak to celé vyřešíte?",
+    "file": "fc8d60e4b0fcc641.mp3"
+  },
+  {
+    "id": "10015d5093d8605f",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Oslavujete kulaté narozeniny a všichni čekají velkou řeč. Jaký přípitek pronesete?",
+    "file": "10015d5093d8605f.mp3"
+  },
+  {
+    "id": "bfffc4ddc757d054",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Musíte prezentovat před plnou místností, ale vypadl projektor. Co uděláte?",
+    "file": "bfffc4ddc757d054.mp3"
+  },
+  {
+    "id": "c96ab1132f851a98",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Partner chce na víkend někam vypadnout a nechává výběr na vás. Kam pojedete?",
+    "file": "c96ab1132f851a98.mp3"
+  },
+  {
+    "id": "9db144ef57a1ce5b",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Našli jste na půdě starou krabici plnou zaprášených věcí. Co s tím pokladem provedete?",
+    "file": "9db144ef57a1ce5b.mp3"
+  },
+  {
+    "id": "12a689d0d466b8be",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Soused nad vámi v neděli ráno vrtá do zdi. Jak mu dáte najevo svůj názor?",
+    "file": "12a689d0d466b8be.mp3"
+  },
+  {
+    "id": "900ef16e8a6970f0",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Když si vzpomenete na svoje dospívání, na co jste se tenkrát těšili úplně nejvíc?",
+    "file": "900ef16e8a6970f0.mp3"
+  },
+  {
+    "id": "f3b962d90b4f5ad1",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Chystáte pohoštění na velkou domácí oslavu. Co nesmí na stole za žádnou cenu chybět?",
+    "file": "f3b962d90b4f5ad1.mp3"
+  },
+  {
+    "id": "9fc26c631903d88c",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Kdybyste měli dát lidem jednu životní radu do nepohody, jaká by zněla?",
+    "file": "9fc26c631903d88c.mp3"
+  },
+  {
+    "id": "9a955f0d2ec7c55a",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Stojíte dvě hodiny v koloně na D1. Co v autě vytáhnete jako první?",
+    "file": "9a955f0d2ec7c55a.mp3"
+  },
+  {
+    "id": "e1d13bd0cc2abe92",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Štědrý večer! Jaký dárek pod stromečkem zaručeně zkazí náladu?",
+    "file": "e1d13bd0cc2abe92.mp3"
+  },
+  {
+    "id": "226d5f2ad8c80bce",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Neděle ráno a hlava třeští po tahu. Co je jediný pravý vyprošťovák?",
+    "file": "226d5f2ad8c80bce.mp3"
+  },
+  {
+    "id": "e03dbcbd11c5b1b0",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Šéf vás vytočil doběla. Jak stylově podáte výpověď?",
+    "file": "e03dbcbd11c5b1b0.mp3"
+  },
+  {
+    "id": "a4326135aa28ed27",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Od pondělí držíte přísnou dietu. Jak dlouho vám to reálně vydrží?",
+    "file": "a4326135aa28ed27.mp3"
+  },
+  {
+    "id": "6b7a29fe10f8f0e8",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Soused nad vámi v neděli v sedm ráno vrtá poličku. Jak zasáhnete?",
+    "file": "6b7a29fe10f8f0e8.mp3"
+  },
+  {
+    "id": "35cb72b21becdd3d",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Zvoní zvonek a za dveřmi stojí neohlášená tchyně s kufrem. Co děláte?",
+    "file": "35cb72b21becdd3d.mp3"
+  },
+  {
+    "id": "cbb630049fb1d10c",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Kámoši vás strčili na pódium ke karaoke. Co tam vypálíte za bombu?",
+    "file": "cbb630049fb1d10c.mp3"
+  },
+  {
+    "id": "46e367db6d13f963",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Blíží se termín daňového přiznání. V jakém stavu jsou vaše účtenky?",
+    "file": "46e367db6d13f963.mp3"
+  },
+  {
+    "id": "77ee4686bd67ee67",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Zítra máte těžkou zkoušku a neotevřeli jste skripta. Jaký je plán?",
+    "file": "77ee4686bd67ee67.mp3"
+  },
+  {
+    "id": "1f83aac223dd971d",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Jdete na první rande a chcete udělat dojem. Kam svůj objev vezmete?",
+    "file": "1f83aac223dd971d.mp3"
+  },
+  {
+    "id": "9267ab5d5e5d8706",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Jedete v létě do Chorvatska. Bez čeho z Česka prostě neodjedete?",
+    "file": "9267ab5d5e5d8706.mp3"
+  },
+  {
+    "id": "7502311cc7ec2268",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Sobota dopoledne a čeká vás velký úklid bytu. Jakou taktiku zvolíte?",
+    "file": "7502311cc7ec2268.mp3"
+  },
+  {
+    "id": "f995390d3729b809",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Česká svatba po půlnoci je v plném proudu. Kde vás hosté najdou?",
+    "file": "f995390d3729b809.mp3"
+  },
+  {
+    "id": "c054fbc22c3a0a59",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "V supermarketu mají máslo v akci za půlku. Jak vypadá váš košík?",
+    "file": "c054fbc22c3a0a59.mp3"
+  },
+  {
+    "id": "4c71b4c79c27d2c2",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Výčepní hlásí poslední rundu před zavíračkou. Jak reagujete?",
+    "file": "4c71b4c79c27d2c2.mp3"
+  },
+  {
+    "id": "45f939830ea03d4c",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Večer doma zničehonic vypadne Wi-Fi. Co nastane během pěti minut?",
+    "file": "45f939830ea03d4c.mp3"
+  },
+  {
+    "id": "f35b9bca7be21830",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Pondělí ráno šest nula nula, budík řve jak siréna. Co je váš první pohyb?",
+    "file": "f35b9bca7be21830.mp3"
+  },
+  {
+    "id": "57aa9d710d85c464",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Vracíte se ve dvě ráno z večírku a máte vlčí hlad. Co skončí na talíři?",
+    "file": "57aa9d710d85c464.mp3"
+  },
+  {
+    "id": "907cc70f40f61c05",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Máte před sebou nečekaný prodloužený víkend. Kam vyrazíte?",
+    "file": "907cc70f40f61c05.mp3"
+  },
+  {
+    "id": "58e89d75474d8c6e",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Jedete pět hodin autem k babičce. Co musí hrát z reproduktorů?",
+    "file": "58e89d75474d8c6e.mp3"
+  },
+  {
+    "id": "def3b5c12c73787f",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Nedělní oběd u babičky a na stole je svíčková s osmi. Jak si vedete?",
+    "file": "def3b5c12c73787f.mp3"
+  },
+  {
+    "id": "1d0cf54647456d7c",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Firemní vánoční večírek je v plném proudu. Jakou pověst si odnesete?",
+    "file": "1d0cf54647456d7c.mp3"
+  },
+  {
+    "id": "cb5a8ad4a78c0cee",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Třídní sraz po deseti letech. Čím se nejraději pochlubíte spolužákům?",
+    "file": "cb5a8ad4a78c0cee.mp3"
+  },
+  {
+    "id": "e967494411214960",
+    "category": "banter_prompt",
+    "priority": "banter",
+    "text": "Vyhráli jste v loterii rovný milion! Za co utratíte první peníze?",
+    "file": "e967494411214960.mp3"
+  },
+  {
+    "id": "357d8e4906965053",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Ozzák by vám za tuhle odpověď hned nabídl funkci kulturního pracovníka v oboru pivovarnictví. A jako bonus teplé lidské slovo, což je u něj teda ohřátý párek.",
+    "file": "357d8e4906965053.mp3"
+  },
+  {
+    "id": "bfb3e183a7b1f569",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Tohle by podepsal i můj brácha. Tvrdí, že dobrá desítka vyřeší víc problémů než celá vláda, a ještě u toho nikdo nemluví o daních.",
+    "file": "bfb3e183a7b1f569.mp3"
+  },
+  {
+    "id": "594a4a55e0b73ab1",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Ozzákova klasická medicína. Podle něj totiž půllitr Ferneta vyléčí úplně každou nemoc, a když ne, tak si aspoň nevzpomenete, co vás původně bolelo.",
+    "file": "594a4a55e0b73ab1.mp3"
+  },
+  {
+    "id": "576b9ba29fa323b4",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Přesně tohle ordinoval Ozzák, když jsem měl rýmičku. Říkal, že bacily se musí utopit v bylinkách, ideálně v těch, co mají čtyřicet procent.",
+    "file": "576b9ba29fa323b4.mp3"
+  },
+  {
+    "id": "b9aa68e85127e82b",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Ozzák vždycky říká, že pořádná muzika má být jako bouchačka, musí to mít ránu. A kdybyste mu na to pustili Chinaski, zařve jen jedno slovo: nasrat!",
+    "file": "b9aa68e85127e82b.mp3"
+  },
+  {
+    "id": "3547822a23674d8f",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Tak na tohle by brácha vytáhl elektrickou kytaru a rozmlátil půlku našeho krámu. Pro něj totiž hudba končí tam, kde začíná zpívat nějaký kluk v čistém svetru.",
+    "file": "3547822a23674d8f.mp3"
+  },
+  {
+    "id": "5f0659ec4e24e754",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Odvážná volba! Připomíná mi to dobu, kdy Ozzák schovával motorovou pilu pod vanou, protože prý nikdy nevíte, kdy vás při koupání přepadne les.",
+    "file": "5f0659ec4e24e754.mp3"
+  },
+  {
+    "id": "067dbaf4a3ebb202",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Takhle prakticky přemýšlí jen můj brácha. Kutilství v jeho podání znamená vzít pilu, udělat z obýváku třísky a pak se divit, proč Ivuška křičí.",
+    "file": "067dbaf4a3ebb202.mp3"
+  },
+  {
+    "id": "3bed42e4a6aaea35",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "To mi připomíná Ozzákovu zoologii. Jednou nám s naprosto vážnou tváří vysvětloval, že losos je vlastně kráva s parohama, akorát žije ve vodě.",
+    "file": "3bed42e4a6aaea35.mp3"
+  },
+  {
+    "id": "85f240a07d9cbb2a",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Zajímavý pohled na svět! Zní to skoro jako když Ozzák v obchodě sháněl čerstvého lososa a ptal se řezníka, z jaké části paroží je nejlepší řízek.",
+    "file": "85f240a07d9cbb2a.mp3"
+  },
+  {
+    "id": "ffa177c4d9d44350",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Geniální tah! Skoro jako když Ozzák jedl písmenkovou polívku a spal s glóbusem pod polštářem, aby do rána nasál všechny znalosti světa.",
+    "file": "ffa177c4d9d44350.mp3"
+  },
+  {
+    "id": "ad87c62499ede866",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Vidím, že tady někdo studoval na stejné univerzitě jako můj brácha. Glóbus pod hlavou, lžíce plná abecedy a pak rovnou rozdávat rozumy u piva.",
+    "file": "ad87c62499ede866.mp3"
+  },
+  {
+    "id": "0a6bc9f5aba78a67",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Pozor, ať to neslyší Ozzák! Jakmile v jedné větě padnou zdrobněliny a měkká slova, naskáčou mu osypky a musí to okamžitě přebít syrovým rockem.",
+    "file": "0a6bc9f5aba78a67.mp3"
+  },
+  {
+    "id": "88b9b910f3b1bc09",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Kdyby teď vedle mě stál Ozzák, tak by si zacpal uši. Žádné kafíčko, žádné pivíčko, u nás doma se smí mluvit jen tvrdě a nahlas.",
+    "file": "88b9b910f3b1bc09.mp3"
+  },
+  {
+    "id": "a5919ea0af5a78fd",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Ozzákova zlatá filosofie: voda patří leda pod most, a když už si někam berete džbán, tak jedině pro točené k Simoně.",
+    "file": "a5919ea0af5a78fd.mp3"
+  },
+  {
+    "id": "4d425e931885b76d",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Přesně! Brácha jednou zkoušel pít čistou vodu, ale prý mu z toho rezavěl žaludek, tak se rychle vrátil k poctivému džbánu s pěnou.",
+    "file": "4d425e931885b76d.mp3"
+  },
+  {
+    "id": "89244a975bf13746",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Tohle oceňuju, i já jako bývalá popová hvězda vím, že skromnost je jen pro lidi, kteří nikdy nevyprodali kulturák s Beruškama. I když to bylo v osmdesátkách.",
+    "file": "89244a975bf13746.mp3"
+  },
+  {
+    "id": "3344e18643ab24de",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Skvělý vkus! Přesně takhle jsem přemýšlel, když mi fanynky házely na pódium plyšáky. Dneska už teda házejí spíš letáky ze supermarketu, ale sláva je věčná.",
+    "file": "3344e18643ab24de.mp3"
+  },
+  {
+    "id": "92ec7981752b7b71",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "S tímhle mám bohaté zkušenosti! Jako ostřílená domácí pradlena znám všechny fáze: máchání, věšení i profesionální motání šňůry, aby mě Ivuška neseřvala.",
+    "file": "92ec7981752b7b71.mp3"
+  },
+  {
+    "id": "01d18a03823d97ef",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Konečně někdo, kdo chápe dřinu v domácnosti. Lidi si pamatují moje hity, ale nikdo neocení, jak dokonale umím vyždímat záclony a srovnat kolíčky podle barev.",
+    "file": "01d18a03823d97ef.mp3"
+  },
+  {
+    "id": "d68fe0784591d404",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Přesně podle mého gusta! Však mě znáte, Bourák Tom, chlap, co se v lese klidně popere i s medvědy, a to i kdyby měli peří.",
+    "file": "d68fe0784591d404.mp3"
+  },
+  {
+    "id": "7814a73a4b8bb6ca",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Takhle se mi to líbí! Když jsem si tenkrát hrál na Bouráka Toma, nikdo mi nevěřil, ale srdce lva poznáte právě v takovýchhle rozhodnutích.",
+    "file": "7814a73a4b8bb6ca.mp3"
+  },
+  {
+    "id": "1e604a9e36493205",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Jen opatrně! V životě existuje jedno svaté pravidlo, které mě naučil už šoubyznys: berte cokoliv, ale Bruntál opravdu nebrat!",
+    "file": "1e604a9e36493205.mp3"
+  },
+  {
+    "id": "7057ad030d2f8e9d",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Fajn, odvaha se cení, ale kdyby mě někdo poslal na šňůru do Bruntálu, radši si doma třicetkrát vydrbu vanu drátěnkou.",
+    "file": "7057ad030d2f8e9d.mp3"
+  },
+  {
+    "id": "ee655fab6772786b",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "To znám až moc dobře. U nás v krámě U Dvou Akordů se cédečka taky moc neprodávají, občas se bojím, že po mně zbude jen malá hydra, hřib satan a prázdná kasa.",
+    "file": "ee655fab6772786b.mp3"
+  },
+  {
+    "id": "74b17bdc3de673b9",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Držím palce, ať vám to vyjde líp než moje výprodeje cédéček. Už jsem je nabízel i zadarmo k igelitce, a lidi si radši vzali jen tu igelitku.",
+    "file": "74b17bdc3de673b9.mp3"
+  },
+  {
+    "id": "8d423842d548d86f",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "To zní jako moje dcera Ivuška. Zatímco já s Ozzákem lítáme v oblacích, ona jediná si pamatuje šestimístný kód na sedmizrnný rohlík a hlídá, aby nám nevypnuli proud.",
+    "file": "8d423842d548d86f.mp3"
+  },
+  {
+    "id": "6b263dfedb46c086",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Hlas rozumu! Přesně takhle mě Iva vrací do reality, když si plánuju velký hudební návrat a ona mi připomene, že doma zase došel toaletní papír.",
+    "file": "6b263dfedb46c086.mp3"
+  },
+  {
+    "id": "176db1519d624d10",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Doufám, že to nebalíte do papíru jako ponožky! Ivuška totiž měkké dárky bytostně nesnáší, a naposledy kvůli takovému překvapení vzpomínala na Vánoce i městská policie.",
+    "file": "176db1519d624d10.mp3"
+  },
+  {
+    "id": "88705000f596aa00",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Opatrně s tím! Dát mojí dceři měkký dárek je asi stejně bezpečné jako zamknout Ozzáka v čajovně bez klíčů.",
+    "file": "88705000f596aa00.mp3"
+  },
+  {
+    "id": "8d92f27b445ac0cf",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Jejda, to mě píchlo u peněženky! Přesně takhle Ivuška jednou koupila šaty za celý náš přeplatek za plyn a já pak celou zimu seděl v kuchyni v zimní bundě.",
+    "file": "8d92f27b445ac0cf.mp3"
+  },
+  {
+    "id": "ee3e265aeabd1356",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Styl za každou cenu! Moje dcera tomu říká nezbytná investice do sebevědomí, já tomu říkám finanční katastrofa na úrovni našeho vyúčtování za plyn.",
+    "file": "ee3e265aeabd1356.mp3"
+  },
+  {
+    "id": "98e21f5f32492e42",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "No, to má takovou lehkou příchuť Lexovy logiky. Ten kluk pořád čeká, že se stane novou Ewou Farnou, a když má něco vyslovit, zní to spíš jako pfeed-nhim.",
+    "file": "98e21f5f32492e42.mp3"
+  },
+  {
+    "id": "8096eb55ad201bb8",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Lexa by teď nadšeně tleskal a zeptal se, jestli se to dá namazat na chleba. Ten hoch má srdce ze zlata, jen mu občas v hlavě vypadne jistič.",
+    "file": "8096eb55ad201bb8.mp3"
+  },
+  {
+    "id": "57d81ccec2879394",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Smělý plán! Lexa by si na to hned vzal atlas a začal hledat na mapě Esperantsko, protože prý slyšel, že se tam bezvadně domluví.",
+    "file": "57d81ccec2879394.mp3"
+  },
+  {
+    "id": "b62b5247ccbfae5b",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Jen si před odjezdem zkontrolujte mapu, ať nedopadnete jako Lexa. Ten dodnes věří, že Esperantsko sousedí hned vedle Chorvatska.",
+    "file": "b62b5247ccbfae5b.mp3"
+  },
+  {
+    "id": "029e6f3d8fe986dc",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Pozor na tichou vodu! Saša taky vypadá jako neškodná myška, co o Vánocích zdobí fíkus, ale uvnitř je to tichý žralok, který vás bez mrknutí oka rozcupuje.",
+    "file": "029e6f3d8fe986dc.mp3"
+  },
+  {
+    "id": "a6634b374110f74e",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Přesně styl naší Saši. Nikdo o ní půl hodiny neví, stojí potichu v rohu, a pak jedinou větou zařízne všechny kolem sebe.",
+    "file": "a6634b374110f74e.mp3"
+  },
+  {
+    "id": "68816878377b808b",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Tady je cítit velké očekávání! Přesně takhle Saša s Lexou zakládali Adventisty osmnáctých narozenin a pořád nadšeně křičeli: už jenom dva roky!",
+    "file": "68816878377b808b.mp3"
+  },
+  {
+    "id": "97d022fef309e7b4",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Ta nedočkavost mi připomíná Sašu, když odpočítávala dny do plnoletosti. Člověk by řekl, že hned jak jí bude osmnáct, koupí si letadlo a odletí od Simony.",
+    "file": "97d022fef309e7b4.mp3"
+  },
+  {
+    "id": "b24eb2dc57e8e720",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Tohle by Simona okamžitě schválila! Žádné fňukání, žádná romantika, život je podle ní drsný a kdo chce pohlazení, ať si koupí křečka.",
+    "file": "b24eb2dc57e8e720.mp3"
+  },
+  {
+    "id": "f168836006ba0455",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Tvrdý přístup jako ze školy naší Simony. Když jí někdo v hospodě moc mudruje, stačí jeden její pohled a z chlapů jsou rázem vzorní skauti.",
+    "file": "f168836006ba0455.mp3"
+  },
+  {
+    "id": "b1f4bbcdfefcee7e",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Hned jsem si vzpomněl na Simonin legendární pajzl U Jezevce. Platí tam jediná hygienická zásada: když si někdo kýchne, musíte včas posunout půllitr.",
+    "file": "b1f4bbcdfefcee7e.mp3"
+  },
+  {
+    "id": "62edfd35582604ca",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Přesně jako U Jezevce! Simona sama přiznává, že je to hnusnej pajzl, ale má svoje kouzlo, hlavně když vám na stole přistane utopenec, co pamatuje minulé století.",
+    "file": "62edfd35582604ca.mp3"
+  },
+  {
+    "id": "392349a6e2ea77b2",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Uf, to zavání průšvihem! Simona vždycky říká, že v životě jsou jen tři skutečné tragédie: zaseklej zip, předčasná ejakulace a smrt.",
+    "file": "392349a6e2ea77b2.mp3"
+  },
+  {
+    "id": "78f9c53d4f224a18",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Tak hlavně ať se nic nezasekne! Podle Simony totiž stačí jeden blbě zaseklej zip v nepravou chvíli a celá romantika je nadobro v háji.",
+    "file": "78f9c53d4f224a18.mp3"
+  },
+  {
+    "id": "38c468fcbc925aed",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Moje prodavačka Marcelka by z vás měla radost. Ta drží diety už celý život, a pokaždé když se nikdo nedívá, zajídá ten stres krabicí větrníků.",
+    "file": "38c468fcbc925aed.mp3"
+  },
+  {
+    "id": "afa4a22cc3975148",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Zní to jako pondělní předsevzetí naší Marcelky. Do oběda chroupe jeden list salátu a večer z ledničky zmizí celá štangle uheráku.",
+    "file": "afa4a22cc3975148.mp3"
+  },
+  {
+    "id": "d3f6694cdc2b927a",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Marcelka by se hned rozplývala! Ta když si pustí do uší svého milovaného Mirečka, úplně vypne realitu a neřeší ani to, že nám v krámě zrovna nikdo nekupuje.",
+    "file": "d3f6694cdc2b927a.mp3"
+  },
+  {
+    "id": "6ebdbc1af5e4d841",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Vidím, že tady někdo umí ocenit romantiku. Marcelka by k tomu ještě přidala Mirečka ve sluchátkách a zasněný pohled z okna na popelnice.",
+    "file": "6ebdbc1af5e4d841.mp3"
+  },
+  {
+    "id": "f48ca28dc2989bd3",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "To je byznys přesně ve stylu Marcelčina manžela Zorana! Kreativní účetnictví Alexis dva tisíce osm, ocelárna v Trogiru a k tomu nenápadné pole máku v Afghánistánu.",
+    "file": "f48ca28dc2989bd3.mp3"
+  },
+  {
+    "id": "39ea88bd0c1e92ea",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Zoran by vás okamžitě nabral jako společníka. Stačí neklást moc otázek kolem faktur, usmívat se na celníky a zisky prý porostou samy.",
+    "file": "39ea88bd0c1e92ea.mp3"
+  },
+  {
+    "id": "d848f2b6f4d2e1af",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Stručné a k věci, přesně jako Zoranovy milostné dopisy! Jednou Marcelce napsal celé vyznání lásky v jediné větě: draga Marcela, nakrm rybu, Zoran.",
+    "file": "d848f2b6f4d2e1af.mp3"
+  },
+  {
+    "id": "e06d1428f81ff565",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Krátké, jasné, balkánská romantika! Kdyby Zoran psal pozvánky na večeři, stálo by tam jen nakrm rybu a zhasni v chodbě.",
+    "file": "e06d1428f81ff565.mp3"
+  },
+  {
+    "id": "9d4d7de10521f882",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Bravo! Marek Vašut jako prezident všech chlapáků by si vás hned pozval na svoje instruktážní dévédéčko, jak být pravý malý Bejk.",
+    "file": "9d4d7de10521f882.mp3"
+  },
+  {
+    "id": "b39ce49e4853d46f",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Tohle má sílu! Přesně takové chlapácké sebevědomí jsem se snažil okoukat od Marka Vašuta, akorát u mě to vždycky skončilo nataženými zády.",
+    "file": "b39ce49e4853d46f.mp3"
+  },
+  {
+    "id": "792af50a53bc1483",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Skvělá taktika! Marek Vašut přece vždycky radil: když nezaberou melouny, výlet do Liberce to spolehlivě jistí!",
+    "file": "792af50a53bc1483.mp3"
+  },
+  {
+    "id": "93aa293aa20e9981",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Jestli tohle nezabere, tak už zbývá jen stará dobrá rada od Marka Vašuta: přibalit melouny a vyrazit na romantický výlet do Liberce.",
+    "file": "93aa293aa20e9981.mp3"
+  },
+  {
+    "id": "683a3342ba8017aa",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Tolik prožitku! To je čistá Stanislavského metoda jako od Evy a Daniela, když se s uplakaným pohledem vžívali do umírající želvy u posledních lístků salátu.",
+    "file": "683a3342ba8017aa.mp3"
+  },
+  {
+    "id": "24b7f0fb1ae601c9",
+    "category": "banter_reaction",
+    "priority": "banter",
+    "text": "Klobouk dolů za takové drama! Eva by vás hned obsadila do avantgardního představení, kde půl hodiny jen zíráte na zvadlý salát a trpíte za celé lidstvo.",
+    "file": "24b7f0fb1ae601c9.mp3"
+  }
+]

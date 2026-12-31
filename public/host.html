@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Co na to Češi — Host</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body class="host-page">
+  <canvas id="confettiCanvas"></canvas>
+
+  <!-- TOMI PACI FULL-SCREEN MODAL -->
+  <div id="matonohaModal" class="matonoha-modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Hláška Tomiho Paciho">
+    <div id="matonohaModalStack" class="matonoha-modal-stack">
+      <div id="matonohaAnswerContext" class="matonoha-answer-context hidden"></div>
+      <div id="matonohaModalBox" class="matonoha-modal-box">
+        <div class="matonoha-modal-top">
+          <div class="matonoha-avatar matonoha-modal-avatar">🎙️</div>
+          <div style="text-align:left;">
+            <div class="matonoha-modal-title">★ TOMI PACI ★</div>
+            <span class="speaking-bars" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+          </div>
+        </div>
+        <div id="matonohaModalText" class="matonoha-modal-text"></div>
+        <div class="matonoha-modal-hint">[Mezerník / klikni kamkoliv pro zavření]</div>
+      </div>
+      <div id="matonohaGeminiBox" class="matonoha-gemini-box hidden">
+        <div class="matonoha-gemini-head">🧠 GEMINI ROZHODČÍ — PROČ NEUZNÁNO</div>
+        <div id="matonohaGeminiText" class="matonoha-gemini-text"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RULES MODAL -->
+  <div id="rulesModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Pravidla hry">
+    <div class="modal-box">
+      <div class="card-title" style="font-size: 1.15rem; color: var(--gold);">
+        <span>▸</span>
+        <span>JAK SE HRAJE — CO NA TO ČEŠI</span>
+      </div>
+      <div class="rules-grid">
+        <div class="rule-card">
+          <h4>[1] PŘIPOJENÍ &amp; ODPOVĚDI</h4>
+          Hráči naskenují QR kód na stejné Wi-Fi. Každá otázka má odpovědi seřazené podle % z průzkumu (součet = <strong>100 bodů</strong>, vyvážené max. 55 b.).
+        </div>
+        <div class="rule-card">
+          <h4>[2] ⚡ SRÁŽKA (MÍRNÉ DĚLENÍ)</h4>
+          Při stejné odpovědi ve stejném pokusu dostane každý <strong>75 %</strong> (2 hráči), <strong>60 %</strong> (3 hráči) nebo <strong>50 %</strong> (4+ hráčů)!
+        </div>
+        <div class="rule-card">
+          <h4>[3] MAX. 3 POKUSY NA OTÁZKU</h4>
+          U každé otázky se hádá <strong>maximálně 3×</strong> (žádné křížky!). Po otázce následuje průběžné pořadí a na konci graf vývoje bodů.
+        </div>
+        <div class="rule-card">
+          <h4>[4] POWER-UPY &amp; 🔥 SÉRIE</h4>
+          Každý má <strong>1× za hru</strong>: <strong>🃏 Žolík ×2</strong> (dvojnásobné body), <strong>💡 Nápověda</strong> (ukáže část odpovědi pod 20 b.) a <strong>🛡️ Štít</strong> (chrání 100 % bodů při srážce nebo sérii při chybě). Za <strong>3 trefy v řadě</strong> bonus <strong>+5 b.</strong>!
+        </div>
+        <div class="rule-card">
+          <h4>[5] 🎯 REŽIM KRÁDEŽ (OFICIÁLNÍ PRAVIDLA)</h4>
+          2 týmy (<strong>Modří vs Červení</strong>), 5 kol. Na začátku kola <strong>rozstřel na bzučák</strong> mezi kapitány. Vítěz rozstřelu volí <strong>HRÁT</strong> nebo <strong>PŘENECHAT</strong>. Po <strong>3 křížcích (❌❌❌)</strong> má soupeř <strong>1 pokus na krádež</strong> celého banku!
+        </div>
+      </div>
+      <div style="font-size: 0.86rem; color: var(--muted); margin-bottom: 14px;">
+        ▸ Vyhodnocení se přehrává postupně <strong>od nejmenších odpovědí po tu nejčastější</strong>.<br />
+        ▸ Všichni hráči mají na telefonu tlačítko <strong>▶ Pokračovat</strong> — jakmile ho stiskne <strong>víc než 51 %</strong>, hra jede dál.<br />
+        ▸ V týmech se při rozdílných návrzích losuje <strong>váženě podle hlasů</strong> (např. 3:2:1) a o power-upech tým hlasuje <strong>Ano / Ne</strong>.
+      </div>
+      <div class="kbd-legend" style="margin: 0 0 14px;">
+        Zkratky: <kbd>Mezerník</kbd> Další • <kbd>F</kbd> Fullscreen • <kbd>P</kbd> Pauza • <kbd>R</kbd> Odhalit zbytek • <kbd>V</kbd> Hlas • <kbd>M</kbd> Zvuk • <kbd>?</kbd> Pravidla
+      </div>
+      <button id="closeRulesBtn" class="btn btn-gold btn-lg btn-block" type="button">★ ROZUMÍM, JDEME HRÁT!</button>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-badge">HOST</span>
+      <span>CO NA TO ČEŠI</span>
+    </div>
+    <div class="topbar-actions">
+      <span id="topUrlBadge" class="url-chip">Načítám adresu…</span>
+      <button id="fullscreenBtn" class="btn btn-sm" type="button" data-tooltip="Přepnout na celou obrazovku (klávesa F)">⛶ Fullscreen</button>
+      <button id="rulesBtn" class="btn btn-sm" type="button" data-tooltip="Zobrazí přehled pravidel hry (klávesa ?)">📖 Pravidla</button>
+      <button id="pauseBtn" class="btn btn-sm hidden" type="button" data-tooltip="Pozastaví nebo spustí odpočet času (klávesa P)">⏸ Pauza</button>
+      <button id="ttsBtn" class="btn btn-sm" type="button" data-tooltip="Zapne nebo vypne hlas moderátora Tomiho Paciho (klávesa V)">🎙️ Tomi Paci</button>
+      <button id="muteBtn" class="btn btn-sm" type="button" data-tooltip="Zapne nebo vypne zvuky (klávesa M)">🔊 Zvuk</button>
+      <button id="resetLobbyBtn" class="btn btn-sm btn-danger hidden" type="button" data-tooltip="Ukončí hru a vrátí všechny do lobby">↺ Lobby</button>
+    </div>
+  </header>
+
+  <main class="host-main">
+    <!-- ==================== LOBBY ==================== -->
+    <section id="lobbyView">
+      <div class="lobby-mode-bar" role="group" aria-label="Režim hry">
+        <button id="modeSoloBtn" type="button" class="mode-card-btn active" data-tooltip="Každý hráč odpovídá a boduje sám za sebe">
+          <span class="mode-card-icon" aria-hidden="true">👤</span>
+          <span class="mode-card-body">
+            <span class="mode-card-title">JEDNOTLIVCI</span>
+            <span class="mode-card-desc">Každý hráč odpovídá a boduje sám za sebe</span>
+          </span>
+          <span class="mode-card-check" aria-hidden="true">✓</span>
+        </button>
+        <button id="modeTeamsBtn" type="button" class="mode-card-btn" data-tooltip="Členové týmu navrhují odpovědi; při neshodě hlasují">
+          <span class="mode-card-icon" aria-hidden="true">👥</span>
+          <span class="mode-card-body">
+            <span class="mode-card-title">TÝMY</span>
+            <span class="mode-card-desc">Týmové návrhy &amp; hlasování při neshodě</span>
+          </span>
+          <span class="mode-card-check" aria-hidden="true">✓</span>
+        </button>
+        <button id="modeStealBtn" type="button" class="mode-card-btn" data-tooltip="Oficiální hra 2 týmů: rozstřel na bzučák, 3 křížky a krádež bodů!">
+          <span class="mode-card-icon" aria-hidden="true">🎯</span>
+          <span class="mode-card-body">
+            <span class="mode-card-title">KRÁDEŽ (TV REŽIM)</span>
+            <span class="mode-card-desc">2 týmy • rozstřel na bzučák • 3 křížky a krádež</span>
+          </span>
+          <span class="mode-card-check" aria-hidden="true">✓</span>
+        </button>
+      </div>
+
+      <div class="lobby-grid">
+        <aside class="card qr-box">
+          <div class="card-title" style="margin-bottom: 2px;">▸ PŘIPOJENÍ HRÁČŮ</div>
+          <div class="qr-frame">
+            <img id="qrImage" alt="QR kód pro připojení" src="" />
+          </div>
+          <div id="joinUrlText" class="join-url">http://…</div>
+          <div style="font-size: 0.84rem; color: var(--muted);">
+            Naskenuj QR na stejné Wi-Fi, zadej přezdívku a tipuj — pozor na srážky!
+          </div>
+          <select id="ipSelect" class="ip-select hidden" aria-label="Výběr síťové adresy"></select>
+        </aside>
+
+        <div class="lobby-right">
+          <section class="card lobby-settings-card">
+            <div class="card-title">▸ NASTAVENÍ HRY</div>
+
+            <div class="preset-bar">
+              <div class="setting-label" style="margin-bottom: 6px;">
+                <span>⚡ Rychlé předvolby</span>
+                <span id="presetActiveLabel" class="setting-val" style="font-size: 0.78rem; color: var(--muted);">Klasika</span>
+              </div>
+              <div id="presetGroup" class="preset-grid" role="group" aria-label="Rychlé předvolby nastavení">
+                <button type="button" class="preset-btn" data-preset="quick" data-tooltip="6 kol, 25 s, 2 pokusy, bonusy zapnuty, finále 2×">⚡ Rychlá párty</button>
+                <button type="button" class="preset-btn active" data-preset="classic" data-tooltip="10 kol, 30 s, 3 pokusy, bonusy zapnuty, vyvážený standard">🏆 Klasika</button>
+                <button type="button" class="preset-btn" data-preset="family" data-tooltip="Rodinný režim bez 18+, 8 kol, 35 s, obě nápovědy detailu, finále 2×">👨‍👩‍👧‍👦 Rodina</button>
+                <button type="button" class="preset-btn" data-preset="tvshow" data-tooltip="12 kol, 30 s, závěr 2×/3×, Tomi Paci pořád, otázky s hláškami, max 1 bonus">📺 TV Show</button>
+                <button type="button" class="preset-btn" data-preset="hardcore" data-tooltip="10 kol, 20 s, 2 pokusy, bez bonusů, bez nápovědy detailu, závěr 2×/3×">💀 Hardcore</button>
+              </div>
+            </div>
+
+            <div class="settings-accordions">
+              <details id="accBasic" class="settings-accordion">
+                <summary class="settings-accordion-summary">
+                  <span class="accordion-title"><span class="accordion-chevron" aria-hidden="true">▸</span> ⚙️ Základní hra &amp; čas</span>
+                  <span id="accBasicSummary" class="accordion-summary-val">10 kol • 30 s • 3 pokusy</span>
+                </summary>
+                <div class="settings-accordion-body">
+                  <div class="settings-grid">
+                    <div class="setting-group" id="teamCountGroup">
+                      <div class="setting-label">
+                        <span>Počet týmů</span>
+                        <span id="teamCountVal" class="setting-val">2</span>
+                      </div>
+                      <input id="teamCountRange" type="range" min="2" max="6" step="1" value="2" />
+                    </div>
+
+                    <div class="setting-group hidden" id="stealAnswerModeGroup" style="grid-column: 1 / -1;">
+                      <div class="setting-label">
+                        <span data-tooltip="Jak tým zadává odpovědi během režimu Krádež">Odpovídání v týmu (Krádež)</span>
+                      </div>
+                      <div class="segmented" role="group" aria-label="Způsob odpovídání v režimu Krádež">
+                        <button id="stealModeSingleBtn" type="button" class="active" data-tooltip="V každém tahu píše jeden hráč na řadě (střídá se dokola)">👤 Střídání (1 hráč)</button>
+                        <button id="stealModeVoteBtn" type="button" data-tooltip="Všichni z týmu pošlou návrh a pak se hlasuje (při shodě se hned vyhodnotí)">🗳 Všichni → hlasování</button>
+                        <button id="stealModeCaptainBtn" type="button" data-tooltip="Všichni z týmu pošlou návrh a finální odpověď vybere jeden odpovědný hráč na tahu">👑 Všichni → vybírá 1</button>
+                      </div>
+                    </div>
+
+                    <div class="setting-group">
+                      <div class="setting-label">
+                        <span data-tooltip="Kolik sekund mají hráči na napsání odpovědi">Čas na odpověď</span>
+                        <span id="answerSecVal" class="setting-val">30 s</span>
+                      </div>
+                      <input id="answerSecRange" type="range" min="20" max="50" step="1" value="30" />
+                    </div>
+
+                    <div class="setting-group">
+                      <div class="setting-label">
+                        <span data-tooltip="Počet otázek v jedné hře — zadej číslo ručně">Počet kol (otázek)</span>
+                        <span id="roundsVal" class="setting-val">10</span>
+                      </div>
+                      <input id="roundsInput" class="number-input" type="number" min="1" max="586" step="1" value="10" inputmode="numeric" />
+                    </div>
+
+                    <div class="setting-group">
+                      <div class="setting-label">
+                        <span data-tooltip="Kolik pokusů (podkol) se hraje na jednu otázku (výchozí 3)">Pokusů na otázku</span>
+                        <span id="maxSubRoundsVal" class="setting-val">3 pokusy</span>
+                      </div>
+                      <input id="maxSubRoundsRange" type="range" min="1" max="5" step="1" value="3" />
+                    </div>
+                  </div>
+                </div>
+              </details>
+
+              <details id="accBonuses" class="settings-accordion">
+                <summary class="settings-accordion-summary">
+                  <span class="accordion-title"><span class="accordion-chevron" aria-hidden="true">▸</span> ⚡ Bonusy &amp; závěrečné násobiče</span>
+                  <span id="accBonusesSummary" class="accordion-summary-val">Bonusy ZAP • 1× / 1×</span>
+                </summary>
+                <div class="settings-accordion-body">
+                  <div class="toggle-row">
+                    <button id="powerUpsEnabledBtn" class="toggle-chip active" type="button" data-tooltip="Zapne nebo vypne všechny bonusy (Žolík ×2, Štít, Nápověda)">⚡ Bonusy zapnuty</button>
+                    <button id="singlePowerUpBtn" class="toggle-chip" type="button" data-tooltip="Zakáže použít více než jeden bonus na stejnou odpověď/kolo">1️⃣ Max 1 bonus na odpověď</button>
+                  </div>
+
+                  <div class="setting-group" id="endgameMultGroup">
+                    <div class="setting-label">
+                      <span data-tooltip="Násobič bodů pro závěrečné otázky. Žolík ×2 se s násobičem nesčítá (v 2×/3× kole je Žolík vypnutý).">Násobič závěrečných kol</span>
+                      <span id="endgameMultNote" class="setting-val" style="font-size: 0.76rem; color: var(--muted);">Žolík ×2 se nenásobí</span>
+                    </div>
+                    <div class="segmented" role="group" aria-label="Předvolby násobičů závěrečných kol" style="margin-bottom: 6px;">
+                      <button type="button" data-mult-preset="1-1" class="active">1× Vypnuto</button>
+                      <button type="button" data-mult-preset="1-2">Poslední 2×</button>
+                      <button type="button" data-mult-preset="2-3">Předposl. 2× / Posl. 3×</button>
+                    </div>
+                    <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center; font-size:0.84rem;">
+                      <label style="display:flex; align-items:center; gap:6px;">
+                        <span>Předposlední:</span>
+                        <select id="penultimateMultSelect" class="ip-select">
+                          <option value="1">1×</option>
+                          <option value="2">2×</option>
+                          <option value="3">3×</option>
+                        </select>
+                      </label>
+                      <label style="display:flex; align-items:center; gap:6px;">
+                        <span>Poslední:</span>
+                        <select id="finalMultSelect" class="ip-select">
+                          <option value="1">1×</option>
+                          <option value="2">2×</option>
+                          <option value="3">3×</option>
+                        </select>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+              </details>
+
+              <details id="accQuestions" class="settings-accordion">
+                <summary class="settings-accordion-summary">
+                  <span class="accordion-title"><span class="accordion-chevron" aria-hidden="true">▸</span> 📚 Otázky, témata &amp; filtry</span>
+                  <span id="accQuestionsSummary" class="accordion-summary-val">Vše • 500/500</span>
+                </summary>
+                <div class="settings-accordion-body">
+                  <div>
+                    <div class="setting-label" style="margin-bottom: 4px;">
+                      <span data-tooltip="Vyber jedno nebo více témat, ze kterých se budou losovat otázky">Témata otázek</span>
+                      <span id="poolCounter" class="setting-val" style="font-size: 0.82rem;">500 / 500 nehraných</span>
+                    </div>
+                    <div id="topicChips" class="topic-row"></div>
+                  </div>
+
+                  <div>
+                    <div class="setting-label" style="margin-bottom: 4px;">
+                      <span data-tooltip="Filtr otázek podle zdroje (Průzkumy a TV ankety mají ve výchozím výběru 2× vyšší šanci)">Zdroj otázek</span>
+                    </div>
+                    <div id="sourceChips" class="topic-row"></div>
+                  </div>
+
+                  <div>
+                    <div class="setting-label" style="margin-bottom: 4px;">
+                      <span data-tooltip="Filtr podle toho, jestli má otázka vlastní speciální hlášku Tomiho Paciho">Balíček otázek</span>
+                    </div>
+                    <div id="questionPackGroup" class="segmented" role="group" aria-label="Balíček otázek">
+                      <button id="packAllBtn" type="button" class="active" data-tooltip="Všech 500 otázek (původních 300 + nových 200)">★ Vše (500)</button>
+                      <button id="packWithQuipsBtn" type="button" data-tooltip="Jen původních 300 otázek se speciálními hláškami">🎙️ S hláškami (300)</button>
+                      <button id="packWithoutQuipsBtn" type="button" data-tooltip="Jen 200 nových otázek (Tomi Paci MP3 + obecné Comeback hlášky)">🆕 Nové (200)</button>
+                    </div>
+                  </div>
+
+                  <div class="toggle-row">
+                    <button id="familyOnlyBtn" class="toggle-chip" type="button" data-tooltip="Odfiltruje peprnější / hospodské / 18+ otázky">👨‍👩‍👧‍👦 Rodinný režim</button>
+                    <button id="noRepeatBtn" class="toggle-chip active" type="button" data-tooltip="Čte data/played_questions.json a vynechává otázky, které už zazněly (přežije i restart serveru)">🆕 Jen otázky, co ještě nezazněly</button>
+                    <button id="testModeBtn" class="toggle-chip" type="button" data-tooltip="Spustí vždy jen 2 testovací otázky — neprozradí ani neodehraje ostré otázky ze sady 500">🧪 Testovací režim (2 otázky)</button>
+                    <button id="resetHistoryBtn" class="btn btn-sm" type="button" data-tooltip="Smaže historii odehraných otázek">↺ Reset historie</button>
+                  </div>
+                </div>
+              </details>
+
+              <details id="accModerator" class="settings-accordion">
+                <summary class="settings-accordion-summary">
+                  <span class="accordion-title"><span class="accordion-chevron" aria-hidden="true">▸</span> 🎙️ Moderátor, nápovědy &amp; AI</span>
+                  <span id="accModeratorSummary" class="accordion-summary-val">Tomi: Často • Tip: Popis</span>
+                </summary>
+                <div class="settings-accordion-body">
+                  <div class="setting-group" id="quipFreqGroup">
+                    <div class="setting-label">
+                      <span data-tooltip="Jak často má Tomi Paci komentovat průběh hry a hláškovat">Komentáře Tomiho Paciho</span>
+                    </div>
+                    <div class="segmented" role="group" aria-label="Četnost komentářů Tomiho Paciho">
+                      <button type="button" data-quip-freq="off" data-tooltip="Žádné automatické hlášky Tomiho Paciho">🔇 Vypnuto</button>
+                      <button type="button" data-quip-freq="low" data-tooltip="Jen občasná hláška u nejvýraznějších momentů">🤏 Málo</button>
+                      <button type="button" data-quip-freq="normal" class="active" data-tooltip="Vyvážený standardní počet hlášek">🎙️ Často</button>
+                      <button type="button" data-quip-freq="always" data-tooltip="Maximální hláškování na každé kolo a tip">🔥 Pořád</button>
+                    </div>
+                  </div>
+
+                  <div class="setting-group" id="detailHintModeGroup">
+                    <div class="setting-label">
+                      <span data-tooltip="Naznačí hráčům bez spoileru, jak konkrétní odpověď tabule očekává">Nápověda úrovně detailu</span>
+                    </div>
+                    <div class="segmented" role="group" aria-label="Režim nápovědy úrovně detailu">
+                      <button type="button" data-detail-mode="off" data-tooltip="Bez nápovědy formátu odpovědi">🚫 Vypnuto</button>
+                      <button type="button" data-detail-mode="text" class="active" data-tooltip="Textový popis očekávaného formátu (např. konkrétní druh alkoholu)">📝 Popis</button>
+                      <button type="button" data-detail-mode="scale" data-tooltip="Číselná a tečková stupnice 1–5 (od obecného po přesný název/značku)">📊 Škála 1–5</button>
+                      <button type="button" data-detail-mode="both" data-tooltip="Zobrazí škálu 1–5 i textový popis najednou">✨ Obojí</button>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div class="setting-label" style="margin-bottom: 4px;">
+                      <span data-tooltip="Lokální offline ONNX model pro 2. vrstvu a sémantickou kontrolu už odhalených odpovědí">Lokální ONNX model</span>
+                    </div>
+                    <div id="onnxProfileGroup" class="segmented" role="group" aria-label="Lokální ONNX model">
+                      <button id="onnxSmallBtn" type="button" data-onnx-profile="small" data-tooltip="Nejrychlejší (~8 ms, 118 MB) — ideální pro slabší PC nebo velkou skupinu">⚡ E5-Small</button>
+                      <button id="onnxBaseBtn" type="button" class="active" data-onnx-profile="base" data-tooltip="Vyvážený (~13 ms, 280 MB) — lepší čeština, pořád bleskový">⚖️ E5-Base</button>
+                      <button id="onnxBgeBtn" type="button" data-onnx-profile="bge-m3" data-tooltip="Nejpřesnější (~24 ms, 570 MB) — nejlepší rozlišení českých nuancí">🧠 BGE-M3</button>
+                    </div>
+                  </div>
+
+                  <div style="display: flex; align-items: center; justify-content: flex-start;">
+                    <span id="matcherStatusPill" class="pill matcher-status-pill" data-tooltip="Stav 3-vrstvého vyhodnocování (lexikální + lokální ONNX + Gemini Flash-Lite z .env)">🧠 Rozhodčí: načítám…</span>
+                  </div>
+                </div>
+              </details>
+            </div>
+
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; flex-wrap: wrap;">
+              <div id="lobbyError" class="error-msg" style="margin: 0;"></div>
+              <button id="startGameBtn" class="btn btn-gold btn-lg" type="button">★ SPUSTIT HRU ▸</button>
+            </div>
+          </section>
+
+          <section class="card">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+              <div class="card-title" style="margin: 0;">▸ PŘIPOJENÍ HRÁČI</div>
+              <span id="playerCountPill" class="pill">0 hráčů</span>
+            </div>
+            <div id="lobbyRoster"></div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== STANDINGS (BETWEEN QUESTIONS) ==================== -->
+    <section id="standingsView" class="hidden">
+      <div class="card standings-card">
+        <div>
+          <h1 class="standings-title">★ PRŮBĚŽNÉ POŘADÍ ★</h1>
+          <div id="standingsNextPill" class="pill" style="margin-top: 6px; font-size: 1rem;">Chystá se otázka 2 / 10</div>
+        </div>
+
+        <div id="standingsQuipCard" class="matonoha-card" style="max-width: 1120px; width: 100%; margin: 0 auto; text-align: left;">
+          <div class="matonoha-avatar">🎙️</div>
+          <div class="matonoha-body">
+            <div class="matonoha-name">Tomáš Matonoha</div>
+            <div id="standingsQuipText" class="matonoha-text"></div>
+          </div>
+          <button id="standingsNextQuipBtn" class="btn btn-sm" type="button" data-tooltip="Další hláška">🎲</button>
+        </div>
+
+        <div id="standingsBanterCard" class="banter-host-card hidden">
+          <div class="banter-host-head">
+            <span id="banterTargetBadge" class="pill">🎤 Rychlá otázka</span>
+            <button id="skipBanterBtn" class="btn btn-ghost btn-sm" type="button">⏭ Přeskočit</button>
+          </div>
+          <div id="banterHostPrompt" class="banter-host-prompt"></div>
+          <div id="banterHostOptions" class="banter-opt-grid"></div>
+        </div>
+
+        <div id="standingsList" class="standings-list"></div>
+
+        <div style="display:flex; justify-content:center; align-items:center; gap:12px; flex-wrap:wrap;">
+          <span id="standingsContinueVotePill" class="pill continue-vote-pill hidden"></span>
+          <button id="standingsAutoPauseBtn" class="btn btn-sm hidden" type="button" data-tooltip="Zastaví nebo obnoví automatický odpočet 10 s">⏸ Zastavit odpočet</button>
+          <button id="startNextQuestionBtn" class="btn btn-gold btn-lg" style="font-size: 1.35rem; padding: 12px 32px;" type="button">
+            ★ DALŠÍ OTÁZKA ▸ (Mezerník)
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== GAME VIEW ==================== -->
+    <section id="gameView" class="hidden">
+      <div id="phaseStepper" class="phase-stepper">
+        <span class="step-node" data-step="ANSWERING">[1] ODPOVĚDI</span>
+        <span>▸</span>
+        <span class="step-node" data-step="TEAM_VOTING">[2] HLASOVÁNÍ</span>
+        <span>▸</span>
+        <span class="step-node" data-step="EVALUATION">[3] VYHODNOCENÍ</span>
+      </div>
+
+      <div id="pauseBanner" class="pause-banner hidden">⏸ HRA JE POZASTAVENA — stiskni [P] nebo tlačítko Pauza pro pokračování</div>
+      <div id="evalLoadingBanner" class="eval-loading-banner hidden">🧠 AI rozhodčí vyhodnocuje odpovědi…</div>
+
+      <div id="hostSkipBanner" class="skip-banner hidden">
+        <div id="hostSkipText" style="font-weight: 800;"></div>
+        <span id="hostSkipCount" class="pill">0 / 0</span>
+      </div>
+
+      <div class="card question-card">
+        <div class="round-meta">
+          <span id="roundPill" class="pill">Otázka 1 / 10</span>
+          <span id="roundMultPill" class="pill mult-badge hidden">🔥 2× BODY</span>
+          <span id="questionSourcePill" class="pill source-pill hidden">📚 Z databáze</span>
+          <span id="subRoundPill" class="pill">Pokus 1 / 3 • Odhaleno 0 / 6</span>
+        </div>
+        <h1 id="questionText" class="question-text">…</h1>
+        <div id="questionHint" class="question-hint hidden"></div>
+        <div id="timerWrap" class="timer-wrap">
+          <div class="timer-track">
+            <div id="timerBar" class="timer-bar"></div>
+          </div>
+          <div id="timerNum" class="timer-num">30s</div>
+        </div>
+      </div>
+
+      <div id="matonohaCard" class="matonoha-card hidden">
+        <div class="matonoha-avatar">🎙️</div>
+        <div class="matonoha-body">
+          <div class="matonoha-name">Tomáš Matonoha</div>
+          <div id="matonohaText" class="matonoha-text"></div>
+        </div>
+        <button id="nextQuipBtn" class="btn btn-sm" type="button" data-tooltip="Vygenerovat další moderátorskou hlášku">🎲</button>
+      </div>
+
+      <div id="boardGrid" class="board-grid"></div>
+
+      <!-- ANSWERING PANEL -->
+      <div id="answeringPanel" class="card hidden">
+        <div class="phase-panel-header" style="margin-bottom: 8px;">
+          <div>
+            <strong style="font-size: 1.1rem;">Čeká se na odpovědi</strong>
+            <span id="submissionCounter" class="pill" style="margin-left: 8px;">0 / 0</span>
+          </div>
+          <button id="forceEndAnswerBtn" class="btn btn-primary" type="button">Ukončit čas hned ▸</button>
+        </div>
+        <div id="submissionPills" class="status-pills"></div>
+      </div>
+
+      <!-- TEAM VOTING PANEL -->
+      <div id="votingPanel" class="card hidden">
+        <div class="phase-panel-header" style="margin-bottom: 8px;">
+          <div>
+            <strong style="font-size: 1.1rem;">Týmové hlasování na telefonech</strong>
+          </div>
+          <button id="forceEndVoteBtn" class="btn btn-primary" type="button">Ukončit hlasování hned ▸</button>
+        </div>
+        <div id="votingTeamsGrid" class="team-columns"></div>
+      </div>
+
+      <!-- OFFICIAL "KRÁDEŽ" (STEAL) PANEL -->
+      <div id="stealPanel" class="hidden">
+        <div id="stealStageStepper" class="steal-stage-stepper">
+          <span class="steal-step" data-steal-step="FACEOFF">1. ROZSTŘEL</span>
+          <span class="steal-step-sep">▸</span>
+          <span class="steal-step" data-steal-step="DECIDE">2. VÝBĚR</span>
+          <span class="steal-step-sep">▸</span>
+          <span class="steal-step" data-steal-step="PLAY">3. HÁDÁNÍ</span>
+          <span class="steal-step-sep">▸</span>
+          <span class="steal-step" data-steal-step="STEAL">4. KRÁDEŽ</span>
+        </div>
+        <div id="stealScoreBar" class="steal-score-bar"></div>
+        <div id="stealActionBanner" class="card steal-action-banner">
+          <div class="steal-action-main">
+            <div style="flex:1; min-width:260px;">
+              <div id="stealActionTitle" class="steal-action-title"></div>
+              <div id="stealActionSub" class="steal-action-sub"></div>
+              <div id="stealDecideCards" class="steal-decide-cards hidden"></div>
+            </div>
+            <div class="steal-action-controls">
+              <button id="stealPlayBtn" class="btn btn-primary hidden" type="button">🎯 HRÁT</button>
+              <button id="stealPassBtn" class="btn btn-gold hidden" type="button">🤝 PŘENECHAT</button>
+              <button id="stealForceBtn" class="btn btn-sm hidden" type="button">⏭ Přeskočit krok</button>
+              <span id="stealContinueVotePill" class="pill continue-vote-pill hidden"></span>
+              <button id="stealAutoPauseBtn" class="btn btn-sm hidden" type="button">⏸ Zastavit odpočet</button>
+              <button id="stealAdvanceBtn" class="btn btn-gold btn-lg hidden" type="button">Další kolo ▸</button>
+            </div>
+          </div>
+        </div>
+        <div id="stealLastActionBar" class="card steal-last-action hidden">
+          <div style="flex:1; min-width:220px;">
+            <div id="stealLastActionText" class="steal-last-action-text"></div>
+          </div>
+          <div id="stealOverrideBar" class="steal-override-bar hidden">
+            <span class="steal-override-label">⚖️ Rozhodčí: uznat jako</span>
+            <select id="stealOverrideSelect" class="ip-select" aria-label="Vybrat odpověď pro uznání"></select>
+            <button id="stealOverrideBtn" class="btn btn-sm btn-gold" type="button">✓ Uznat</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- EVALUATION PANEL -->
+      <div id="evaluationPanel" class="hidden">
+        <!-- STATE A: PER-PLAYER SPOTLIGHT REVEAL -->
+        <div id="evalSpotlight" class="spotlight-card hidden">
+          <div id="spotHeroPlayer" class="spotlight-hero-player"></div>
+          <div class="spotlight-top">
+            <div class="spotlight-title-group">
+              <span id="spotRank" class="spotlight-rank">#5</span>
+              <div>
+                <div id="spotAnswer" class="spotlight-answer">…</div>
+                <div id="spotTyped" class="spotlight-typed"></div>
+              </div>
+            </div>
+            <div id="spotPoints" class="spotlight-points">0 b.</div>
+          </div>
+          <div id="spotPlayers" class="spotlight-players"></div>
+          <div class="spotlight-footer">
+            <span id="spotStepLabel" class="pill">Krok 1 / 3</span>
+            <div class="spotlight-progress-track">
+              <div id="spotProgressBar" class="spotlight-progress-bar"></div>
+            </div>
+            <button id="spotSkipBtn" class="btn btn-sm" type="button">⏭ Přeskočit</button>
+            <button id="spotNextBtn" class="btn btn-gold" type="button">Další krok ▸</button>
+          </div>
+        </div>
+        <div id="spotGeminiRejectCard" class="matonoha-gemini-box spot-gemini-reject hidden">
+          <div class="matonoha-gemini-head">🧠 GEMINI ROZHODČÍ — PROČ NEUZNÁNO</div>
+          <div id="spotGeminiRejectText" class="matonoha-gemini-text"></div>
+        </div>
+
+        <!-- STATE B: COMPACT RECAP -->
+        <div id="evalRecap" class="hidden">
+          <div id="evalNotice" class="eval-notice hidden"></div>
+          <div id="recapStrip" class="recap-strip"></div>
+          <div id="miniStandings" class="mini-standings"></div>
+          <div class="recap-actions">
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button id="replaySpotlightBtn" class="btn btn-ghost btn-sm" type="button" data-tooltip="Přehrát postupné odhalování znovu">↻ Přehrát</button>
+              <button id="revealRemainingBtn" class="btn btn-ghost btn-sm" type="button" data-tooltip="Odhalí všechny zbývající skryté odpovědi (klávesa R)">Odhalit zbytek</button>
+              <button id="endQuestionBtn" class="btn btn-ghost btn-sm" type="button">Přeskočit otázku</button>
+            </div>
+            <div class="auto-next-row">
+              <span id="hostContinueVotePill" class="pill continue-vote-pill hidden"></span>
+              <button id="autoAdvanceToggleBtn" class="btn btn-sm hidden" type="button" data-tooltip="Zastaví nebo obnoví automatický odpočet 10 s">⏸ Zastavit odpočet</button>
+              <button id="advanceBtn" class="btn btn-gold btn-lg" type="button">Další pokus ▸</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== GAME OVER ==================== -->
+    <section id="gameOverView" class="hidden">
+      <div class="card" style="text-align: center;">
+        <div>
+          <h1 style="margin: 0; font-family: ui-monospace, Consolas, monospace; font-size: clamp(1.7rem, 3vw, 2.6rem); letter-spacing: 0.08em;">★ KONEC HRY! ★</h1>
+          <p id="finalMatonoha" style="color: var(--gold); font-weight: 800; margin: 4px 0 0; font-size: clamp(0.95rem, 1.35vw, 1.2rem);"></p>
+        </div>
+
+        <div class="gameover-grid">
+          <div class="gameover-left">
+            <div id="podium" class="podium"></div>
+            <div class="gameover-table-wrap">
+              <table class="eval-table">
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>Hráč / Tým</th>
+                    <th>Body</th>
+                    <th>Trefy</th>
+                    <th>Srážky</th>
+                    <th>🔥</th>
+                    <th>Mimo</th>
+                  </tr>
+                </thead>
+                <tbody id="finalTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="chart-panel">
+            <div class="card-title" style="margin-bottom: 6px;">▸ VÝVOJ BODŮ BĚHEM HRY</div>
+            <div class="chart-canvas-wrap">
+              <canvas id="scoreChartCanvas"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top: 10px; display: flex; justify-content: center; align-items: center; gap: 12px; flex-wrap: wrap;">
+          <span id="gameOverContinueVotePill" class="pill continue-vote-pill hidden"></span>
+          <button id="copyResultsBtn" class="btn btn-lg" type="button">📋 Kopírovat výsledky</button>
+          <a id="downloadAiLogBtn" class="btn btn-lg" href="/api/export/matcher-log.csv" download data-tooltip="Stáhne kompletní CSV diagnostiku všech vyhodnocení a našeptávače (Vrstva 1 / ONNX / Gemini)">📥 Stáhnout AI log (.csv)</a>
+          <button id="playAgainBtn" class="btn btn-gold btn-lg" type="button">↺ HRÁT ZNOVU (DO LOBBY)</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="stealEventModal" class="steal-event-modal hidden" role="dialog" aria-live="assertive">
+    <div id="stealEventModalCard" class="steal-event-modal-card">
+      <div id="stealModalBadge" class="steal-modal-badge"></div>
+      <div id="stealModalActor" class="steal-modal-actor"></div>
+      <div id="stealModalTyped" class="steal-modal-typed"></div>
+      <div id="stealModalVerdict" class="steal-modal-verdict"></div>
+      <div id="stealModalGemini" class="matonoha-gemini-box hidden" style="margin-top: 14px; text-align: left;"></div>
+      <button id="stealModalCloseBtn" class="btn btn-sm" type="button" style="margin-top: 14px;">Zavřít</button>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script type="module" src="/js/host.js"></script>
+</body>
+</html>

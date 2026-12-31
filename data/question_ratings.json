@@ -1,0 +1,1536 @@
+{
+  "17": {
+    "id": 17,
+    "question": "Kam byste vzali protějšek na první rande?",
+    "primarySource": "30 otazek.txt (Co na to Češi)",
+    "count": 3,
+    "avgQuestion": 1.67,
+    "avgAnswers": 4,
+    "entries": [
+      {
+        "session": "d3c468a6-2e65-43fb-ac3a-4cfcaf991e01",
+        "playerId": "4adbfa88-4b68-4633-8656-5e3d8f7aa010",
+        "playerName": "Sickorazz Hřibátor",
+        "questionRating": 2,
+        "answersRating": 4,
+        "updatedAt": "2026-12-29T12:08:06.816Z"
+      },
+      {
+        "session": "d3c468a6-2e65-43fb-ac3a-4cfcaf991e01",
+        "playerId": "d78a36d0-2501-4487-b303-a36df5cb586a",
+        "playerName": "Jiřina",
+        "questionRating": 1,
+        "answersRating": 4,
+        "updatedAt": "2026-12-29T12:08:04.217Z"
+      },
+      {
+        "session": "d3c468a6-2e65-43fb-ac3a-4cfcaf991e01",
+        "playerId": "5645a1ef-90ec-40f2-a6b6-dc460ef2c9d6",
+        "playerName": "Max otto von stierli",
+        "questionRating": 2,
+        "answersRating": 4,
+        "updatedAt": "2026-12-29T12:08:07.833Z"
+      }
+    ]
+  },
+  "49": {
+    "id": 49,
+    "question": "Co lidé dělají ráno hned po probuzení?",
+    "primarySource": "AI redakce — český každodenní život",
+    "count": 2,
+    "avgQuestion": 1.5,
+    "avgAnswers": 2,
+    "entries": [
+      {
+        "session": "814e220d-489c-4ab6-b341-4d08148a1d4c",
+        "playerId": "02dac1b2-568c-4b36-bbf6-44154d5a341f",
+        "playerName": "Jiřina",
+        "questionRating": 2,
+        "answersRating": 2,
+        "updatedAt": "2026-12-30T18:09:32.709Z"
+      },
+      {
+        "session": "814e220d-489c-4ab6-b341-4d08148a1d4c",
+        "playerId": "fb1b5063-9a24-40b7-8dc0-280df720ffc6",
+        "playerName": "Max otto von stierli",
+        "questionRating": 1,
+        "answersRating": 2,
+        "updatedAt": "2026-12-30T18:10:08.259Z"
+      }
+    ]
+  },
+  "77": {
+    "id": 77,
+    "question": "Co vám nesmí chybět v domácí lékárničce?",
+    "primarySource": "AI redakce — český každodenní život",
+    "count": 4,
+    "avgQuestion": 1.25,
+    "avgAnswers": 1.25,
+    "avgJudging": 1.25,
+    "entries": [
+      {
+        "session": "ba70f5b3-6e09-4cad-82a8-cc06cb1f5378",
+        "playerId": "b6c6f68b-5641-4d3c-827d-e96e46204610",
+        "playerName": "Jiřina",
+        "questionRating": 1,
+        "answersRating": 1,
+        "judgingRating": 1,
+        "updatedAt": "2026-12-30T20:18:47.599Z"
+      },
+      {
+        "session": "ba70f5b3-6e09-4cad-82a8-cc06cb1f5378",
+        "playerId": "bdf943c0-f7de-4be6-bbbf-763c9cb1c01c",
+        "playerName": "Sickorazz Hřibátor",
+        "questionRating": 2,
+        "answersRating": 2,
+        "judgingRating": 2,
+        "updatedAt": "2026-12-30T20:18:49.073Z"
+      },
+      {
+        "session": "ba70f5b3-6e09-4cad-82a8-cc06cb1f5378",
+        "playerId": "0542cfa4-f008-42d5-bf82-52eef432dbd6",
+        "playerName": "Hani",
+        "questionRating": 1,
+        "answersRating": 1,
+        "judgingRating": 1,
+        "updatedAt": "2026-12-30T20:18:50.345Z"
+      },
+      {
+        "session": "ba70f5b3-6e09-4cad-82a8-cc06cb1f5378",
+        "playerId": "4429c619-f88d-4bd2-9ba1-3b0a86667f6c",
+        "playerName": "Max otto von stierli",
+        "questionRating": 1,
+        "answersRating": 1,
+        "judgingRating": 1,
+        "updatedAt": "2026-12-30T20:18:53.291Z"
+      }
+    ]
+  },
+  "85": {
+    "id": 85,
+    "question": "Jaké hudební nástroje zkouší děti nejčastěji v ZUŠce?",
+    "primarySource": "AI redakce — práce, škola & kultura",
+    "count": 3,
+    "avgQuestion": 1.33,
+    "avgAnswers": 1.33,
+    "avgJudging": 1.33,
+    "entries": [
+      {
+        "session": "af01dcf8-f1e0-4b67-9edf-5545949b2e14",
+        "playerId": "7b9608d6-2262-4ceb-aab1-4daaa95dd809",
+        "playerName": "Hani",
+        "questionRating": 1,
+        "answersRating": 1,
+        "judgingRating": 1,
+        "updatedAt": "2026-12-30T21:08:05.467Z"
+      },
+      {
+        "session": "af01dcf8-f1e0-4b67-9edf-5545949b2e14",
+        "playerId": "c6c74705-7b62-447b-a1d9-8f5ab53e9818",
+        "playerName": "Sickorazz Hřibátor",
+        "questionRating": 2,
+        "answersRating": 2,
+        "judgingRating": 2,
+        "updatedAt": "2026-12-30T21:08:08.718Z"
+      },
+      {
+        "session": "af01dcf8-f1e0-4b67-9edf-5545949b2e14",
+        "playerId": "5190eccc-dc5b-4c9d-ac29-ed7a86880378",
+        "playerName": "Jiřina",
+        "questionRating": 1,
+        "answersRating": 1,
+        "judgingRating": 1,
+        "updatedAt": "2026-12-30T21:08:08.858Z"
+      }
+    ]
+  },
+  "100": {
+    "id": 100,
+    "question": "Co vás spolehlivě potěší po náročném dni v práci?",
+    "primarySource": "AI redakce — český každodenní život",
+    "count": 4,
+    "avgQuestion": 1.25,
+    "avgAnswers": 1.25,
+    "avgJudging": 1.75,
+    "entries": [
+      {
+        "session": "ee7045eb-e15e-4788-ac02-e207300248b6",
+        "playerId": "c6c74705-7b62-447b-a1d9-8f5ab53e9818",
+        "playerName": "Sickorazz Hřibátor",
+        "questionRating": 1,
+        "answersRating": 1,
+        "judgingRating": 3,
+        "updatedAt": "2026-12-30T21:25:45.054Z"
+      },
+      {
+        "session": "ee7045eb-e15e-4788-ac02-e207300248b6",
+        "playerId": "5190eccc-dc5b-4c9d-ac29-ed7a86880378",
+        "playerName": "Jiřina",
+        "questionRating": 1,
+        "answersRating": 1,
+        "judgingRating": 1,
+        "updatedAt": "2026-12-30T21:25:41.025Z"
+      },
+      {
+        "session": "ee7045eb-e15e-4788-ac02-e207300248b6",
+        "playerId": "7b9608d6-2262-4ceb-aab1-4daaa95dd809",
+        "playerName": "Hani",
+        "questionRating": 2,
+        "answersRating": 2,
+        "judgingRating": 2,
+        "updatedAt": "2026-12-30T21:25:41.203Z"
+      },
+      {
+        "session": "ee7045eb-e15e-4788-ac02-e207300248b6",
+        "playerId": "e55a419e-3ad5-4883-8451-1fb05104da37",
+        "playerName": "Max otto von stierli",
+        "questionRating": 1,
+        "answersRating": 1,
+        "judgingRating": 1,
+        "updatedAt": "2026-12-30T21:25:44.886Z"
+      }
+    ]
+  },
+  "106": {
+    "id": 106,
+    "question": "Jaké jsou nejhorší věci na bydlení s tchyní pod jednou střechou?",
+    "primarySource": "ProŽeny.cz / Žena-in (AI)",
+    "count": 2,
+    "avgQuestion": 1,
+    "avgAnswers": 1.5,
+    "entries": [
+      {
+        "session": "e8f287f2-1c60-4fdc-84ca-5f9efb537b78",
+        "playerId": "d78a36d0-2501-4487-b303-a36df5cb586a",
+        "playerName": "Jiřina",
+        "questionRating": 1,
+        "answersRating": 1,
+        "updatedAt": "2026-12-29T11:56:31.919Z"
+      },
+      {
+        "session": "e8f287f2-1c60-4fdc-84ca-5f9efb537b78",
+        "playerId": "5645a1ef-90ec-40f2-a6b6-dc460ef2c9d6",
+        "playerName": "Max otto von stierli",
+        "questionRating": 1,
+        "answersRating": 2,
+        "updatedAt": "2026-12-29T11:56:35.094Z"
+      }
+    ]
+  },
+  "155": {
+    "id": 155,
+    "question": "O jaké přísadě do bramborového salátu se Češi nejvíc hádají?",
+    "primarySource": "Apetit / TopRecepty (AI)",
+    "count": 1,
+    "avgQuestion": 1,
+    "avgAnswers": 1,
+    "avgJudging": 1,
+    "entries": [
+      {
+        "session": "e7da8acb-25f5-4220-b8fd-99d20d9d5a9b",
+        "playerId": "5190eccc-dc5b-4c9d-ac29-ed7a86880378",
+        "playerName": "Jiřina",
+        "questionRating": 1,
+        "answersRating": 1,
+        "judgingRating": 1,
+        "updatedAt": "2026-12-30T20:57:34.560Z"
+      }
+    ]
+  },
+  "157": {
+    "id": 157,
+    "question": "Co si Češi dávají na topinku?",
+    "primarySource": "Apetit / TopRecepty (AI)",
+    "count": 3,
+    "avgQuestion": 1.67,
+    "avgAnswers": 3.67,
+    "entries": [
+      {
+        "session": "d3c468a6-2e65-43fb-ac3a-4cfcaf991e01",
+        "playerId": "4adbfa88-4b68-4633-8656-5e3d8f7aa010",
+        "playerName": "Sickorazz Hřibátor",
+        "questionRating": 2,
+        "answersRating": 4,
+        "updatedAt": "2026-12-29T12:05:29.965Z"
+      },
+      {
+        "session": "d3c468a6-2e65-43fb-ac3a-4cfcaf991e01",
+        "playerId": "d78a36d0-2501-4487-b303-a36df5cb586a",
+        "playerName": "Jiřina",
+        "questionRating": 2,
+        "answersRating": 2,
+        "updatedAt": "2026-12-29T12:05:50.825Z"
+      },
+      {
+        "session": "d3c468a6-2e65-43fb-ac3a-4cfcaf991e01",
+        "playerId": "5645a1ef-90ec-40f2-a6b6-dc460ef2c9d6",
+        "playerName": "Max otto von stierli",
+        "questionRating": 1,
+        "answersRating": 5,
+        "updatedAt": "2026-12-29T12:05:31.880Z"
+      }
+    ]
+  },
+  "168": {
+    "id": 168,
+    "question": "Co na pizzu podle lidí rozhodně nepatří?",
+    "primarySource": "Apetit / TopRecepty (AI)",
+    "count": 3,
+    "avgQuestion": 2,
+    "avgAnswers": 3.67,
+    "entries": [
+      {
+        "session": "d3c468a6-2e65-43fb-ac3a-4cfcaf991e01",
+        "playerId": "d78a36d0-2501-4487-b303-a36df5cb586a",
+        "playerName": "Jiřina",
+        "questionRating": 1,
+        "answersRating": 3,
+        "updatedAt": "2026-12-29T12:09:43.791Z"
+      },
+      {
+        "session": "d3c468a6-2e65-43fb-ac3a-4cfcaf991e01",
+        "playerId": "4adbfa88-4b68-4633-8656-5e3d8f7aa010",
+        "playerName": "Sickorazz Hřibátor",
+        "questionRating": 3,
+        "answersRating": 4,
+        "updatedAt": "2026-12-29T12:09:55.160Z"
+      },
+      {
+        "session": "d3c468a6-2e65-43fb-ac3a-4cfcaf991e01",
+        "playerId": "5645a1ef-90ec-40f2-a6b6-dc460ef2c9d6",
+        "playerName": "Max otto von stierli",
+        "questionRating": 2,
+        "answersRating": 4,
+        "updatedAt": "2026-12-29T12:09:55.801Z"
+      }
+    ]
+  },
+  "169": {
+    "id": 169,
+    "question": "Co nejčastěji pečou české babičky?",
+    "primarySource": "Apetit / TopRecepty (AI)",
+    "count": 4,
+    "avgQuestion": 1,
+    "avgAnswers": 1,
+    "avgJudging": 1.25,
+    "entries": [
+      {
+        "session": "af01dcf8-f1e0-4b67-9edf-5545949b2e14",
+        "playerId": "c6c74705-7b62-447b-a1d9-8f5ab53e9818",
+        "playerName": "Sickorazz Hřibátor",
+        "questionRating": 1,
+        "answersRating": 1,
+        "judgingRating": 2,
+        "updatedAt": "2026-12-30T21:16:06.672Z"
+      },
+      {
+        "session": "af01dcf8-f1e0-4b67-9edf-5545949b2e14",
+        "playerId": "5190eccc-dc5b-4c9d-ac29-ed7a86880378",
+        "playerName": "Jiřina",
+        "questionRating": 1,
+        "answersRating": 1,
+        "judgingRating": 1,
+        "updatedAt": "2026-12-30T21:16:05.873Z"
+      },
+      {
+        "session": "af01dcf8-f1e0-4b67-9edf-5545949b2e14",
+        "playerId": "7b9608d6-2262-4ceb-aab1-4daaa95dd809",
+        "playerName": "Hani",
+        "questionRating": 1,
+        "answersRating": 1,
+        "judgingRating": 1,
+        "updatedAt": "2026-12-30T21:16:06.614Z"
+      },
+      {
+        "session": "af01dcf8-f1e0-4b67-9edf-5545949b2e14",
+        "playerId": "e55a419e-3ad5-4883-8451-1fb05104da37",
+        "playerName": "Max otto von stierli",
+        "questionRating": 1,
+        "answersRating": 1,
+        "judgingRating": 1,
+        "updatedAt": "2026-12-30T21:16:41.166Z"
+      }
+    ]
+  },
+  "231": {
+    "id": 231,
+    "question": "Co zaručeně uslyšíte v inzerátu na ojeté auto v Česku?",
+    "primarySource": "r/czech / Sauto diskuze (AI)",
+    "count": 3,
+    "avgQuestion": 2,
+    "avgAnswers": 3.33,
+    "avgJudging": 2,
+    "entries": [
+      {
+        "session": "ba70f5b3-6e09-4cad-82a8-cc06cb1f5378",
+        "playerId": "b6c6f68b-5641-4d3c-827d-e96e46204610",
+        "playerName": "Jiřina",
+        "questionRating": 1,
+        "answersRating": 3,
+        "judgingRating": 1,
+        "updatedAt": "2026-12-30T20:21:44.989Z"
+      },
+      {
+        "session": "ba70f5b3-6e09-4cad-82a8-cc06cb1f5378",
+        "playerId": "0542cfa4-f008-42d5-bf82-52eef432dbd6",
+        "playerName": "Hani",
+        "questionRating": 3,
+        "answersRating": 3,
+        "judgingRating": 3,
+        "updatedAt": "2026-12-30T20:21:45.117Z"
+      },
+      {
+        "session": "ba70f5b3-6e09-4cad-82a8-cc06cb1f5378",
+        "playerId": "bdf943c0-f7de-4be6-bbbf-763c9cb1c01c",
+        "playerName": "Sickorazz Hřibátor",
+        "questionRating": 2,
+        "answersRating": 4,
+        "judgingRating": 2,
+        "updatedAt": "2026-12-30T20:21:51.574Z"
+      }
+    ]
+  },
+  "242": {
+    "id": 242,
+    "question": "Co nejčastěji dělají Češi se svým prvním telefonním „podvodníkem“ / scammerem?",
+    "primarySource": "r/czech — Reddit (AI)",
+    "count": 3,
+    "avgQuestion": 2,
+    "avgAnswers": 1.67,
+    "entries": [
+      {
+        "session": "e8f287f2-1c60-4fdc-84ca-5f9efb537b78",
+        "playerId": "d78a36d0-2501-4487-b303-a36df5cb586a",
+        "playerName": "Jiřina",
+        "questionRating": 2,
+        "answersRating": 1,
+        "updatedAt": "2026-12-29T12:01:49.768Z"
+      },
+      {
+        "session": "e8f287f2-1c60-4fdc-84ca-5f9efb537b78",
+        "playerId": "4adbfa88-4b68-4633-8656-5e3d8f7aa010",
+        "playerName": "Sickorazz Hřibátor",
+        "questionRating": 3,
+        "answersRating": 2,
+        "updatedAt": "2026-12-29T12:01:51.115Z"
+      },
+      {
+        "session": "e8f287f2-1c60-4fdc-84ca-5f9efb537b78",
+        "playerId": "5645a1ef-90ec-40f2-a6b6-dc460ef2c9d6",
+        "playerName": "Max otto von stierli",
+        "questionRating": 1,
+        "answersRating": 2,
+        "updatedAt": "2026-12-29T12:01:59.432Z"
+      }
+    ]
+  },
+  "266": {
+    "id": 266,
+    "question": "Jaké slovo zaručeně najdete v titulku českého bulváru?",
+    "primarySource": "Blesk / Extra.cz / Aha! (AI)",
+    "count": 4,
+    "avgQuestion": 1.25,
+    "avgAnswers": 2.5,
+    "avgJudging": 2,
+    "entries": [
+      {
+        "session": "af01dcf8-f1e0-4b67-9edf-5545949b2e14",
+        "playerId": "7b9608d6-2262-4ceb-aab1-4daaa95dd809",
+        "playerName": "Hani",
+        "questionRating": 2,
+        "answersRating": 2,
+        "judgingRating": 2,
+        "updatedAt": "2026-12-30T21:04:28.118Z"
+      },
+      {
+        "session": "af01dcf8-f1e0-4b67-9edf-5545949b2e14",
+        "playerId": "c6c74705-7b62-447b-a1d9-8f5ab53e9818",
+        "playerName": "Sickorazz Hřibátor",
+        "questionRating": 1,
+        "answersRating": 3,
+        "judgingRating": 3,
+        "updatedAt": "2026-12-30T21:04:30.851Z"
+      },
+      {
+        "session": "af01dcf8-f1e0-4b67-9edf-5545949b2e14",
+        "playerId": "5190eccc-dc5b-4c9d-ac29-ed7a86880378",
+        "playerName": "Jiřina",
+        "questionRating": 1,
+        "answersRating": 3,
+        "judgingRating": 1,
+        "updatedAt": "2026-12-30T21:04:31.661Z"
+      },
+      {
+        "session": "af01dcf8-f1e0-4b67-9edf-5545949b2e14",
+        "playerId": "e55a419e-3ad5-4883-8451-1fb05104da37",
+        "playerName": "Max otto von stierli",
+        "questionRating": 1,
+        "answersRating": 2,
+        "judgingRating": 2,
+        "updatedAt": "2026-12-30T21:04:35.218Z"
+      }
+    ]
+  },
+  "302": {
+    "id": 302,
+    "question": "Jmenujte něco, co má zuby, ale nekouše",
+    "primarySource": "Familienduell DE (adaptace CZ)",
+    "count": 4,
+    "avgQuestion": 4.25,
+    "avgAnswers": 4.75,
+    "avgJudging": 3.75,
+    "entries": [
+      {
+        "session": "ba70f5b3-6e09-4cad-82a8-cc06cb1f5378",
+        "playerId": "b6c6f68b-5641-4d3c-827d-e96e46204610",
+        "playerName": "Jiřina",
+        "questionRating": 5,
+        "answersRating": 5,
+        "judgingRating": 2,
+        "updatedAt": "2026-12-30T20:24:38.104Z"
+      },
+      {
+        "session": "ba70f5b3-6e09-4cad-82a8-cc06cb1f5378",
+        "playerId": "bdf943c0-f7de-4be6-bbbf-763c9cb1c01c",
+        "playerName": "Sickorazz Hřibátor",
+        "questionRating": 5,
+        "answersRating": 4,
+        "judgingRating": 3,
+        "updatedAt": "2026-12-30T20:24:40.031Z"
+      },
+      {
+        "session": "ba70f5b3-6e09-4cad-82a8-cc06cb1f5378",
+        "playerId": "0542cfa4-f008-42d5-bf82-52eef432dbd6",
+        "playerName": "Hani",
+        "questionRating": 5,
+        "answersRating": 5,
+        "judgingRating": 5,
+        "updatedAt": "2026-12-30T20:24:40.152Z"
+      },
+      {
+        "session": "ba70f5b3-6e09-4cad-82a8-cc06cb1f5378",
+        "playerId": "4429c619-f88d-4bd2-9ba1-3b0a86667f6c",
+        "playerName": "Max otto von stierli",
+        "questionRating": 2,
+        "answersRating": 5,
+        "judgingRating": 5,
+        "updatedAt": "2026-12-30T20:24:42.855Z"
+      }
+    ]
+  },
+  "304": {
+    "id": 304,
+    "question": "Jmenujte něco, co lidé dělají s očima zavřenýma",
+    "primarySource": "Familienduell DE (adaptace CZ)",
+    "count": 3,
+    "avgQuestion": 2.33,
+    "avgAnswers": 3,
+    "avgJudging": 1.67,
+    "entries": [
+      {
+        "session": "af01dcf8-f1e0-4b67-9edf-5545949b2e14",
+        "playerId": "c6c74705-7b62-447b-a1d9-8f5ab53e9818",
+        "playerName": "Sickorazz Hřibátor",
+        "questionRating": 3,
+        "answersRating": 4,
+        "judgingRating": 2,
+        "updatedAt": "2026-12-30T21:06:20.110Z"
+      },
+      {
+        "session": "af01dcf8-f1e0-4b67-9edf-5545949b2e14",
+        "playerId": "5190eccc-dc5b-4c9d-ac29-ed7a86880378",
+        "playerName": "Jiřina",
+        "questionRating": 2,
+        "answersRating": 3,
+        "judgingRating": 1,
+        "updatedAt": "2026-12-30T21:06:20.931Z"
+      },
+      {
+        "session": "af01dcf8-f1e0-4b67-9edf-5545949b2e14",
+        "playerId": "7b9608d6-2262-4ceb-aab1-4daaa95dd809",
+        "playerName": "Hani",
+        "questionRating": 2,
+        "answersRating": 2,
+        "judgingRating": 2,
+        "updatedAt": "2026-12-30T21:06:21.273Z"
+      }
+    ]
+  },
+  "312": {
+    "id": 312,
+    "question": "Jmenujte něco, co dělá člověk, když má škytavku",
+    "primarySource": "Familienduell DE (adaptace CZ)",
+    "count": 4,
+    "avgQuestion": 1.75,
+    "avgAnswers": 2,
+    "avgJudging": 2.33,
+    "entries": [
+      {
+        "session": "ba70f5b3-6e09-4cad-82a8-cc06cb1f5378",
+        "playerId": "0542cfa4-f008-42d5-bf82-52eef432dbd6",
+        "playerName": "Hani",
+        "questionRating": 2,
+        "answersRating": 2,
+        "judgingRating": 2,
+        "updatedAt": "2026-12-30T20:13:33.395Z"
+      },
+      {
+        "session": "ba70f5b3-6e09-4cad-82a8-cc06cb1f5378",
+        "playerId": "b6c6f68b-5641-4d3c-827d-e96e46204610",
+        "playerName": "Jiřina",
+        "questionRating": 2,
+        "answersRating": 2,
+        "judgingRating": 2,
+        "updatedAt": "2026-12-30T20:13:34.233Z"
+      },
+      {
+        "session": "ba70f5b3-6e09-4cad-82a8-cc06cb1f5378",
+        "playerId": "4429c619-f88d-4bd2-9ba1-3b0a86667f6c",
+        "playerName": "Max otto von stierli",
+        "questionRating": 1,
+        "answersRating": 2,
+        "judgingRating": 3,
+        "updatedAt": "2026-12-30T20:13:45.108Z"
+      },
+      {
+        "session": "ba70f5b3-6e09-4cad-82a8-cc06cb1f5378",
+        "playerId": "bdf943c0-f7de-4be6-bbbf-763c9cb1c01c",
+        "playerName": "Sickorazz Hřibátor",
+        "questionRating": 2,
+        "answersRating": 2,
+        "judgingRating": null,
+        "updatedAt": "2026-12-30T20:13:57.821Z"
+      }
+    ]
+  },
+  "313": {
+    "id": 313,
+    "question": "Jmenujte něco, co se točí",
+    "primarySource": "Familienduell DE (adaptace CZ)",
+    "count": 3,
+    "avgQuestion": 2.33,
+    "avgAnswers": 3,
+    "entries": [
+      {
+        "session": "814e220d-489c-4ab6-b341-4d08148a1d4c",
+        "playerId": "7cbeb0ad-faf8-4658-997f-ba912d3311b6",
+        "playerName": "Hani",
+        "questionRating": 3,
+        "answersRating": 3,
+        "updatedAt": "2026-12-30T17:58:55.035Z"
+      },
+      {
+        "session": "814e220d-489c-4ab6-b341-4d08148a1d4c",
+        "playerId": "02dac1b2-568c-4b36-bbf6-44154d5a341f",
+        "playerName": "Jiřina",
+        "questionRating": 3,
+        "answersRating": 4,
+        "updatedAt": "2026-12-30T17:58:55.654Z"
+      },
+      {
+        "session": "814e220d-489c-4ab6-b341-4d08148a1d4c",
+        "playerId": "fb1b5063-9a24-40b7-8dc0-280df720ffc6",
+        "playerName": "Max otto von stierli",
+        "questionRating": 1,
+        "answersRating": 2,
+        "updatedAt": "2026-12-30T17:59:01.177Z"
+      }
+    ]
+  },
+  "316": {
+    "id": 316,
+    "question": "Jmenujte zvíře, které chodí pomalu",
+    "primarySource": "Familienduell DE (adaptace CZ)",
+    "count": 3,
+    "avgQuestion": 2.33,
+    "avgAnswers": 2.67,
+    "avgJudging": 1.67,
+    "entries": [
+      {
+        "session": "af01dcf8-f1e0-4b67-9edf-5545949b2e14",
+        "playerId": "5190eccc-dc5b-4c9d-ac29-ed7a86880378",
+        "playerName": "Jiřina",
+        "questionRating": 3,
+        "answersRating": 3,
+        "judgingRating": 1,
+        "updatedAt": "2026-12-30T21:12:49.169Z"
+      },
+      {
+        "session": "af01dcf8-f1e0-4b67-9edf-5545949b2e14",
+        "playerId": "7b9608d6-2262-4ceb-aab1-4daaa95dd809",
+        "playerName": "Hani",
+        "questionRating": 2,
+        "answersRating": 2,
+        "judgingRating": 2,
+        "updatedAt": "2026-12-30T21:12:48.954Z"
+      },
+      {
+        "session": "af01dcf8-f1e0-4b67-9edf-5545949b2e14",
+        "playerId": "c6c74705-7b62-447b-a1d9-8f5ab53e9818",
+        "playerName": "Sickorazz Hřibátor",
+        "questionRating": 2,
+        "answersRating": 3,
+        "judgingRating": 2,
+        "updatedAt": "2026-12-30T21:12:51.510Z"
+      }
+    ]
+  },
+  "320": {
+    "id": 320,
+    "question": "Jmenujte něco, co je v tělocvičně nebo posilovně",
+    "primarySource": "Familienduell DE (adaptace CZ)",
+    "count": 2,
+    "avgQuestion": 1.5,
+    "avgAnswers": 2,
+    "avgJudging": 1.5,
+    "entries": [
+      {
+        "session": "ba70f5b3-6e09-4cad-82a8-cc06cb1f5378",
+        "playerId": "0542cfa4-f008-42d5-bf82-52eef432dbd6",
+        "playerName": "Hani",
+        "questionRating": 1,
+        "answersRating": 1,
+        "judgingRating": 1,
+        "updatedAt": "2026-12-30T20:10:20.181Z"
+      },
+      {
+        "session": "ba70f5b3-6e09-4cad-82a8-cc06cb1f5378",
+        "playerId": "b6c6f68b-5641-4d3c-827d-e96e46204610",
+        "playerName": "Jiřina",
+        "questionRating": 2,
+        "answersRating": 3,
+        "judgingRating": 2,
+        "updatedAt": "2026-12-30T20:10:37.869Z"
+      }
+    ]
+  },
+  "327": {
+    "id": 327,
+    "question": "Jmenujte něco, co je na noční obloze",
+    "primarySource": "Familienduell DE (adaptace CZ)",
+    "count": 4,
+    "avgQuestion": 1.5,
+    "avgAnswers": 1.5,
+    "avgJudging": 1.5,
+    "entries": [
+      {
+        "session": "af01dcf8-f1e0-4b67-9edf-5545949b2e14",
+        "playerId": "c6c74705-7b62-447b-a1d9-8f5ab53e9818",
+        "playerName": "Sickorazz Hřibátor",
+        "questionRating": 2,
+        "answersRating": 2,
+        "judgingRating": 2,
+        "updatedAt": "2026-12-30T21:14:17.904Z"
+      },
+      {
+        "session": "af01dcf8-f1e0-4b67-9edf-5545949b2e14",
+        "playerId": "7b9608d6-2262-4ceb-aab1-4daaa95dd809",
+        "playerName": "Hani",
+        "questionRating": 2,
+        "answersRating": 2,
+        "judgingRating": 2,
+        "updatedAt": "2026-12-30T21:14:21.373Z"
+      },
+      {
+        "session": "af01dcf8-f1e0-4b67-9edf-5545949b2e14",
+        "playerId": "5190eccc-dc5b-4c9d-ac29-ed7a86880378",
+        "playerName": "Jiřina",
+        "questionRating": 1,
+        "answersRating": 1,
+        "judgingRating": 1,
+        "updatedAt": "2026-12-30T21:14:21.553Z"
+      },
+      {
+        "session": "af01dcf8-f1e0-4b67-9edf-5545949b2e14",
+        "playerId": "e55a419e-3ad5-4883-8451-1fb05104da37",
+        "playerName": "Max otto von stierli",
+        "questionRating": 1,
+        "answersRating": 1,
+        "judgingRating": 1,
+        "updatedAt": "2026-12-30T21:14:24.779Z"
+      }
+    ]
+  },
+  "343": {
+    "id": 343,
+    "question": "Kterou věc používají lidé hlavně jen jednou za rok?",
+    "primarySource": "5 proti 5 SK/CZ (adaptace)",
+    "count": 3,
+    "avgQuestion": 3.67,
+    "avgAnswers": 4.33,
+    "avgJudging": 2.67,
+    "entries": [
+      {
+        "session": "af01dcf8-f1e0-4b67-9edf-5545949b2e14",
+        "playerId": "5190eccc-dc5b-4c9d-ac29-ed7a86880378",
+        "playerName": "Jiřina",
+        "questionRating": 3,
+        "answersRating": 5,
+        "judgingRating": 2,
+        "updatedAt": "2026-12-30T21:18:34.074Z"
+      },
+      {
+        "session": "af01dcf8-f1e0-4b67-9edf-5545949b2e14",
+        "playerId": "c6c74705-7b62-447b-a1d9-8f5ab53e9818",
+        "playerName": "Sickorazz Hřibátor",
+        "questionRating": 4,
+        "answersRating": 4,
+        "judgingRating": 2,
+        "updatedAt": "2026-12-30T21:18:33.698Z"
+      },
+      {
+        "session": "af01dcf8-f1e0-4b67-9edf-5545949b2e14",
+        "playerId": "7b9608d6-2262-4ceb-aab1-4daaa95dd809",
+        "playerName": "Hani",
+        "questionRating": 4,
+        "answersRating": 4,
+        "judgingRating": 4,
+        "updatedAt": "2026-12-30T21:18:34.126Z"
+      }
+    ]
+  },
+  "364": {
+    "id": 364,
+    "question": "Jaký český dárek vozí Češi nejčastěji přátelům do ciziny?",
+    "primarySource": "Vyplňto.cz — veřejné průzkumy",
+    "count": 3,
+    "avgQuestion": 2,
+    "avgAnswers": 3.5,
+    "entries": [
+      {
+        "session": "814e220d-489c-4ab6-b341-4d08148a1d4c",
+        "playerId": "7cbeb0ad-faf8-4658-997f-ba912d3311b6",
+        "playerName": "Hani",
+        "questionRating": 3,
+        "answersRating": 3,
+        "updatedAt": "2026-12-30T18:06:55.317Z"
+      },
+      {
+        "session": "814e220d-489c-4ab6-b341-4d08148a1d4c",
+        "playerId": "fb1b5063-9a24-40b7-8dc0-280df720ffc6",
+        "playerName": "Max otto von stierli",
+        "questionRating": 1,
+        "answersRating": 4,
+        "updatedAt": "2026-12-30T18:06:59.147Z"
+      },
+      {
+        "session": "814e220d-489c-4ab6-b341-4d08148a1d4c",
+        "playerId": "02dac1b2-568c-4b36-bbf6-44154d5a341f",
+        "playerName": "Jiřina",
+        "questionRating": 2,
+        "answersRating": null,
+        "updatedAt": "2026-12-30T18:07:04.317Z"
+      }
+    ]
+  },
+  "370": {
+    "id": 370,
+    "question": "Co Češi nejčastěji fotí na dovolené?",
+    "primarySource": "Vyplňto.cz — veřejné průzkumy",
+    "count": 1,
+    "avgQuestion": 1,
+    "avgAnswers": 1,
+    "avgJudging": 1,
+    "entries": [
+      {
+        "session": "e7da8acb-25f5-4220-b8fd-99d20d9d5a9b",
+        "playerId": "5190eccc-dc5b-4c9d-ac29-ed7a86880378",
+        "playerName": "Jiřina",
+        "questionRating": 1,
+        "answersRating": 1,
+        "judgingRating": 1,
+        "updatedAt": "2026-12-30T20:53:09.972Z"
+      }
+    ]
+  },
+  "375": {
+    "id": 375,
+    "question": "Který e-shop používají Češi nejčastěji?",
+    "primarySource": "Kupi.cz / Slevomat / Heureka",
+    "count": 3,
+    "avgQuestion": 1.67,
+    "avgAnswers": 1.67,
+    "entries": [
+      {
+        "session": "d3c468a6-2e65-43fb-ac3a-4cfcaf991e01",
+        "playerId": "d78a36d0-2501-4487-b303-a36df5cb586a",
+        "playerName": "Jiřina",
+        "questionRating": 1,
+        "answersRating": 1,
+        "updatedAt": "2026-12-29T12:06:56.568Z"
+      },
+      {
+        "session": "d3c468a6-2e65-43fb-ac3a-4cfcaf991e01",
+        "playerId": "5645a1ef-90ec-40f2-a6b6-dc460ef2c9d6",
+        "playerName": "Max otto von stierli",
+        "questionRating": 2,
+        "answersRating": 2,
+        "updatedAt": "2026-12-29T12:06:57.797Z"
+      },
+      {
+        "session": "d3c468a6-2e65-43fb-ac3a-4cfcaf991e01",
+        "playerId": "4adbfa88-4b68-4633-8656-5e3d8f7aa010",
+        "playerName": "Sickorazz Hřibátor",
+        "questionRating": 2,
+        "answersRating": 2,
+        "updatedAt": "2026-12-29T12:07:02.202Z"
+      }
+    ]
+  },
+  "406": {
+    "id": 406,
+    "question": "Jaký panák si Češi nejčastěji dají jako „poslední na cestu“ před odchodem z hospody?",
+    "primarySource": "r/czech — Reddit ankety",
+    "count": 3,
+    "avgQuestion": 1.67,
+    "avgAnswers": 2,
+    "entries": [
+      {
+        "session": "9b8d3e2f-1925-44b3-933c-e4671b2abd75",
+        "playerId": "02dac1b2-568c-4b36-bbf6-44154d5a341f",
+        "playerName": "Jiřina",
+        "questionRating": 2,
+        "answersRating": 2,
+        "updatedAt": "2026-12-30T18:14:22.810Z"
+      },
+      {
+        "session": "9b8d3e2f-1925-44b3-933c-e4671b2abd75",
+        "playerId": "7cbeb0ad-faf8-4658-997f-ba912d3311b6",
+        "playerName": "Hani",
+        "questionRating": 2,
+        "answersRating": 2,
+        "updatedAt": "2026-12-30T18:13:57.851Z"
+      },
+      {
+        "session": "9b8d3e2f-1925-44b3-933c-e4671b2abd75",
+        "playerId": "fb1b5063-9a24-40b7-8dc0-280df720ffc6",
+        "playerName": "Max otto von stierli",
+        "questionRating": 1,
+        "answersRating": 2,
+        "updatedAt": "2026-12-30T18:14:36.584Z"
+      }
+    ]
+  },
+  "411": {
+    "id": 411,
+    "question": "Co nejčastěji najdete ráno v obýváku po velké domácí párty?",
+    "primarySource": "r/czech — Reddit ankety",
+    "count": 2,
+    "avgQuestion": 2.5,
+    "avgAnswers": 3,
+    "entries": [
+      {
+        "session": "814e220d-489c-4ab6-b341-4d08148a1d4c",
+        "playerId": "7cbeb0ad-faf8-4658-997f-ba912d3311b6",
+        "playerName": "Hani",
+        "questionRating": 3,
+        "answersRating": 3,
+        "updatedAt": "2026-12-30T18:04:45.640Z"
+      },
+      {
+        "session": "814e220d-489c-4ab6-b341-4d08148a1d4c",
+        "playerId": "02dac1b2-568c-4b36-bbf6-44154d5a341f",
+        "playerName": "Jiřina",
+        "questionRating": 2,
+        "answersRating": 3,
+        "updatedAt": "2026-12-30T18:04:52.157Z"
+      }
+    ]
+  },
+  "412": {
+    "id": 412,
+    "question": "Která věta v hospodě spolehlivě znamená, že se domů půjde až nad ránem?",
+    "primarySource": "r/czech — Reddit ankety",
+    "count": 2,
+    "avgQuestion": 2.5,
+    "avgAnswers": 3,
+    "entries": [
+      {
+        "session": "9b8d3e2f-1925-44b3-933c-e4671b2abd75",
+        "playerId": "02dac1b2-568c-4b36-bbf6-44154d5a341f",
+        "playerName": "Jiřina",
+        "questionRating": 2,
+        "answersRating": 3,
+        "updatedAt": "2026-12-30T18:18:26.933Z"
+      },
+      {
+        "session": "9b8d3e2f-1925-44b3-933c-e4671b2abd75",
+        "playerId": "7cbeb0ad-faf8-4658-997f-ba912d3311b6",
+        "playerName": "Hani",
+        "questionRating": 3,
+        "answersRating": 3,
+        "updatedAt": "2026-12-30T18:18:27.697Z"
+      }
+    ]
+  },
+  "430": {
+    "id": 430,
+    "question": "Jaká věc spolehlivě rozdělí partu kamarádů při plánování společného víkendu?",
+    "primarySource": "r/czech — Reddit ankety",
+    "count": 3,
+    "avgQuestion": 2.67,
+    "avgAnswers": 3,
+    "entries": [
+      {
+        "session": "e8f287f2-1c60-4fdc-84ca-5f9efb537b78",
+        "playerId": "d78a36d0-2501-4487-b303-a36df5cb586a",
+        "playerName": "Jiřina",
+        "questionRating": 3,
+        "answersRating": 3,
+        "updatedAt": "2026-12-29T12:03:22.860Z"
+      },
+      {
+        "session": "e8f287f2-1c60-4fdc-84ca-5f9efb537b78",
+        "playerId": "4adbfa88-4b68-4633-8656-5e3d8f7aa010",
+        "playerName": "Sickorazz Hřibátor",
+        "questionRating": 3,
+        "answersRating": 3,
+        "updatedAt": "2026-12-29T12:03:23.488Z"
+      },
+      {
+        "session": "e8f287f2-1c60-4fdc-84ca-5f9efb537b78",
+        "playerId": "5645a1ef-90ec-40f2-a6b6-dc460ef2c9d6",
+        "playerName": "Max otto von stierli",
+        "questionRating": 2,
+        "answersRating": 3,
+        "updatedAt": "2026-12-29T12:03:26.659Z"
+      }
+    ]
+  },
+  "433": {
+    "id": 433,
+    "question": "Co si lidé nejčastěji řeknou v duchu v kabince při zkoušení oblečení?",
+    "primarySource": "r/czech — Reddit ankety",
+    "count": 3,
+    "avgQuestion": 2.67,
+    "avgAnswers": 4.33,
+    "avgJudging": 3,
+    "entries": [
+      {
+        "session": "ee7045eb-e15e-4788-ac02-e207300248b6",
+        "playerId": "5190eccc-dc5b-4c9d-ac29-ed7a86880378",
+        "playerName": "Jiřina",
+        "questionRating": 3,
+        "answersRating": 5,
+        "judgingRating": 4,
+        "updatedAt": "2026-12-30T21:21:59.640Z"
+      },
+      {
+        "session": "ee7045eb-e15e-4788-ac02-e207300248b6",
+        "playerId": "c6c74705-7b62-447b-a1d9-8f5ab53e9818",
+        "playerName": "Sickorazz Hřibátor",
+        "questionRating": 2,
+        "answersRating": 5,
+        "judgingRating": 2,
+        "updatedAt": "2026-12-30T21:22:03.423Z"
+      },
+      {
+        "session": "ee7045eb-e15e-4788-ac02-e207300248b6",
+        "playerId": "7b9608d6-2262-4ceb-aab1-4daaa95dd809",
+        "playerName": "Hani",
+        "questionRating": 3,
+        "answersRating": 3,
+        "judgingRating": 3,
+        "updatedAt": "2026-12-30T21:22:04.182Z"
+      }
+    ]
+  },
+  "462": {
+    "id": 462,
+    "question": "Jaký sýr znají a kupují lidé snad po celé Evropě?",
+    "primarySource": "r/AskEurope — Reddit",
+    "count": 3,
+    "avgQuestion": 1.33,
+    "avgAnswers": 1.33,
+    "entries": [
+      {
+        "session": "9b8d3e2f-1925-44b3-933c-e4671b2abd75",
+        "playerId": "02dac1b2-568c-4b36-bbf6-44154d5a341f",
+        "playerName": "Jiřina",
+        "questionRating": 2,
+        "answersRating": 1,
+        "updatedAt": "2026-12-30T18:21:20.610Z"
+      },
+      {
+        "session": "9b8d3e2f-1925-44b3-933c-e4671b2abd75",
+        "playerId": "7cbeb0ad-faf8-4658-997f-ba912d3311b6",
+        "playerName": "Hani",
+        "questionRating": 1,
+        "answersRating": 1,
+        "updatedAt": "2026-12-30T18:21:25.389Z"
+      },
+      {
+        "session": "9b8d3e2f-1925-44b3-933c-e4671b2abd75",
+        "playerId": "fb1b5063-9a24-40b7-8dc0-280df720ffc6",
+        "playerName": "Max otto von stierli",
+        "questionRating": 1,
+        "answersRating": 2,
+        "updatedAt": "2026-12-30T18:21:47.787Z"
+      }
+    ]
+  },
+  "469": {
+    "id": 469,
+    "question": "Který domácí zvyk připadá cizincům z Británie nebo USA v Česku nejzvláštnější?",
+    "primarySource": "r/AskEurope — Reddit",
+    "count": 3,
+    "avgQuestion": 4.33,
+    "avgAnswers": 4.33,
+    "avgJudging": 4,
+    "entries": [
+      {
+        "session": "af01dcf8-f1e0-4b67-9edf-5545949b2e14",
+        "playerId": "5190eccc-dc5b-4c9d-ac29-ed7a86880378",
+        "playerName": "Jiřina",
+        "questionRating": 5,
+        "answersRating": 5,
+        "judgingRating": 4,
+        "updatedAt": "2026-12-30T21:11:06.863Z"
+      },
+      {
+        "session": "af01dcf8-f1e0-4b67-9edf-5545949b2e14",
+        "playerId": "c6c74705-7b62-447b-a1d9-8f5ab53e9818",
+        "playerName": "Sickorazz Hřibátor",
+        "questionRating": 4,
+        "answersRating": 4,
+        "judgingRating": 4,
+        "updatedAt": "2026-12-30T21:11:06.325Z"
+      },
+      {
+        "session": "af01dcf8-f1e0-4b67-9edf-5545949b2e14",
+        "playerId": "7b9608d6-2262-4ceb-aab1-4daaa95dd809",
+        "playerName": "Hani",
+        "questionRating": 4,
+        "answersRating": 4,
+        "judgingRating": 4,
+        "updatedAt": "2026-12-30T21:11:05.302Z"
+      }
+    ]
+  },
+  "481": {
+    "id": 481,
+    "question": "Co děláte v zimě, když venku mrzne a nechce se vám vystrčit nos z bytu?",
+    "primarySource": "r/FragReddit DE — Reddit",
+    "count": 4,
+    "avgQuestion": 2.25,
+    "avgAnswers": 2.75,
+    "avgJudging": 2,
+    "entries": [
+      {
+        "session": "ba70f5b3-6e09-4cad-82a8-cc06cb1f5378",
+        "playerId": "b6c6f68b-5641-4d3c-827d-e96e46204610",
+        "playerName": "Jiřina",
+        "questionRating": 2,
+        "answersRating": 3,
+        "judgingRating": 1,
+        "updatedAt": "2026-12-30T20:27:51.585Z"
+      },
+      {
+        "session": "ba70f5b3-6e09-4cad-82a8-cc06cb1f5378",
+        "playerId": "0542cfa4-f008-42d5-bf82-52eef432dbd6",
+        "playerName": "Hani",
+        "questionRating": 3,
+        "answersRating": 3,
+        "judgingRating": 3,
+        "updatedAt": "2026-12-30T20:27:51.229Z"
+      },
+      {
+        "session": "ba70f5b3-6e09-4cad-82a8-cc06cb1f5378",
+        "playerId": "bdf943c0-f7de-4be6-bbbf-763c9cb1c01c",
+        "playerName": "Sickorazz Hřibátor",
+        "questionRating": 3,
+        "answersRating": 3,
+        "judgingRating": 2,
+        "updatedAt": "2026-12-30T20:27:50.972Z"
+      },
+      {
+        "session": "ba70f5b3-6e09-4cad-82a8-cc06cb1f5378",
+        "playerId": "4429c619-f88d-4bd2-9ba1-3b0a86667f6c",
+        "playerName": "Max otto von stierli",
+        "questionRating": 1,
+        "answersRating": 2,
+        "judgingRating": null,
+        "updatedAt": "2026-12-30T20:27:53.206Z"
+      }
+    ]
+  },
+  "494": {
+    "id": 494,
+    "question": "Co lidé nejčastěji dělají ve výtahu, když jedou s cizími lidmi?",
+    "primarySource": "r/FragReddit DE — Reddit",
+    "count": 3,
+    "avgQuestion": 1.33,
+    "avgAnswers": 2,
+    "entries": [
+      {
+        "session": "814e220d-489c-4ab6-b341-4d08148a1d4c",
+        "playerId": "7cbeb0ad-faf8-4658-997f-ba912d3311b6",
+        "playerName": "Hani",
+        "questionRating": 2,
+        "answersRating": 2,
+        "updatedAt": "2026-12-30T18:01:24.338Z"
+      },
+      {
+        "session": "814e220d-489c-4ab6-b341-4d08148a1d4c",
+        "playerId": "02dac1b2-568c-4b36-bbf6-44154d5a341f",
+        "playerName": "Jiřina",
+        "questionRating": 1,
+        "answersRating": 2,
+        "updatedAt": "2026-12-30T18:01:27.405Z"
+      },
+      {
+        "session": "814e220d-489c-4ab6-b341-4d08148a1d4c",
+        "playerId": "fb1b5063-9a24-40b7-8dc0-280df720ffc6",
+        "playerName": "Max otto von stierli",
+        "questionRating": 1,
+        "answersRating": 2,
+        "updatedAt": "2026-12-30T18:01:30.755Z"
+      }
+    ]
+  },
+  "499": {
+    "id": 499,
+    "question": "Jakou věcí dokáže cizí divák spolehlivě zkazit večer v kině nebo divadle?",
+    "primarySource": "r/FragReddit DE — Reddit",
+    "count": 3,
+    "avgQuestion": 1.33,
+    "avgAnswers": 3.33,
+    "entries": [
+      {
+        "session": "e8f287f2-1c60-4fdc-84ca-5f9efb537b78",
+        "playerId": "d78a36d0-2501-4487-b303-a36df5cb586a",
+        "playerName": "Jiřina",
+        "questionRating": 1,
+        "answersRating": 3,
+        "updatedAt": "2026-12-29T11:59:04.360Z"
+      },
+      {
+        "session": "e8f287f2-1c60-4fdc-84ca-5f9efb537b78",
+        "playerId": "5645a1ef-90ec-40f2-a6b6-dc460ef2c9d6",
+        "playerName": "Max otto von stierli",
+        "questionRating": 1,
+        "answersRating": 3,
+        "updatedAt": "2026-12-29T11:59:05.411Z"
+      },
+      {
+        "session": "e8f287f2-1c60-4fdc-84ca-5f9efb537b78",
+        "playerId": "4adbfa88-4b68-4633-8656-5e3d8f7aa010",
+        "playerName": "Sickorazz Hřibátor",
+        "questionRating": 2,
+        "answersRating": 4,
+        "updatedAt": "2026-12-29T11:59:06.363Z"
+      }
+    ]
+  },
+  "536": {
+    "id": 536,
+    "question": "Kam Češi nejčastěji vyrážejí na jednodenní víkendový výlet?",
+    "primarySource": "Kudy z nudy / Vyplňto.cz",
+    "count": 3,
+    "avgQuestion": 2,
+    "avgAnswers": 3.33,
+    "entries": [
+      {
+        "session": "814e220d-489c-4ab6-b341-4d08148a1d4c",
+        "playerId": "7cbeb0ad-faf8-4658-997f-ba912d3311b6",
+        "playerName": "Hani",
+        "questionRating": 3,
+        "answersRating": 3,
+        "updatedAt": "2026-12-30T17:56:50.835Z"
+      },
+      {
+        "session": "814e220d-489c-4ab6-b341-4d08148a1d4c",
+        "playerId": "02dac1b2-568c-4b36-bbf6-44154d5a341f",
+        "playerName": "Jiřina",
+        "questionRating": 2,
+        "answersRating": 4,
+        "updatedAt": "2026-12-30T17:56:51.601Z"
+      },
+      {
+        "session": "814e220d-489c-4ab6-b341-4d08148a1d4c",
+        "playerId": "fb1b5063-9a24-40b7-8dc0-280df720ffc6",
+        "playerName": "Max otto von stierli",
+        "questionRating": 1,
+        "answersRating": 3,
+        "updatedAt": "2026-12-30T17:56:51.591Z"
+      }
+    ]
+  },
+  "539": {
+    "id": 539,
+    "question": "Na co si Češi podle bankovních průzkumů nejčastěji berou půjčku?",
+    "primarySource": "Ipsos pro ČBA / Home Credit",
+    "count": 1,
+    "avgQuestion": 1,
+    "avgAnswers": 1,
+    "entries": [
+      {
+        "session": "8eb8b82a-1779-4ee3-8a89-103a5aa4a524",
+        "playerId": "7185f03e-46b5-4b07-aad8-461fc7808ee1",
+        "playerName": "Jiřina Pazderny",
+        "questionRating": 1,
+        "answersRating": 1,
+        "updatedAt": "2026-12-28T20:02:59.639Z"
+      }
+    ]
+  },
+  "542": {
+    "id": 542,
+    "question": "Jakého domácího mazlíčka mají Češi doma nejčastěji?",
+    "primarySource": "ČSÚ / Ipsos ČR",
+    "count": 3,
+    "avgQuestion": 1,
+    "avgAnswers": 1,
+    "entries": [
+      {
+        "session": "d3c468a6-2e65-43fb-ac3a-4cfcaf991e01",
+        "playerId": "d78a36d0-2501-4487-b303-a36df5cb586a",
+        "playerName": "Jiřina",
+        "questionRating": 1,
+        "answersRating": 1,
+        "updatedAt": "2026-12-29T12:12:35.219Z"
+      },
+      {
+        "session": "d3c468a6-2e65-43fb-ac3a-4cfcaf991e01",
+        "playerId": "4adbfa88-4b68-4633-8656-5e3d8f7aa010",
+        "playerName": "Sickorazz Hřibátor",
+        "questionRating": 1,
+        "answersRating": 1,
+        "updatedAt": "2026-12-29T12:12:37.485Z"
+      },
+      {
+        "session": "d3c468a6-2e65-43fb-ac3a-4cfcaf991e01",
+        "playerId": "5645a1ef-90ec-40f2-a6b6-dc460ef2c9d6",
+        "playerName": "Max otto von stierli",
+        "questionRating": null,
+        "answersRating": 1,
+        "updatedAt": "2026-12-29T12:12:38.295Z"
+      }
+    ]
+  },
+  "565": {
+    "id": 565,
+    "question": "Jaké zvíře nejčastěji uvidíte v české pohádce?",
+    "primarySource": "Co na to Češi / 5 proti 5",
+    "count": 3,
+    "avgQuestion": 1.33,
+    "avgAnswers": 1.67,
+    "entries": [
+      {
+        "session": "e8f287f2-1c60-4fdc-84ca-5f9efb537b78",
+        "playerId": "d78a36d0-2501-4487-b303-a36df5cb586a",
+        "playerName": "Jiřina",
+        "questionRating": 1,
+        "answersRating": 2,
+        "updatedAt": "2026-12-29T11:55:05.785Z"
+      },
+      {
+        "session": "e8f287f2-1c60-4fdc-84ca-5f9efb537b78",
+        "playerId": "5645a1ef-90ec-40f2-a6b6-dc460ef2c9d6",
+        "playerName": "Max otto von stierli",
+        "questionRating": 1,
+        "answersRating": 2,
+        "updatedAt": "2026-12-29T11:55:08.972Z"
+      },
+      {
+        "session": "e8f287f2-1c60-4fdc-84ca-5f9efb537b78",
+        "playerId": "4adbfa88-4b68-4633-8656-5e3d8f7aa010",
+        "playerName": "Sickorazz Hřibátor",
+        "questionRating": 2,
+        "answersRating": 1,
+        "updatedAt": "2026-12-29T11:55:10.496Z"
+      }
+    ]
+  },
+  "568": {
+    "id": 568,
+    "question": "Co lidé dělají, když stojí v dlouhé frontě u pokladny?",
+    "primarySource": "Vyplňto.cz / Co na to Češi",
+    "count": 2,
+    "avgQuestion": 2,
+    "avgAnswers": 2,
+    "avgJudging": 2,
+    "entries": [
+      {
+        "session": "e7da8acb-25f5-4220-b8fd-99d20d9d5a9b",
+        "playerId": "5190eccc-dc5b-4c9d-ac29-ed7a86880378",
+        "playerName": "Jiřina",
+        "questionRating": 1,
+        "answersRating": 1,
+        "judgingRating": 1,
+        "updatedAt": "2026-12-30T21:01:07.748Z"
+      },
+      {
+        "session": "e7da8acb-25f5-4220-b8fd-99d20d9d5a9b",
+        "playerId": "7b9608d6-2262-4ceb-aab1-4daaa95dd809",
+        "playerName": "Hani",
+        "questionRating": 3,
+        "answersRating": 3,
+        "judgingRating": 3,
+        "updatedAt": "2026-12-30T21:01:07.266Z"
+      }
+    ]
+  },
+  "576": {
+    "id": 576,
+    "question": "Kterou pohádkovou postavu zná v Česku úplně každé dítě?",
+    "primarySource": "ČSFD / Rodinné ankety",
+    "count": 3,
+    "avgQuestion": 3,
+    "avgAnswers": 3.67,
+    "entries": [
+      {
+        "session": "d3c468a6-2e65-43fb-ac3a-4cfcaf991e01",
+        "playerId": "d78a36d0-2501-4487-b303-a36df5cb586a",
+        "playerName": "Jiřina",
+        "questionRating": 3,
+        "answersRating": 3,
+        "updatedAt": "2026-12-29T12:11:23.329Z"
+      },
+      {
+        "session": "d3c468a6-2e65-43fb-ac3a-4cfcaf991e01",
+        "playerId": "4adbfa88-4b68-4633-8656-5e3d8f7aa010",
+        "playerName": "Sickorazz Hřibátor",
+        "questionRating": 2,
+        "answersRating": 4,
+        "updatedAt": "2026-12-29T12:11:26.793Z"
+      },
+      {
+        "session": "d3c468a6-2e65-43fb-ac3a-4cfcaf991e01",
+        "playerId": "5645a1ef-90ec-40f2-a6b6-dc460ef2c9d6",
+        "playerName": "Max otto von stierli",
+        "questionRating": 4,
+        "answersRating": 4,
+        "updatedAt": "2026-12-29T12:11:31.008Z"
+      }
+    ]
+  },
+  "579": {
+    "id": 579,
+    "question": "Co si lidé nejčastěji kupují v kině před začátkem filmu?",
+    "primarySource": "Vyplňto.cz / 5 proti 5",
+    "count": 4,
+    "avgQuestion": 1.25,
+    "avgAnswers": 1.25,
+    "avgJudging": 1.25,
+    "entries": [
+      {
+        "session": "ba70f5b3-6e09-4cad-82a8-cc06cb1f5378",
+        "playerId": "b6c6f68b-5641-4d3c-827d-e96e46204610",
+        "playerName": "Jiřina",
+        "questionRating": 1,
+        "answersRating": 1,
+        "judgingRating": 1,
+        "updatedAt": "2026-12-30T20:16:11.844Z"
+      },
+      {
+        "session": "ba70f5b3-6e09-4cad-82a8-cc06cb1f5378",
+        "playerId": "0542cfa4-f008-42d5-bf82-52eef432dbd6",
+        "playerName": "Hani",
+        "questionRating": 1,
+        "answersRating": 1,
+        "judgingRating": 1,
+        "updatedAt": "2026-12-30T20:16:12.167Z"
+      },
+      {
+        "session": "ba70f5b3-6e09-4cad-82a8-cc06cb1f5378",
+        "playerId": "bdf943c0-f7de-4be6-bbbf-763c9cb1c01c",
+        "playerName": "Sickorazz Hřibátor",
+        "questionRating": 2,
+        "answersRating": 2,
+        "judgingRating": 2,
+        "updatedAt": "2026-12-30T20:16:15.428Z"
+      },
+      {
+        "session": "ba70f5b3-6e09-4cad-82a8-cc06cb1f5378",
+        "playerId": "4429c619-f88d-4bd2-9ba1-3b0a86667f6c",
+        "playerName": "Max otto von stierli",
+        "questionRating": 1,
+        "answersRating": 1,
+        "judgingRating": 1,
+        "updatedAt": "2026-12-30T20:16:20.840Z"
+      }
+    ]
+  },
+  "600": {
+    "id": 600,
+    "question": "Jaké místo v bytě se podle lidí uklízí nejhůř?",
+    "primarySource": "Vyplňto.cz / 5 proti 5",
+    "count": 3,
+    "avgQuestion": 1.33,
+    "avgAnswers": 2.67,
+    "entries": [
+      {
+        "session": "e8f287f2-1c60-4fdc-84ca-5f9efb537b78",
+        "playerId": "d78a36d0-2501-4487-b303-a36df5cb586a",
+        "playerName": "Jiřina",
+        "questionRating": 1,
+        "answersRating": 1,
+        "updatedAt": "2026-12-29T12:00:10.549Z"
+      },
+      {
+        "session": "e8f287f2-1c60-4fdc-84ca-5f9efb537b78",
+        "playerId": "4adbfa88-4b68-4633-8656-5e3d8f7aa010",
+        "playerName": "Sickorazz Hřibátor",
+        "questionRating": 2,
+        "answersRating": 5,
+        "updatedAt": "2026-12-29T12:00:19.863Z"
+      },
+      {
+        "session": "e8f287f2-1c60-4fdc-84ca-5f9efb537b78",
+        "playerId": "5645a1ef-90ec-40f2-a6b6-dc460ef2c9d6",
+        "playerName": "Max otto von stierli",
+        "questionRating": 1,
+        "answersRating": 2,
+        "updatedAt": "2026-12-29T12:00:20.943Z"
+      }
+    ]
+  },
+  "609": {
+    "id": 609,
+    "question": "Který český hrad nebo zámek je podle lidí nejznámější?",
+    "primarySource": "CzechTourism / Kudy z nudy",
+    "count": 4,
+    "avgQuestion": 1.75,
+    "avgAnswers": 1.75,
+    "avgJudging": 2.33,
+    "entries": [
+      {
+        "session": "ee7045eb-e15e-4788-ac02-e207300248b6",
+        "playerId": "7b9608d6-2262-4ceb-aab1-4daaa95dd809",
+        "playerName": "Hani",
+        "questionRating": 3,
+        "answersRating": 3,
+        "judgingRating": 3,
+        "updatedAt": "2026-12-30T21:23:35.925Z"
+      },
+      {
+        "session": "ee7045eb-e15e-4788-ac02-e207300248b6",
+        "playerId": "5190eccc-dc5b-4c9d-ac29-ed7a86880378",
+        "playerName": "Jiřina",
+        "questionRating": 1,
+        "answersRating": 1,
+        "judgingRating": 1,
+        "updatedAt": "2026-12-30T21:23:36.850Z"
+      },
+      {
+        "session": "ee7045eb-e15e-4788-ac02-e207300248b6",
+        "playerId": "c6c74705-7b62-447b-a1d9-8f5ab53e9818",
+        "playerName": "Sickorazz Hřibátor",
+        "questionRating": 2,
+        "answersRating": 2,
+        "judgingRating": 3,
+        "updatedAt": "2026-12-30T21:23:39.562Z"
+      },
+      {
+        "session": "ee7045eb-e15e-4788-ac02-e207300248b6",
+        "playerId": "e55a419e-3ad5-4883-8451-1fb05104da37",
+        "playerName": "Max otto von stierli",
+        "questionRating": 1,
+        "answersRating": 1,
+        "judgingRating": null,
+        "updatedAt": "2026-12-30T21:24:01.284Z"
+      }
+    ]
+  }
+}

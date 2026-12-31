@@ -1,0 +1,2246 @@
+{
+  "updatedAt": "2026-12-30T21:25:48.478Z",
+  "summary": {
+    "totalPlays": 253,
+    "uniqueTexts": 248,
+    "byVoice": {
+      "piper_offline": 95,
+      "antonin_edge": 76,
+      "tomi_mp3": 82
+    }
+  },
+  "entries": {
+    "piper_offline::Ozzáku, jak to, že nejsi v krámě? Mám polední pauzu! Vždyť je půl pátý! Tak snad vy nemáte pauzu i na mozek — otázka běží!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Ozzáku, jak to, že nejsi v krámě? Mám polední pauzu! Vždyť je půl pátý! Tak snad vy nemáte pauzu i na mozek — otázka běží!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-28T15:09:12.054Z",
+      "lastPlayedAt": "2026-12-28T15:09:12.054Z"
+    },
+    "antonin_edge::Co dělají lidé nejčastěji v pátek večer po práci?": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Co dělají lidé nejčastěji v pátek večer po práci?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-28T15:09:13.248Z",
+      "lastPlayedAt": "2026-12-28T15:09:13.248Z"
+    },
+    "piper_offline::Teď jde do tuhého víc než při vánočním řezání kapra pilou.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Teď jde do tuhého víc než při vánočním řezání kapra pilou.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-28T15:09:33.341Z",
+      "lastPlayedAt": "2026-12-28T15:09:33.341Z"
+    },
+    "antonin_edge::Do cílové pásky chybí 1!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Do cílové pásky chybí 1!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-28T15:09:35.530Z",
+      "lastPlayedAt": "2026-12-28T15:09:35.530Z"
+    },
+    "piper_offline::Už se to točí rychleji než deska Rolling Stones v Ozzákově obýváku. Pozor, čteme zadání!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Už se to točí rychleji než deska Rolling Stones v Ozzákově obýváku. Pozor, čteme zadání!",
+      "count": 2,
+      "firstPlayedAt": "2026-12-28T15:09:41.317Z",
+      "lastPlayedAt": "2026-12-28T20:02:05.054Z"
+    },
+    "antonin_edge::Co si Češi nejčastěji dávají na chleba k snídani?": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Co si Češi nejčastěji dávají na chleba k snídani?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-28T15:09:44.284Z",
+      "lastPlayedAt": "2026-12-28T15:09:44.284Z"
+    },
+    "piper_offline::Výtečně, máte to v kapse! Jak říká Iva, někdy je lepší jistota než vybírat dárek podle Lexy.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Výtečně, máte to v kapse! Jak říká Iva, někdy je lepší jistota než vybírat dárek podle Lexy.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-28T15:09:58.279Z",
+      "lastPlayedAt": "2026-12-28T15:09:58.279Z"
+    },
+    "piper_offline::Dámy a pánové, je konec hry! Tohle byl větší zážitek než poslouchat Rolling Stones z prasklých beden.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Dámy a pánové, je konec hry! Tohle byl větší zážitek než poslouchat Rolling Stones z prasklých beden.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-28T15:10:10.512Z",
+      "lastPlayedAt": "2026-12-28T15:10:10.512Z"
+    },
+    "piper_offline::Marek Vašut by řekl, ber, dokud je štěstí blbý! Tak neváhejte, otázka právě startuje.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Marek Vašut by řekl, ber, dokud je štěstí blbý! Tak neváhejte, otázka právě startuje.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-28T15:10:53.818Z",
+      "lastPlayedAt": "2026-12-28T15:10:53.818Z"
+    },
+    "piper_offline::Co lidi nejvíc vytáčí na eskalátorech v metru nebo nákupním centru?": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Co lidi nejvíc vytáčí na eskalátorech v metru nebo nákupním centru?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-28T15:10:53.867Z",
+      "lastPlayedAt": "2026-12-28T15:10:53.867Z"
+    },
+    "piper_offline::Na počasí se vymlouvají jen silničáři a já, když se mi zničí ofina v dešti! Tady ti ale žádná předpověď nepomůže — nula!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Na počasí se vymlouvají jen silničáři a já, když se mi zničí ofina v dešti! Tady ti ale žádná předpověď nepomůže — nula!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-28T15:11:26.249Z",
+      "lastPlayedAt": "2026-12-28T15:11:26.249Z"
+    },
+    "piper_offline::A opona padá! Vítěz bere zlatou desku, poražení dostanou sušenku ke kafi a moje upřímné objetí.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "A opona padá! Vítěz bere zlatou desku, poražení dostanou sušenku ke kafi a moje upřímné objetí.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-28T15:11:46.910Z",
+      "lastPlayedAt": "2026-12-28T15:11:46.910Z"
+    },
+    "piper_offline::Hypotéka! Manželství s bankou na třicet let — a bez rozvodového řízení!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Hypotéka! Manželství s bankou na třicet let — a bez rozvodového řízení!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-28T20:02:14.761Z",
+      "lastPlayedAt": "2026-12-28T20:02:14.761Z"
+    },
+    "piper_offline::Na co si Češi podle bankovních průzkumů nejčastěji berou půjčku?": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "piper",
+      "text": "Na co si Češi podle bankovních průzkumů nejčastěji berou půjčku?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-28T20:02:17.615Z",
+      "lastPlayedAt": "2026-12-28T20:02:17.615Z"
+    },
+    "piper_offline::To mi připomíná, jak Lexa balil dárek pro Ivu do starýho letáku z Lidlu. Dobrá snaha, sváteční duch super, ale mimo tabuli!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "To mi připomíná, jak Lexa balil dárek pro Ivu do starýho letáku z Lidlu. Dobrá snaha, sváteční duch super, ale mimo tabuli!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-28T20:02:30.455Z",
+      "lastPlayedAt": "2026-12-28T20:02:30.455Z"
+    },
+    "piper_offline::Hra je u konce! Děkuju, že jste to s Tomi Pacim dotáhli až sem, to se naposledy povedlo jen Ozzákovi s mrazákem.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Hra je u konce! Děkuju, že jste to s Tomi Pacim dotáhli až sem, to se naposledy povedlo jen Ozzákovi s mrazákem.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-28T20:03:02.385Z",
+      "lastPlayedAt": "2026-12-28T20:03:02.385Z"
+    },
+    "piper_offline::Přátelé, hlavně nepijte tu vodu ze džbánu — když může být pořádná otázka! Džbán má sloužit na parádu, stejně jako my na obrazovce. Jdeme na věc!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Přátelé, hlavně nepijte tu vodu ze džbánu — když může být pořádná otázka! Džbán má sloužit na parádu, stejně jako my na obrazovce. Jdeme na věc!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T11:53:48.409Z",
+      "lastPlayedAt": "2026-12-29T11:53:48.409Z"
+    },
+    "antonin_edge::Jaké zvíře nejčastěji uvidíte v české pohádce?": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Jaké zvíře nejčastěji uvidíte v české pohádce?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T11:53:50.435Z",
+      "lastPlayedAt": "2026-12-29T11:53:50.435Z"
+    },
+    "piper_offline::Takhle spokojeně naposledy vypadala Iva, než dorazila městská policie.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Takhle spokojeně naposledy vypadala Iva, než dorazila městská policie.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T11:55:06.435Z",
+      "lastPlayedAt": "2026-12-29T11:55:06.435Z"
+    },
+    "antonin_edge::Na trůnu sedí Sickorazz Hřibátor: 39.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Na trůnu sedí Sickorazz Hřibátor: 39.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T11:55:08.460Z",
+      "lastPlayedAt": "2026-12-29T11:55:08.460Z"
+    },
+    "piper_offline::Jaké jsou nejhorší věci na bydlení s tchyní pod jednou střechou?": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Jaké jsou nejhorší věci na bydlení s tchyní pod jednou střechou?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T11:55:29.223Z",
+      "lastPlayedAt": "2026-12-29T11:55:29.223Z"
+    },
+    "piper_offline::Menší než poslední lístek salátu pro umírající želvu.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Menší než poslední lístek salátu pro umírající želvu.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T11:56:33.393Z",
+      "lastPlayedAt": "2026-12-29T11:56:33.393Z"
+    },
+    "antonin_edge::Rozdíl 15 mezi Sickorazz Hřibátor a Max otto von stierli!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Rozdíl 15 mezi Sickorazz Hřibátor a Max otto von stierli!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T11:56:36.208Z",
+      "lastPlayedAt": "2026-12-29T11:56:36.208Z"
+    },
+    "piper_offline::Co na zahradě spolehlivě ničí nervy českým zahrádkářům?": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Co na zahradě spolehlivě ničí nervy českým zahrádkářům?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T11:56:56.020Z",
+      "lastPlayedAt": "2026-12-29T11:56:56.020Z"
+    },
+    "piper_offline::Dobrodružství po kolejích! Nikdy přesně nevíte, kdy dojedete a co všechno zažijete.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Dobrodružství po kolejích! Nikdy přesně nevíte, kdy dojedete a co všechno zažijete.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T11:57:22.858Z",
+      "lastPlayedAt": "2026-12-29T11:57:22.858Z"
+    },
+    "piper_offline::Jaká je nejotravnější věc v českých vlacích (ČD)?": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Jaká je nejotravnější věc v českých vlacích (ČD)?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T11:57:22.870Z",
+      "lastPlayedAt": "2026-12-29T11:57:22.870Z"
+    },
+    "piper_offline::Zavřete oči, nadechněte se jako před slepičím tancem se skupinou Berušky a jde se na novou otázku!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Zavřete oči, nadechněte se jako před slepičím tancem se skupinou Berušky a jde se na novou otázku!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T11:57:43.859Z",
+      "lastPlayedAt": "2026-12-29T11:57:43.859Z"
+    },
+    "piper_offline::Jakou věcí dokáže cizí divák spolehlivě zkazit večer v kině nebo divadle?": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Jakou věcí dokáže cizí divák spolehlivě zkazit večer v kině nebo divadle?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T11:57:43.874Z",
+      "lastPlayedAt": "2026-12-29T11:57:43.874Z"
+    },
+    "piper_offline::To zní jak reklama na život na sídlišti bez oken. Dobrá nadsázka, ale žádnej hlas v průzkumu!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "To zní jak reklama na život na sídlišti bez oken. Dobrá nadsázka, ale žádnej hlas v průzkumu!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T11:58:02.467Z",
+      "lastPlayedAt": "2026-12-29T11:58:02.467Z"
+    },
+    "piper_offline::Tohle už je zlatá deska na spadnutí.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Tohle už je zlatá deska na spadnutí.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T11:59:03.093Z",
+      "lastPlayedAt": "2026-12-29T11:59:03.093Z"
+    },
+    "antonin_edge::Držte si klobouky, Max otto von stierli má 2 v řadě!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Držte si klobouky, Max otto von stierli má 2 v řadě!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T11:59:05.079Z",
+      "lastPlayedAt": "2026-12-29T11:59:05.079Z"
+    },
+    "antonin_edge::Jaké místo v bytě se podle lidí uklízí nejhůř?": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Jaké místo v bytě se podle lidí uklízí nejhůř?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T11:59:17.552Z",
+      "lastPlayedAt": "2026-12-29T11:59:17.552Z"
+    },
+    "piper_offline::Pecka do černého! To potěší víc než teplé lidské slovo — ba dokonce víc než čerstvý párek!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Pecka do černého! To potěší víc než teplé lidské slovo — ba dokonce víc než čerstvý párek!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T11:59:53.639Z",
+      "lastPlayedAt": "2026-12-29T11:59:53.639Z"
+    },
+    "piper_offline::Váš žolík stále čeká na svůj velký comeback, nenechte ho zreznout!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Váš žolík stále čeká na svůj velký comeback, nenechte ho zreznout!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:00:18.869Z",
+      "lastPlayedAt": "2026-12-29T12:00:18.869Z"
+    },
+    "antonin_edge::Upozornění pro Sickorazz Hřibátor, Max otto von stierli!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Upozornění pro Sickorazz Hřibátor, Max otto von stierli!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:00:20.250Z",
+      "lastPlayedAt": "2026-12-29T12:00:20.250Z"
+    },
+    "piper_offline::Nečekaný hovor od neznámého! Jaká je první česká obranná reakce?": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Nečekaný hovor od neznámého! Jaká je první česká obranná reakce?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:00:23.296Z",
+      "lastPlayedAt": "2026-12-29T12:00:23.296Z"
+    },
+    "piper_offline::Co nejčastěji dělají Češi se svým prvním telefonním podvodníkem / scammerem?": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Co nejčastěji dělají Češi se svým prvním telefonním podvodníkem / scammerem?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:00:23.304Z",
+      "lastPlayedAt": "2026-12-29T12:00:23.304Z"
+    },
+    "piper_offline::Čistý zásah, dámy a pánové! Tohle si nechám zarámovat hned vedle plakátu k písni Vsákneš se do mě jako déšť.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Čistý zásah, dámy a pánové! Tohle si nechám zarámovat hned vedle plakátu k písni Vsákneš se do mě jako déšť.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:00:54.678Z",
+      "lastPlayedAt": "2026-12-29T12:00:54.678Z"
+    },
+    "piper_offline::Trojnásobná trefa! Tomi Paci by vám za tohle udělal soukromou šňůru.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Trojnásobná trefa! Tomi Paci by vám za tohle udělal soukromou šňůru.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:01:27.138Z",
+      "lastPlayedAt": "2026-12-29T12:01:27.138Z"
+    },
+    "piper_offline::Přitáhněte opasky, bílé sako už se chystá na finále.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Přitáhněte opasky, bílé sako už se chystá na finále.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:01:50.488Z",
+      "lastPlayedAt": "2026-12-29T12:01:50.488Z"
+    },
+    "antonin_edge::Už zbývá posledních 1!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Už zbývá posledních 1!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:01:51.923Z",
+      "lastPlayedAt": "2026-12-29T12:01:51.923Z"
+    },
+    "piper_offline::Tolik lidí dneska řeší hubnutí a diety, a přitom stačí lehký mentální sprint s Tomim Pacim! Tak do toho, bez kalorické zátěže!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Tolik lidí dneska řeší hubnutí a diety, a přitom stačí lehký mentální sprint s Tomim Pacim! Tak do toho, bez kalorické zátěže!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:02:02.115Z",
+      "lastPlayedAt": "2026-12-29T12:02:02.115Z"
+    },
+    "piper_offline::Jaká věc spolehlivě rozdělí partu kamarádů při plánování společného víkendu?": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Jaká věc spolehlivě rozdělí partu kamarádů při plánování společného víkendu?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:02:02.123Z",
+      "lastPlayedAt": "2026-12-29T12:02:02.123Z"
+    },
+    "piper_offline::Zoran by tě za tohle pozval na domácí pálenku, po který nevidíš do úterý, ale Češi v průzkumu tentokrát měli čistou hlavu!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Zoran by tě za tohle pozval na domácí pálenku, po který nevidíš do úterý, ale Češi v průzkumu tentokrát měli čistou hlavu!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:02:24.157Z",
+      "lastPlayedAt": "2026-12-29T12:02:24.157Z"
+    },
+    "piper_offline::Zvláštní volba, ale sedí! Trochu jako když si koupíte vánoční dárek u benzínky, kde tankuje Ježíšek.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Zvláštní volba, ale sedí! Trochu jako když si koupíte vánoční dárek u benzínky, kde tankuje Ježíšek.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:02:24.170Z",
+      "lastPlayedAt": "2026-12-29T12:02:24.170Z"
+    },
+    "piper_offline::Gratuluju vítězi i všem odvážným! Byli jste skoro tak dobří jako já při mém legendárním pradelním tanci.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Gratuluju vítězi i všem odvážným! Byli jste skoro tak dobří jako já při mém legendárním pradelním tanci.",
+      "count": 2,
+      "firstPlayedAt": "2026-12-29T12:03:26.694Z",
+      "lastPlayedAt": "2026-12-30T18:21:23.034Z"
+    },
+    "piper_offline::Co si Češi dávají na topinku?": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Co si Češi dávají na topinku?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:04:15.651Z",
+      "lastPlayedAt": "2026-12-29T12:04:15.651Z"
+    },
+    "piper_offline::Tomi Paci musí držet linii kvůli úzkýmu bílemu saku z roku 1988, a tabule zjevně taky — tvoje bašta se tam nevešla!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Tomi Paci musí držet linii kvůli úzkýmu bílemu saku z roku 1988, a tabule zjevně taky — tvoje bašta se tam nevešla!",
+      "count": 2,
+      "firstPlayedAt": "2026-12-29T12:05:03.756Z",
+      "lastPlayedAt": "2026-12-30T18:02:41.949Z"
+    },
+    "piper_offline::Suverénní jízda, skoro jak Rolling Stones před kapelou Berušky.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Suverénní jízda, skoro jak Rolling Stones před kapelou Berušky.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:05:32.942Z",
+      "lastPlayedAt": "2026-12-29T12:05:32.942Z"
+    },
+    "antonin_edge::Sickorazz Hřibátor má náskok 65 nad Max otto von stierli!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Sickorazz Hřibátor má náskok 65 nad Max otto von stierli!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:05:34.505Z",
+      "lastPlayedAt": "2026-12-29T12:05:34.505Z"
+    },
+    "piper_offline::Který e-shop používají Češi nejčastěji?": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Který e-shop používají Češi nejčastěji?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:05:52.211Z",
+      "lastPlayedAt": "2026-12-29T12:05:52.211Z"
+    },
+    "piper_offline::Alzák! Zelený mimozemšťan, kterej křičí z televize hlasitěji než sousedova vrtačka.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Alzák! Zelený mimozemšťan, kterej křičí z televize hlasitěji než sousedova vrtačka.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:06:07.649Z",
+      "lastPlayedAt": "2026-12-29T12:06:07.649Z"
+    },
+    "piper_offline::Marek Vašut by měl radost: nejsi staromilec, seš hrdina.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Marek Vašut by měl radost: nejsi staromilec, seš hrdina.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:06:55.270Z",
+      "lastPlayedAt": "2026-12-29T12:06:55.270Z"
+    },
+    "antonin_edge::Max otto von stierli trefil 2krát v řadě!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Max otto von stierli trefil 2krát v řadě!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:06:56.452Z",
+      "lastPlayedAt": "2026-12-29T12:06:56.452Z"
+    },
+    "piper_offline::První rande! Klasika: sladký řeči, ukážu ti sbírku elpíček… a pak rychlej ústup do noci.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "První rande! Klasika: sladký řeči, ukážu ti sbírku elpíček… a pak rychlej ústup do noci.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:07:08.097Z",
+      "lastPlayedAt": "2026-12-29T12:07:08.097Z"
+    },
+    "piper_offline::Kam byste vzali protějšek na první rande?": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Kam byste vzali protějšek na první rande?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:07:08.108Z",
+      "lastPlayedAt": "2026-12-29T12:07:08.108Z"
+    },
+    "piper_offline::Restaurace! Hezké šaty, menu v ruce a tichá modlitba, ať není moc drahý víno.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Restaurace! Hezké šaty, menu v ruce a tichá modlitba, ať není moc drahý víno.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:07:21.221Z",
+      "lastPlayedAt": "2026-12-29T12:07:21.221Z"
+    },
+    "piper_offline::Kino! Velké plátno, šustící popcorn a boj o společnou opěrku na ruku.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Kino! Velké plátno, šustící popcorn a boj o společnou opěrku na ruku.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:07:50.436Z",
+      "lastPlayedAt": "2026-12-29T12:07:50.436Z"
+    },
+    "piper_offline::Ale pamatujte: pýcha předchází pád — i u mé druhé sólové desky.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Ale pamatujte: pýcha předchází pád — i u mé druhé sólové desky.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:08:07.455Z",
+      "lastPlayedAt": "2026-12-29T12:08:07.455Z"
+    },
+    "antonin_edge::Sickorazz Hřibátor vládne s výsledkem 167.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Sickorazz Hřibátor vládne s výsledkem 167.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:08:09.464Z",
+      "lastPlayedAt": "2026-12-29T12:08:09.464Z"
+    },
+    "piper_offline::Vítejte u dalšího kola, přátelé! Slíbím vám, že to bude větší pecka než můj comeback s písní Vsákneš se do mě jako déšť.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Vítejte u dalšího kola, přátelé! Slíbím vám, že to bude větší pecka než můj comeback s písní Vsákneš se do mě jako déšť.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:08:26.450Z",
+      "lastPlayedAt": "2026-12-29T12:08:26.450Z"
+    },
+    "piper_offline::Co vás jako první napadne při slově prázdniny?": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Co vás jako první napadne při slově prázdniny?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:08:26.459Z",
+      "lastPlayedAt": "2026-12-29T12:08:26.459Z"
+    },
+    "piper_offline::Co na pizzu podle lidí rozhodně nepatří?": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Co na pizzu podle lidí rozhodně nepatří?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:08:38.656Z",
+      "lastPlayedAt": "2026-12-29T12:08:38.656Z"
+    },
+    "piper_offline::Tentokrát naštěstí bez zásahu Alexis dva tisíce osm.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Tentokrát naštěstí bez zásahu Alexis dva tisíce osm.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:09:48.793Z",
+      "lastPlayedAt": "2026-12-29T12:09:48.793Z"
+    },
+    "antonin_edge::Ještě 2 a účtujeme!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Ještě 2 a účtujeme!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:09:50.254Z",
+      "lastPlayedAt": "2026-12-29T12:09:50.254Z"
+    },
+    "piper_offline::Pozor, ať vám u toho přemýšlení nezavaří hlava jak stará škodovka v kopci! Dolijte vodu, spusťte větrák a hrajeme!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Pozor, ať vám u toho přemýšlení nezavaří hlava jak stará škodovka v kopci! Dolijte vodu, spusťte větrák a hrajeme!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:10:02.477Z",
+      "lastPlayedAt": "2026-12-29T12:10:02.477Z"
+    },
+    "antonin_edge::Kterou pohádkovou postavu zná v Česku úplně každé dítě?": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Kterou pohádkovou postavu zná v Česku úplně každé dítě?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:10:04.930Z",
+      "lastPlayedAt": "2026-12-29T12:10:04.930Z"
+    },
+    "piper_offline::Nádherná práce! Přesně takhle to vypadá, když máte hlavu v pořádku a nespíte na globusu pod polštářem.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Nádherná práce! Přesně takhle to vypadá, když máte hlavu v pořádku a nespíte na globusu pod polštářem.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:11:01.006Z",
+      "lastPlayedAt": "2026-12-29T12:11:01.006Z"
+    },
+    "piper_offline::To už začíná smrdět jako bunda k popelnicím, tak to příště prolomte!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "To už začíná smrdět jako bunda k popelnicím, tak to příště prolomte!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:11:27.737Z",
+      "lastPlayedAt": "2026-12-29T12:11:27.737Z"
+    },
+    "antonin_edge::Jiřina, série 3 omylů!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Jiřina, série 3 omylů!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:11:29.271Z",
+      "lastPlayedAt": "2026-12-29T12:11:29.271Z"
+    },
+    "piper_offline::Tomi Paci je zpátky na scéně! Tak se ukažte, vy moji šoumeni.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Tomi Paci je zpátky na scéně! Tak se ukažte, vy moji šoumeni.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:11:32.056Z",
+      "lastPlayedAt": "2026-12-29T12:11:32.056Z"
+    },
+    "antonin_edge::Jakého domácího mazlíčka mají Češi doma nejčastěji?": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Jakého domácího mazlíčka mají Češi doma nejčastěji?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:11:33.276Z",
+      "lastPlayedAt": "2026-12-29T12:11:33.276Z"
+    },
+    "piper_offline::Křeček! Běhá v kolečku celej den a nikam nedoběhne — skoro jako moje kariéra v devadesátkách!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Křeček! Běhá v kolečku celej den a nikam nedoběhne — skoro jako moje kariéra v devadesátkách!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:12:22.386Z",
+      "lastPlayedAt": "2026-12-29T12:12:22.386Z"
+    },
+    "piper_offline::Loučí se s vámi Tomi Paci! Až se budete chtít znovu zasmát a soutěžit, budu tu čekat v bílém saku.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Loučí se s vámi Tomi Paci! Až se budete chtít znovu zasmát a soutěžit, budu tu čekat v bílém saku.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-29T12:12:40.385Z",
+      "lastPlayedAt": "2026-12-29T12:12:40.385Z"
+    },
+    "piper_offline::Svátky z kraje roku! Zvyky, nad kterými cizinci jen nechápavě kroutí hlavou.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Svátky z kraje roku! Zvyky, nad kterými cizinci jen nechápavě kroutí hlavou.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T17:53:56.255Z",
+      "lastPlayedAt": "2026-12-30T17:53:56.255Z"
+    },
+    "piper_offline::Která tradice je v Česku typická pro Velikonoce?": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Která tradice je v Česku typická pro Velikonoce?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T17:53:56.272Z",
+      "lastPlayedAt": "2026-12-30T17:53:56.272Z"
+    },
+    "piper_offline::Jestli vám to dneska nepůjde, nevadí, pořád můžete tvrdit, že cvičíte Stanislavského metodu jako Eva s Danielem. Jedeme dál!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Jestli vám to dneska nepůjde, nevadí, pořád můžete tvrdit, že cvičíte Stanislavského metodu jako Eva s Danielem. Jedeme dál!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T17:54:41.691Z",
+      "lastPlayedAt": "2026-12-30T17:54:41.691Z"
+    },
+    "antonin_edge::Kam Češi nejčastěji vyrážejí na jednodenní víkendový výlet?": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Kam Češi nejčastěji vyrážejí na jednodenní víkendový výlet?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T17:54:43.600Z",
+      "lastPlayedAt": "2026-12-30T17:54:43.600Z"
+    },
+    "piper_offline::Podle Ozzáka jsou u moře akorát slaná voda a moc světel, což ničí atmosféru. Češi s ním zjevně souhlasí: nula!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Podle Ozzáka jsou u moře akorát slaná voda a moc světel, což ničí atmosféru. Češi s ním zjevně souhlasí: nula!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T17:55:38.904Z",
+      "lastPlayedAt": "2026-12-30T17:55:38.904Z"
+    },
+    "piper_offline::Už si asi vybírá bílé sako na vyhlášení, to přece nemůžete jen tak nechat!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Už si asi vybírá bílé sako na vyhlášení, to přece nemůžete jen tak nechat!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T17:56:53.585Z",
+      "lastPlayedAt": "2026-12-30T17:56:53.585Z"
+    },
+    "antonin_edge::Max otto von stierli má nahráno 40.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Max otto von stierli má nahráno 40.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T17:56:55.404Z",
+      "lastPlayedAt": "2026-12-30T17:56:55.404Z"
+    },
+    "piper_offline::Jmenujte něco, co se točí": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Jmenujte něco, co se točí",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T17:57:09.697Z",
+      "lastPlayedAt": "2026-12-30T17:57:09.697Z"
+    },
+    "piper_offline::I kdybys našel ovladač zapadlej za gaučem po třech letech, bodovej stav tím nepřepneš. Vedle!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "I kdybys našel ovladač zapadlej za gaučem po třech letech, bodovej stav tím nepřepneš. Vedle!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T17:57:29.169Z",
+      "lastPlayedAt": "2026-12-30T17:57:29.169Z"
+    },
+    "piper_offline::To sedlo jak zadek na hrnec! Tleskám ve stoje.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "To sedlo jak zadek na hrnec! Tleskám ve stoje.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T17:57:29.180Z",
+      "lastPlayedAt": "2026-12-30T17:57:29.180Z"
+    },
+    "piper_offline::Hele, tohle je soutěž Co na to Češi, ne soutěž Kdo rychleji najde cestu z Bruntálu do nejbližší nálevny. Ozzák tleská, tabule mlčí!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Hele, tohle je soutěž Co na to Češi, ne soutěž Kdo rychleji najde cestu z Bruntálu do nejbližší nálevny. Ozzák tleská, tabule mlčí!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T17:58:02.494Z",
+      "lastPlayedAt": "2026-12-30T17:58:02.494Z"
+    },
+    "piper_offline::Bravo! Rozjeli jste to s takovým úsměvem, že by vám i veselý cyklista záviděl mušky na zubech!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Bravo! Rozjeli jste to s takovým úsměvem, že by vám i veselý cyklista záviděl mušky na zubech!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T17:58:36.812Z",
+      "lastPlayedAt": "2026-12-30T17:58:36.812Z"
+    },
+    "piper_offline::Tady se vytvořil pořádný kaňon, někdo by měl vyvolat záchrannou misi!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Tady se vytvořil pořádný kaňon, někdo by měl vyvolat záchrannou misi!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T17:59:00.120Z",
+      "lastPlayedAt": "2026-12-30T17:59:00.120Z"
+    },
+    "antonin_edge::Max otto von stierli vepředu, Hani ztrácí 69.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Max otto von stierli vepředu, Hani ztrácí 69.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T17:59:02.441Z",
+      "lastPlayedAt": "2026-12-30T17:59:02.441Z"
+    },
+    "piper_offline::Co lidé nejčastěji dělají ve výtahu, když jedou s cizími lidmi?": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Co lidé nejčastěji dělají ve výtahu, když jedou s cizími lidmi?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T17:59:19.037Z",
+      "lastPlayedAt": "2026-12-30T17:59:19.037Z"
+    },
+    "piper_offline::Takhle se to hraje! S přehledem, elegancí a bez jediné zapomenuté otočky na konci.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Takhle se to hraje! S přehledem, elegancí a bez jediné zapomenuté otočky na konci.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:00:16.745Z",
+      "lastPlayedAt": "2026-12-30T18:00:16.745Z"
+    },
+    "piper_offline::Vypadá jako Saša, když tiše likviduje konkurenci.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Vypadá jako Saša, když tiše likviduje konkurenci.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:01:29.777Z",
+      "lastPlayedAt": "2026-12-30T18:01:29.777Z"
+    },
+    "antonin_edge::Hani má už sérii 4!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Hani má už sérii 4!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:01:31.639Z",
+      "lastPlayedAt": "2026-12-30T18:01:31.639Z"
+    },
+    "piper_offline::Přátelé, tahle otázka je těžší než najít v Bruntále důvod k úsměvu. Nebojte se ale, odvážnému přeje štěstí!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Přátelé, tahle otázka je těžší než najít v Bruntále důvod k úsměvu. Nebojte se ale, odvážnému přeje štěstí!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:01:49.719Z",
+      "lastPlayedAt": "2026-12-30T18:01:49.719Z"
+    },
+    "piper_offline::Co nejčastěji najdete ráno v obýváku po velké domácí párty?": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Co nejčastěji najdete ráno v obýváku po velké domácí párty?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:01:49.731Z",
+      "lastPlayedAt": "2026-12-30T18:01:49.731Z"
+    },
+    "piper_offline::Žádnej lesk, žádný body — tahle odpověď skončila rovnou v pytli s tříděným odpadem!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Žádnej lesk, žádný body — tahle odpověď skončila rovnou v pytli s tříděným odpadem!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:03:38.461Z",
+      "lastPlayedAt": "2026-12-30T18:03:38.461Z"
+    },
+    "piper_offline::Je pátek večer a vyrážíte na tah. Kde vás zaručeně najdeme kolem půlnoci?": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Je pátek večer a vyrážíte na tah. Kde vás zaručeně najdeme kolem půlnoci?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:04:04.288Z",
+      "lastPlayedAt": "2026-12-30T18:04:04.288Z"
+    },
+    "antonin_edge::Hele Max otto von stierli!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Hele Max otto von stierli!",
+      "count": 2,
+      "firstPlayedAt": "2026-12-30T18:04:06.310Z",
+      "lastPlayedAt": "2026-12-30T20:10:23.722Z"
+    },
+    "piper_offline::Ozzák by vám za tuhle odpověď hned nabídl funkci kulturního pracovníka v oboru pivovarnictví. A jako bonus teplé lidské slovo, což je u něj teda ohřátý párek.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Ozzák by vám za tuhle odpověď hned nabídl funkci kulturního pracovníka v oboru pivovarnictví. A jako bonus teplé lidské slovo, což je u něj teda ohřátý párek.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:04:24.079Z",
+      "lastPlayedAt": "2026-12-30T18:04:24.079Z"
+    },
+    "antonin_edge::Max otto von stierli jasně bere U pípy s oroseným půllitrem!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Max otto von stierli jasně bere U pípy s oroseným půllitrem!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:04:26.229Z",
+      "lastPlayedAt": "2026-12-30T18:04:26.229Z"
+    },
+    "piper_offline::Když nevíte, napište to, co by napadlo vašeho strejdu po dlouhým dnu!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Když nevíte, napište to, co by napadlo vašeho strejdu po dlouhým dnu!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:04:53.974Z",
+      "lastPlayedAt": "2026-12-30T18:04:53.974Z"
+    },
+    "piper_offline::Jaký český dárek vozí Češi nejčastěji přátelům do ciziny?": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Jaký český dárek vozí Češi nejčastěji přátelům do ciziny?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:04:53.982Z",
+      "lastPlayedAt": "2026-12-30T18:04:53.982Z"
+    },
+    "piper_offline::Becherovka! Tekutý lázně v zelený lahvi — v Karlových Varech je to třináctej pramen!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Becherovka! Tekutý lázně v zelený lahvi — v Karlových Varech je to třináctej pramen!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:05:10.703Z",
+      "lastPlayedAt": "2026-12-30T18:05:10.703Z"
+    },
+    "piper_offline::Dva kohouti na jednom smetišti a oba ostrouhali! Srážka odpovědí bere body oběma.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Dva kohouti na jednom smetišti a oba ostrouhali! Srážka odpovědí bere body oběma.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:05:43.117Z",
+      "lastPlayedAt": "2026-12-30T18:05:43.117Z"
+    },
+    "piper_offline::Takový skromný postoj by ocenila snad jen umírající želva.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Takový skromný postoj by ocenila snad jen umírající želva.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:06:55.513Z",
+      "lastPlayedAt": "2026-12-30T18:06:55.513Z"
+    },
+    "antonin_edge::Jiřina má jen 124, chybí 67.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Jiřina má jen 124, chybí 67.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:06:57.700Z",
+      "lastPlayedAt": "2026-12-30T18:06:57.700Z"
+    },
+    "piper_offline::Ráno po probuzení! Těžká realita, kdy zjistíš, že včerejší geniální nápady nestály za nic.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Ráno po probuzení! Těžká realita, kdy zjistíš, že včerejší geniální nápady nestály za nic.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:07:04.656Z",
+      "lastPlayedAt": "2026-12-30T18:07:04.656Z"
+    },
+    "piper_offline::Co lidé dělají ráno hned po probuzení?": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Co lidé dělají ráno hned po probuzení?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:07:04.665Z",
+      "lastPlayedAt": "2026-12-30T18:07:04.665Z"
+    },
+    "piper_offline::Hele, jen mi nezačmoudi bílý sako! Z tohohle tipu šla jen hustá mlha a nula bodů!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Hele, jen mi nezačmoudi bílý sako! Z tohohle tipu šla jen hustá mlha a nula bodů!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:07:33.223Z",
+      "lastPlayedAt": "2026-12-30T18:07:33.223Z"
+    },
+    "piper_offline::Neskutečný zásah! Jako když Sněhurka dostane proudem a stane se z ní rovnou Popelka na prvním místě!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Neskutečný zásah! Jako když Sněhurka dostane proudem a stane se z ní rovnou Popelka na prvním místě!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:07:33.234Z",
+      "lastPlayedAt": "2026-12-30T18:07:33.234Z"
+    },
+    "piper_offline::Marcelko, vypni červený světla a stáhni synťák! V tomhle průzkumu se fakt nejelo po desátý večer — vedle!": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Marcelko, vypni červený světla a stáhni synťák! V tomhle průzkumu se fakt nejelo po desátý večer — vedle!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:09:07.014Z",
+      "lastPlayedAt": "2026-12-30T18:09:07.014Z"
+    },
+    "piper_offline::Nenápadná trefa zezadu — přesně tak se vyhrávají turnaje.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Nenápadná trefa zezadu — přesně tak se vyhrávají turnaje.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:09:07.027Z",
+      "lastPlayedAt": "2026-12-30T18:09:07.027Z"
+    },
+    "antonin_edge::Tleskáme! Hani dneska vyprodal celou tabuli. Ostatní platí první rundu!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Tleskáme! Hani dneska vyprodal celou tabuli. Ostatní platí první rundu!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:09:38.530Z",
+      "lastPlayedAt": "2026-12-30T18:09:38.530Z"
+    },
+    "piper_offline::Jaký panák si Češi nejčastěji dají jako poslední na cestu před odchodem z hospody?": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Jaký panák si Češi nejčastěji dají jako poslední na cestu před odchodem z hospody?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:11:09.361Z",
+      "lastPlayedAt": "2026-12-30T18:11:09.361Z"
+    },
+    "antonin_edge::Vítejte u hry Co na to Češi! Připravte si telefony.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Vítejte u hry Co na to Češi! Připravte si telefony.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:11:11.110Z",
+      "lastPlayedAt": "2026-12-30T18:11:11.110Z"
+    },
+    "antonin_edge::Hele Hani!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Hele Hani!",
+      "count": 2,
+      "firstPlayedAt": "2026-12-30T18:14:00.266Z",
+      "lastPlayedAt": "2026-12-30T21:16:09.567Z"
+    },
+    "piper_offline::Skvělý vkus! Přesně takhle jsem přemýšlel, když mi fanynky házely na pódium plyšáky. Dneska už teda házejí spíš letáky ze supermarketu, ale sláva je věčná.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Skvělý vkus! Přesně takhle jsem přemýšlel, když mi fanynky házely na pódium plyšáky. Dneska už teda házejí spíš letáky ze supermarketu, ale sláva je věčná.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:14:17.092Z",
+      "lastPlayedAt": "2026-12-30T18:14:17.092Z"
+    },
+    "antonin_edge::Hani ukazuje hvězdný instinkt!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Hani ukazuje hvězdný instinkt!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:14:19.640Z",
+      "lastPlayedAt": "2026-12-30T18:14:19.640Z"
+    },
+    "piper_offline::Která věta v hospodě spolehlivě znamená, že se domů půjde až nad ránem?": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Která věta v hospodě spolehlivě znamená, že se domů půjde až nad ránem?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:14:45.418Z",
+      "lastPlayedAt": "2026-12-30T18:14:45.418Z"
+    },
+    "piper_offline::Jediná chyba a královská koruna padá na zem.": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Jediná chyba a královská koruna padá na zem.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:18:16.698Z",
+      "lastPlayedAt": "2026-12-30T18:18:16.698Z"
+    },
+    "antonin_edge::Mezi Modří a Červení jen 3!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Mezi Modří a Červení jen 3!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:18:18.945Z",
+      "lastPlayedAt": "2026-12-30T18:18:18.945Z"
+    },
+    "piper_offline::Jaký sýr znají a kupují lidé snad po celé Evropě?": {
+      "voice": "piper_offline",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Jaký sýr znají a kupují lidé snad po celé Evropě?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T18:18:28.920Z",
+      "lastPlayedAt": "2026-12-30T18:18:28.920Z"
+    },
+    "tomi_mp3::Jmenujte něco, co je v tělocvičně nebo posilovně": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Jmenujte něco, co je v tělocvičně nebo posilovně",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:07:35.631Z",
+      "lastPlayedAt": "2026-12-30T20:07:35.631Z"
+    },
+    "antonin_edge::Rozjíždíme další soutěžní kapitolu!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Rozjíždíme další soutěžní kapitolu!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:07:37.862Z",
+      "lastPlayedAt": "2026-12-30T20:07:37.862Z"
+    },
+    "antonin_edge::Zatím si nikdo nestěžoval, že by bylo moc snadné vyhrát.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Zatím si nikdo nestěžoval, že by bylo moc snadné vyhrát.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:07:41.431Z",
+      "lastPlayedAt": "2026-12-30T20:07:41.431Z"
+    },
+    "tomi_mp3::Od pondělí držíte přísnou dietu. Jak dlouho vám to reálně vydrží?": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Od pondělí držíte přísnou dietu. Jak dlouho vám to reálně vydrží?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:10:22.279Z",
+      "lastPlayedAt": "2026-12-30T20:10:22.279Z"
+    },
+    "tomi_mp3::To mi připomíná Ozzákovu zoologii. Jednou nám s naprosto vážnou tváří vysvětloval, že losos je vlastně kráva s parohama, akorát žije ve vodě.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "To mi připomíná Ozzákovu zoologii. Jednou nám s naprosto vážnou tváří vysvětloval, že losos je vlastně kráva s parohama, akorát žije ve vodě.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:10:33.685Z",
+      "lastPlayedAt": "2026-12-30T20:10:33.685Z"
+    },
+    "antonin_edge::Max otto von stierli překvapivě bere Zkusím salát a večer lososa!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Max otto von stierli překvapivě bere Zkusím salát a večer lososa!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:10:35.478Z",
+      "lastPlayedAt": "2026-12-30T20:10:35.478Z"
+    },
+    "tomi_mp3::Jmenujte něco, co dělá člověk, když má škytavku": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Jmenujte něco, co dělá člověk, když má škytavku",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:11:02.415Z",
+      "lastPlayedAt": "2026-12-30T20:11:02.415Z"
+    },
+    "tomi_mp3::Dovolená? Sbal si pas a jeď rovnou do Bruntálu — tam aspoň nikdo nečeká dobrý výsledky! Tady to totiž nebylo.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Dovolená? Sbal si pas a jeď rovnou do Bruntálu — tam aspoň nikdo nečeká dobrý výsledky! Tady to totiž nebylo.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:12:09.420Z",
+      "lastPlayedAt": "2026-12-30T20:12:09.420Z"
+    },
+    "tomi_mp3::Tak tohle bylo hodně ze spodního patra tabulky, ale body nesmrdí! Gratuluju k odvaze.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Tak tohle bylo hodně ze spodního patra tabulky, ale body nesmrdí! Gratuluju k odvaze.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:13:04.374Z",
+      "lastPlayedAt": "2026-12-30T20:13:04.374Z"
+    },
+    "antonin_edge::Marcelka by vám na to poslala motivační citát a jeden suchý rohlík.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Marcelka by vám na to poslala motivační citát a jeden suchý rohlík.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:13:37.410Z",
+      "lastPlayedAt": "2026-12-30T20:13:37.410Z"
+    },
+    "antonin_edge::Matysek se trápí: 27, chybí 79.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Matysek se trápí: 27, chybí 79.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:13:38.230Z",
+      "lastPlayedAt": "2026-12-30T20:13:38.230Z"
+    },
+    "tomi_mp3::Co si lidé nejčastěji berou s sebou na stanování?": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Co si lidé nejčastěji berou s sebou na stanování?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:13:58.568Z",
+      "lastPlayedAt": "2026-12-30T20:13:58.568Z"
+    },
+    "tomi_mp3::Co si lidé nejčastěji kupují v kině před začátkem filmu?": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Co si lidé nejčastěji kupují v kině před začátkem filmu?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:14:17.439Z",
+      "lastPlayedAt": "2026-12-30T20:14:17.439Z"
+    },
+    "antonin_edge::Stejný tip! Jako když dva kamarádi přijdou na ples ve stejné kravatě.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Stejný tip! Jako když dva kamarádi přijdou na ples ve stejné kravatě.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:15:15.874Z",
+      "lastPlayedAt": "2026-12-30T20:15:15.874Z"
+    },
+    "antonin_edge::Už se tady schyluje ke sportovnímu dramatu nejvyšší kategorie.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Už se tady schyluje ke sportovnímu dramatu nejvyšší kategorie.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:16:20.127Z",
+      "lastPlayedAt": "2026-12-30T20:16:20.127Z"
+    },
+    "antonin_edge::Jiřina vede před Matysek o pouhých 13!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Jiřina vede před Matysek o pouhých 13!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:16:20.758Z",
+      "lastPlayedAt": "2026-12-30T20:16:20.758Z"
+    },
+    "tomi_mp3::Co vám nesmí chybět v domácí lékárničce?": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Co vám nesmí chybět v domácí lékárničce?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:16:40.022Z",
+      "lastPlayedAt": "2026-12-30T20:16:40.022Z"
+    },
+    "tomi_mp3::Náplast! Když nepomůže na prst, přelep si s ní aspoň špatný svědomí.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Náplast! Když nepomůže na prst, přelep si s ní aspoň špatný svědomí.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:17:05.064Z",
+      "lastPlayedAt": "2026-12-30T20:17:05.064Z"
+    },
+    "tomi_mp3::Takový skromný postoj by ocenila snad jen umírající želva.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Takový skromný postoj by ocenila snad jen umírající želva.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:18:50.838Z",
+      "lastPlayedAt": "2026-12-30T20:18:50.838Z"
+    },
+    "antonin_edge::Sickorazz Hřibátor má jen 131, chybí 71.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Sickorazz Hřibátor má jen 131, chybí 71.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:18:52.590Z",
+      "lastPlayedAt": "2026-12-30T20:18:52.590Z"
+    },
+    "tomi_mp3::Kterou pohádkovou postavu zná v Česku úplně každé dítě?": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Kterou pohádkovou postavu zná v Česku úplně každé dítě?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:19:11.069Z",
+      "lastPlayedAt": "2026-12-30T20:19:11.069Z"
+    },
+    "antonin_edge::Všichni oči na tabuli, začínáme.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Všichni oči na tabuli, začínáme.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:19:12.570Z",
+      "lastPlayedAt": "2026-12-30T20:19:12.570Z"
+    },
+    "antonin_edge::Tady se ukáže, jak dobře znáte vlastní rodinu i sousedy.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Tady se ukáže, jak dobře znáte vlastní rodinu i sousedy.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:19:17.167Z",
+      "lastPlayedAt": "2026-12-30T20:19:17.167Z"
+    },
+    "tomi_mp3::Co zaručeně uslyšíte v inzerátu na ojeté auto v Česku?": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Co zaručeně uslyšíte v inzerátu na ojeté auto v Česku?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:19:25.427Z",
+      "lastPlayedAt": "2026-12-30T20:19:25.427Z"
+    },
+    "antonin_edge::Hlavně nepodlehnout trémě jak já před svou první televizní kamerou.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Hlavně nepodlehnout trémě jak já před svou první televizní kamerou.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:21:47.545Z",
+      "lastPlayedAt": "2026-12-30T20:21:47.545Z"
+    },
+    "antonin_edge::Počítáme na prstech: zbývá 2!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Počítáme na prstech: zbývá 2!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:21:47.588Z",
+      "lastPlayedAt": "2026-12-30T20:21:47.588Z"
+    },
+    "tomi_mp3::Jaká věc spolehlivě rozdělí partu kamarádů při plánování společného víkendu?": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Jaká věc spolehlivě rozdělí partu kamarádů při plánování společného víkendu?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:21:53.393Z",
+      "lastPlayedAt": "2026-12-30T20:21:53.393Z"
+    },
+    "tomi_mp3::Jmenujte něco, co má zuby, ale nekouše": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Jmenujte něco, co má zuby, ale nekouše",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:22:05.538Z",
+      "lastPlayedAt": "2026-12-30T20:22:05.538Z"
+    },
+    "tomi_mp3::Tohle se zaseklo jak celej pátek na D1! Tomi Paci by se tam aspoň podíval z okna bílýho kabria, ale tabule stojí!": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Tohle se zaseklo jak celej pátek na D1! Tomi Paci by se tam aspoň podíval z okna bílýho kabria, ale tabule stojí!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:23:14.783Z",
+      "lastPlayedAt": "2026-12-30T20:23:14.783Z"
+    },
+    "tomi_mp3::Souboj na ostří nože, teď si nikdo nesmí oddychnout.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Souboj na ostří nože, teď si nikdo nesmí oddychnout.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:24:38.851Z",
+      "lastPlayedAt": "2026-12-30T20:24:38.851Z"
+    },
+    "antonin_edge::Jiřina cítí Matysek, ztráta sotva 15!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Jiřina cítí Matysek, ztráta sotva 15!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:24:40.804Z",
+      "lastPlayedAt": "2026-12-30T20:24:40.804Z"
+    },
+    "tomi_mp3::Tomi Paci nedělá chyby. Tomi Paci dělá umělecký pauzy! Teď jste na řadě vy.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Tomi Paci nedělá chyby. Tomi Paci dělá umělecký pauzy! Teď jste na řadě vy.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:25:00.275Z",
+      "lastPlayedAt": "2026-12-30T20:25:00.275Z"
+    },
+    "tomi_mp3::Co děláte v zimě, když venku mrzne a nechce se vám vystrčit nos z bytu?": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Co děláte v zimě, když venku mrzne a nechce se vám vystrčit nos z bytu?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:25:00.281Z",
+      "lastPlayedAt": "2026-12-30T20:25:00.281Z"
+    },
+    "tomi_mp3::Zvoní budík! Bohužel ne na oslavu, ale na konec tvýho pokusu. Češi byli v týhle otázce úplně vzhůru a mimo tebe.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Zvoní budík! Bohužel ne na oslavu, ale na konec tvýho pokusu. Češi byli v týhle otázce úplně vzhůru a mimo tebe.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:25:31.161Z",
+      "lastPlayedAt": "2026-12-30T20:25:31.161Z"
+    },
+    "tomi_mp3::Prostě ti přišla SMS ‚balík nelze doručit‘ — přesně takhle nedorazily ani tvoje body! Nula!": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Prostě ti přišla SMS ‚balík nelze doručit‘ — přesně takhle nedorazily ani tvoje body! Nula!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:27:17.082Z",
+      "lastPlayedAt": "2026-12-30T20:27:17.082Z"
+    },
+    "tomi_mp3::Jedním slovem: fenomenální! Ozzák by se zeptal, jestli jste už aspoň slušně poděkovali.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Jedním slovem: fenomenální! Ozzák by se zeptal, jestli jste už aspoň slušně poděkovali.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:27:17.088Z",
+      "lastPlayedAt": "2026-12-30T20:27:17.088Z"
+    },
+    "tomi_mp3::Opona klesá a tabule jde spát! Výsledky už nikdo nesmaže.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Opona klesá a tabule jde spát! Výsledky už nikdo nesmaže.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:27:52.719Z",
+      "lastPlayedAt": "2026-12-30T20:27:52.719Z"
+    },
+    "tomi_mp3::Co nejčastěji nakupují Češi v drogerii?": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Co nejčastěji nakupují Češi v drogerii?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:42:30.784Z",
+      "lastPlayedAt": "2026-12-30T20:42:30.784Z"
+    },
+    "antonin_edge::Soustředění na maximum, prosím.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Soustředění na maximum, prosím.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:42:33.170Z",
+      "lastPlayedAt": "2026-12-30T20:42:33.170Z"
+    },
+    "antonin_edge::Přemýšlejte rychleji než Lexa nad křížovkou.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Přemýšlejte rychleji než Lexa nad křížovkou.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:42:35.323Z",
+      "lastPlayedAt": "2026-12-30T20:42:35.323Z"
+    },
+    "antonin_edge::Zásah do prázdna — velká šance na krádež právě vypršela!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Zásah do prázdna — velká šance na krádež právě vypršela!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:45:54.546Z",
+      "lastPlayedAt": "2026-12-30T20:45:54.546Z"
+    },
+    "antonin_edge::Co člověk dělá, když mu dojde toaletní papír na veřejném WC?": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Co člověk dělá, když mu dojde toaletní papír na veřejném WC?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:46:04.804Z",
+      "lastPlayedAt": "2026-12-30T20:46:04.804Z"
+    },
+    "tomi_mp3::Které jídlo nebo surovina podle Čechů nesmí na Vánoce chybět kromě kapra a salátu?": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Které jídlo nebo surovina podle Čechů nesmí na Vánoce chybět kromě kapra a salátu?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:49:20.352Z",
+      "lastPlayedAt": "2026-12-30T20:49:20.352Z"
+    },
+    "tomi_mp3::K jaké věci byste se nikdy nepřiznali?": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "K jaké věci byste se nikdy nepřiznali?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:49:47.501Z",
+      "lastPlayedAt": "2026-12-30T20:49:47.501Z"
+    },
+    "tomi_mp3::Co Češi nejčastěji fotí na dovolené?": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Co Češi nejčastěji fotí na dovolené?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:49:59.765Z",
+      "lastPlayedAt": "2026-12-30T20:49:59.765Z"
+    },
+    "tomi_mp3::O jaké přísadě do bramborového salátu se Češi nejvíc hádají?": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "O jaké přísadě do bramborového salátu se Češi nejvíc hádají?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:53:13.046Z",
+      "lastPlayedAt": "2026-12-30T20:53:13.046Z"
+    },
+    "tomi_mp3::Šunka na chleba! Hlavně vybrat tu s nejvyšším procentem masa, ať je klid v duši.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Šunka na chleba! Hlavně vybrat tu s nejvyšším procentem masa, ať je klid v duši.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:53:26.259Z",
+      "lastPlayedAt": "2026-12-30T20:53:26.259Z"
+    },
+    "antonin_edge::Co lidé dělají, když stojí v dlouhé frontě u pokladny?": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Co lidé dělají, když stojí v dlouhé frontě u pokladny?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:57:40.312Z",
+      "lastPlayedAt": "2026-12-30T20:57:40.312Z"
+    },
+    "tomi_mp3::Pěkná trefa! Takhle nějak má vypadat poctivá práce i na polední pauze v půl páté!": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Pěkná trefa! Takhle nějak má vypadat poctivá práce i na polední pauze v půl páté!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T20:58:23.629Z",
+      "lastPlayedAt": "2026-12-30T20:58:23.629Z"
+    },
+    "antonin_edge::Šance na krádež! Tady stačí jediný přesný zásah a soupeř jde s nulou.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Šance na krádež! Tady stačí jediný přesný zásah a soupeř jde s nulou.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:00:38.816Z",
+      "lastPlayedAt": "2026-12-30T21:00:38.816Z"
+    },
+    "tomi_mp3::Loučí se s vámi Tomi Paci! Až se budete chtít znovu zasmát a soutěžit, budu tu čekat v bílém saku.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Loučí se s vámi Tomi Paci! Až se budete chtít znovu zasmát a soutěžit, budu tu čekat v bílém saku.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:01:10.071Z",
+      "lastPlayedAt": "2026-12-30T21:01:10.071Z"
+    },
+    "tomi_mp3::Velká písmena a vykřičníky! Český tisk ví, jak z drobnosti vyrobit událost století.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Velká písmena a vykřičníky! Český tisk ví, jak z drobnosti vyrobit událost století.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:02:38.837Z",
+      "lastPlayedAt": "2026-12-30T21:02:38.837Z"
+    },
+    "tomi_mp3::Jaké slovo zaručeně najdete v titulku českého bulváru?": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Jaké slovo zaručeně najdete v titulku českého bulváru?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:02:38.843Z",
+      "lastPlayedAt": "2026-12-30T21:02:38.843Z"
+    },
+    "tomi_mp3::Totožná odpověď! Taková shoda naposledy nastala, když celá rodina věřila, že Ježíšek tankuje za rohem.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Totožná odpověď! Taková shoda naposledy nastala, když celá rodina věřila, že Ježíšek tankuje za rohem.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:03:04.429Z",
+      "lastPlayedAt": "2026-12-30T21:03:04.429Z"
+    },
+    "tomi_mp3::Láska, to je jak můj megahit — všichni o ní mluví, ale ne vždycky skončí na prvním místě! Dneska nula!": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Láska, to je jak můj megahit — všichni o ní mluví, ale ne vždycky skončí na prvním místě! Dneska nula!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:03:52.694Z",
+      "lastPlayedAt": "2026-12-30T21:03:52.694Z"
+    },
+    "antonin_edge::Slušný úlovek! Není to sice hlavní cena v tombole, ale radost udělá pořádnou.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Slušný úlovek! Není to sice hlavní cena v tombole, ale radost udělá pořádnou.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:03:55.661Z",
+      "lastPlayedAt": "2026-12-30T21:03:55.661Z"
+    },
+    "antonin_edge::Jestli to teď otočíte, natočím o vás dojemný film s bílým sakem.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Jestli to teď otočíte, natočím o vás dojemný film s bílým sakem.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:04:31.357Z",
+      "lastPlayedAt": "2026-12-30T21:04:31.357Z"
+    },
+    "antonin_edge::Jiřina zatím jen 6, díra 14.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Jiřina zatím jen 6, díra 14.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:04:31.566Z",
+      "lastPlayedAt": "2026-12-30T21:04:31.566Z"
+    },
+    "tomi_mp3::Hluboká filozofická otázka na úvod: proč má sedmizrnný rohlík šestimístný kód? Neřešte to teď, radši trefujte tu naši soutěžní!": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Hluboká filozofická otázka na úvod: proč má sedmizrnný rohlík šestimístný kód? Neřešte to teď, radši trefujte tu naši soutěžní!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:04:38.220Z",
+      "lastPlayedAt": "2026-12-30T21:04:38.220Z"
+    },
+    "tomi_mp3::Jmenujte něco, co lidé dělají s očima zavřenýma": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Jmenujte něco, co lidé dělají s očima zavřenýma",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:04:38.225Z",
+      "lastPlayedAt": "2026-12-30T21:04:38.225Z"
+    },
+    "tomi_mp3::Spánek! Nejlevnější terapie, když život nemá dobrý refrén.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Spánek! Nejlevnější terapie, když život nemá dobrý refrén.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:05:07.685Z",
+      "lastPlayedAt": "2026-12-30T21:05:07.685Z"
+    },
+    "tomi_mp3::Uf! Lexa právě zčervenal jak rajče z Tesca a Simona bere vařečku. Odvážnej tip, ale Češi se tentokrát drželi zkrátka!": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Uf! Lexa právě zčervenal jak rajče z Tesca a Simona bere vařečku. Odvážnej tip, ale Češi se tentokrát drželi zkrátka!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:05:42.428Z",
+      "lastPlayedAt": "2026-12-30T21:05:42.428Z"
+    },
+    "tomi_mp3::Tomi Paci žasne, takhle se vstává z popela!": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Tomi Paci žasne, takhle se vstává z popela!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:06:21.756Z",
+      "lastPlayedAt": "2026-12-30T21:06:21.756Z"
+    },
+    "antonin_edge::Hani připsal krásných 25!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Hani připsal krásných 25!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:06:23.554Z",
+      "lastPlayedAt": "2026-12-30T21:06:23.554Z"
+    },
+    "tomi_mp3::ZUŠka! Odpolední koncerty z vedlejšího pokoje, které prověří pevnost nervů všech rodičů i sousedů.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "ZUŠka! Odpolední koncerty z vedlejšího pokoje, které prověří pevnost nervů všech rodičů i sousedů.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:06:39.435Z",
+      "lastPlayedAt": "2026-12-30T21:06:39.435Z"
+    },
+    "tomi_mp3::Jaké hudební nástroje zkouší děti nejčastěji v ZUŠce?": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Jaké hudební nástroje zkouší děti nejčastěji v ZUŠce?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:06:39.440Z",
+      "lastPlayedAt": "2026-12-30T21:06:39.440Z"
+    },
+    "tomi_mp3::Klavír! Romantika na venek, nekonečný dril pro rodiče v obýváku.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Klavír! Romantika na venek, nekonečný dril pro rodiče v obýváku.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:06:58.343Z",
+      "lastPlayedAt": "2026-12-30T21:06:58.343Z"
+    },
+    "antonin_edge::Naprosto královská trefa! Takhle čistě naposledy zářily moje bílé boty na galavečeru.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Naprosto královská trefa! Takhle čistě naposledy zářily moje bílé boty na galavečeru.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:07:48.538Z",
+      "lastPlayedAt": "2026-12-30T21:07:48.538Z"
+    },
+    "tomi_mp3::Když si vzpomenete na svoje dospívání, na co jste se tenkrát těšili úplně nejvíc?": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Když si vzpomenete na svoje dospívání, na co jste se tenkrát těšili úplně nejvíc?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:08:09.870Z",
+      "lastPlayedAt": "2026-12-30T21:08:09.870Z"
+    },
+    "antonin_edge::Hele Matysek!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Hele Matysek!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:08:10.872Z",
+      "lastPlayedAt": "2026-12-30T21:08:10.872Z"
+    },
+    "tomi_mp3::Tohle by podepsal i můj brácha. Tvrdí, že dobrá desítka vyřeší víc problémů než celá vláda, a ještě u toho nikdo nemluví o daních.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Tohle by podepsal i můj brácha. Tvrdí, že dobrá desítka vyřeší víc problémů než celá vláda, a ještě u toho nikdo nemluví o daních.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:08:27.682Z",
+      "lastPlayedAt": "2026-12-30T21:08:27.682Z"
+    },
+    "antonin_edge::Matysek míří rovnou na pípu!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Matysek míří rovnou na pípu!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:08:29.203Z",
+      "lastPlayedAt": "2026-12-30T21:08:29.203Z"
+    },
+    "antonin_edge::Jaký druh masa jedí Češi podle statistik nejvíce?": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Jaký druh masa jedí Češi podle statistik nejvíce?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:08:55.836Z",
+      "lastPlayedAt": "2026-12-30T21:08:55.836Z"
+    },
+    "antonin_edge::Kolo se roztáčí! A pamatujte, i špatný tip pobaví zbytek místnosti.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Kolo se roztáčí! A pamatujte, i špatný tip pobaví zbytek místnosti.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:08:57.072Z",
+      "lastPlayedAt": "2026-12-30T21:08:57.072Z"
+    },
+    "tomi_mp3::Zavřete oči, nadechněte se jako před slepičím tancem se skupinou Berušky a jde se na novou otázku!": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Zavřete oči, nadechněte se jako před slepičím tancem se skupinou Berušky a jde se na novou otázku!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:09:04.824Z",
+      "lastPlayedAt": "2026-12-30T21:09:04.824Z"
+    },
+    "tomi_mp3::Který domácí zvyk připadá cizincům z Británie nebo USA v Česku nejzvláštnější?": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Který domácí zvyk připadá cizincům z Británie nebo USA v Česku nejzvláštnější?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:09:04.828Z",
+      "lastPlayedAt": "2026-12-30T21:09:04.828Z"
+    },
+    "tomi_mp3::Zoran by tě za tohle pozval na domácí pálenku, po který nevidíš do úterý, ale Češi v průzkumu tentokrát měli čistou hlavu!": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Zoran by tě za tohle pozval na domácí pálenku, po který nevidíš do úterý, ale Češi v průzkumu tentokrát měli čistou hlavu!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:09:30.689Z",
+      "lastPlayedAt": "2026-12-30T21:09:30.689Z"
+    },
+    "antonin_edge::Čistá špička! Tomi Paci by vám za tohle bez váhání věnoval podpisovou kartu.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Čistá špička! Tomi Paci by vám za tohle bez váhání věnoval podpisovou kartu.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:09:32.544Z",
+      "lastPlayedAt": "2026-12-30T21:09:32.544Z"
+    },
+    "tomi_mp3::Tomi Paci pije zásadně jen bublinky pro hlasivky! Tvůj hospodský tip by U Jezevce dostal slevu, ale na naší tabuli má červený křížek.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Tomi Paci pije zásadně jen bublinky pro hlasivky! Tvůj hospodský tip by U Jezevce dostal slevu, ale na naší tabuli má červený křížek.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:10:31.055Z",
+      "lastPlayedAt": "2026-12-30T21:10:31.055Z"
+    },
+    "tomi_mp3::A to je silnější karta než výmluva na obchodní jednání.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "A to je silnější karta než výmluva na obchodní jednání.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:11:05.196Z",
+      "lastPlayedAt": "2026-12-30T21:11:05.196Z"
+    },
+    "antonin_edge::Pozor, Sickorazz Hřibátor, ještě máte žolíka!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Pozor, Sickorazz Hřibátor, ještě máte žolíka!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:11:07.193Z",
+      "lastPlayedAt": "2026-12-30T21:11:07.193Z"
+    },
+    "tomi_mp3::Jmenujte zvíře, které chodí pomalu": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Jmenujte zvíře, které chodí pomalu",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:11:07.828Z",
+      "lastPlayedAt": "2026-12-30T21:11:07.828Z"
+    },
+    "tomi_mp3::Přátelé, tahle otázka je těžší než najít v Bruntále důvod k úsměvu. Nebojte se ale, odvážnému přeje štěstí!": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Přátelé, tahle otázka je těžší než najít v Bruntále důvod k úsměvu. Nebojte se ale, odvážnému přeje štěstí!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:11:07.833Z",
+      "lastPlayedAt": "2026-12-30T21:11:07.833Z"
+    },
+    "tomi_mp3::Tomi Paci má rád zvířátka, hlavně ty na obalech zahraničních desek — jenže Češi teď zjevně neměli chuť na zoo!": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Tomi Paci má rád zvířátka, hlavně ty na obalech zahraničních desek — jenže Češi teď zjevně neměli chuť na zoo!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:11:21.076Z",
+      "lastPlayedAt": "2026-12-30T21:11:21.076Z"
+    },
+    "tomi_mp3::Au, vzájemná eliminace! Jako když dva chlapáci sáhnou po posledním instruktážním DVD Marka Vašuta.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Au, vzájemná eliminace! Jako když dva chlapáci sáhnou po posledním instruktážním DVD Marka Vašuta.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:11:21.084Z",
+      "lastPlayedAt": "2026-12-30T21:11:21.084Z"
+    },
+    "tomi_mp3::Ani kdybys poslal Ozzáka na ryby s třílitrovou petkou, nevytáhl by z tohohle ani jednu šupinu bodů!": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Ani kdybys poslal Ozzáka na ryby s třílitrovou petkou, nevytáhl by z tohohle ani jednu šupinu bodů!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:12:20.510Z",
+      "lastPlayedAt": "2026-12-30T21:12:20.510Z"
+    },
+    "tomi_mp3::Nádherná práce! Přesně takhle to vypadá, když máte hlavu v pořádku a nespíte na globusu pod polštářem.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Nádherná práce! Přesně takhle to vypadá, když máte hlavu v pořádku a nespíte na globusu pod polštářem.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:12:20.516Z",
+      "lastPlayedAt": "2026-12-30T21:12:20.516Z"
+    },
+    "tomi_mp3::To je dál než z Prahy do Liberce s melouny v kufru.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "To je dál než z Prahy do Liberce s melouny v kufru.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:12:51.947Z",
+      "lastPlayedAt": "2026-12-30T21:12:51.947Z"
+    },
+    "antonin_edge::Hani utekl! Max otto von stierli ztrácí 73.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Hani utekl! Max otto von stierli ztrácí 73.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:12:53.264Z",
+      "lastPlayedAt": "2026-12-30T21:12:53.264Z"
+    },
+    "tomi_mp3::Ticho v sále, prsty na klávesnici… ať to lítá jak noty na koncertě!": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Ticho v sále, prsty na klávesnici… ať to lítá jak noty na koncertě!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:13:10.975Z",
+      "lastPlayedAt": "2026-12-30T21:13:10.975Z"
+    },
+    "tomi_mp3::Jmenujte něco, co je na noční obloze": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Jmenujte něco, co je na noční obloze",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:13:10.980Z",
+      "lastPlayedAt": "2026-12-30T21:13:10.980Z"
+    },
+    "tomi_mp3::Dvojitá porce jedný myšlenky! Aspoň vám to vyšlo na férovku.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Dvojitá porce jedný myšlenky! Aspoň vám to vyšlo na férovku.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:13:32.104Z",
+      "lastPlayedAt": "2026-12-30T21:13:32.104Z"
+    },
+    "tomi_mp3::Mraky! Chvíli jak ovečky, chvíli jak před bouřkou u Liberce.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Mraky! Chvíli jak ovečky, chvíli jak před bouřkou u Liberce.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:13:58.325Z",
+      "lastPlayedAt": "2026-12-30T21:13:58.325Z"
+    },
+    "antonin_edge::Pozor, zbývá posledních 2!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Pozor, zbývá posledních 2!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:14:23.969Z",
+      "lastPlayedAt": "2026-12-30T21:14:23.969Z"
+    },
+    "antonin_edge::Teď už se nic neschovává do šuplíku, všechno musí rovnou na stůl.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Teď už se nic neschovává do šuplíku, všechno musí rovnou na stůl.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:14:24.160Z",
+      "lastPlayedAt": "2026-12-30T21:14:24.160Z"
+    },
+    "tomi_mp3::Návštěva, ze které se neodchází hladový! Co voní z trouby, sotva zazvoníte?": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Návštěva, ze které se neodchází hladový! Co voní z trouby, sotva zazvoníte?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:14:43.228Z",
+      "lastPlayedAt": "2026-12-30T21:14:43.228Z"
+    },
+    "tomi_mp3::Co nejčastěji pečou české babičky?": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Co nejčastěji pečou české babičky?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:14:43.234Z",
+      "lastPlayedAt": "2026-12-30T21:14:43.234Z"
+    },
+    "tomi_mp3::Tady hoří guma! Nádherná série tří přesných ran.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Tady hoří guma! Nádherná série tří přesných ran.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:15:02.895Z",
+      "lastPlayedAt": "2026-12-30T21:15:02.895Z"
+    },
+    "tomi_mp3::Neskutečný odhad! Jako by vám to našeptal sám Mireček, co hraje Marcelce celý den v uších.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Neskutečný odhad! Jako by vám to našeptal sám Mireček, co hraje Marcelce celý den v uších.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:15:41.335Z",
+      "lastPlayedAt": "2026-12-30T21:15:41.335Z"
+    },
+    "tomi_mp3::Čeká vás velké rodinné setkání, kde se všichni hádají. Jak to v klidu přežijete?": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Čeká vás velké rodinné setkání, kde se všichni hádají. Jak to v klidu přežijete?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:16:08.478Z",
+      "lastPlayedAt": "2026-12-30T21:16:08.478Z"
+    },
+    "tomi_mp3::Tvrdý přístup jako ze školy naší Simony. Když jí někdo v hospodě moc mudruje, stačí jeden její pohled a z chlapů jsou rázem vzorní skauti.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Tvrdý přístup jako ze školy naší Simony. Když jí někdo v hospodě moc mudruje, stačí jeden její pohled a z chlapů jsou rázem vzorní skauti.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:16:22.654Z",
+      "lastPlayedAt": "2026-12-30T21:16:22.654Z"
+    },
+    "antonin_edge::Hani se s tím nepáře!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Hani se s tím nepáře!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:16:23.770Z",
+      "lastPlayedAt": "2026-12-30T21:16:23.770Z"
+    },
+    "tomi_mp3::Kterou věc používají lidé hlavně jen jednou za rok?": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Kterou věc používají lidé hlavně jen jednou za rok?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:16:49.013Z",
+      "lastPlayedAt": "2026-12-30T21:16:49.013Z"
+    },
+    "antonin_edge::Připravte si mozky i špetku odvahy.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Připravte si mozky i špetku odvahy.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:16:51.430Z",
+      "lastPlayedAt": "2026-12-30T21:16:51.430Z"
+    },
+    "antonin_edge::Hrajte srdcem, trochu rozumem a hlavně bez zbytečného stresu.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Hrajte srdcem, trochu rozumem a hlavně bez zbytečného stresu.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:16:54.388Z",
+      "lastPlayedAt": "2026-12-30T21:16:54.388Z"
+    },
+    "tomi_mp3::Tři v řadě bez jedinýho zakolísání! Kdo to dneska vůbec zastaví?": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Tři v řadě bez jedinýho zakolísání! Kdo to dneska vůbec zastaví?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:17:20.187Z",
+      "lastPlayedAt": "2026-12-30T21:17:20.187Z"
+    },
+    "tomi_mp3::Ježíšek sice u Pacovských jednou zabloudil až do Hudebnin, ale tvoje vánoční odpověď si pod stromeček našla leda tak uhlí!": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Ježíšek sice u Pacovských jednou zabloudil až do Hudebnin, ale tvoje vánoční odpověď si pod stromeček našla leda tak uhlí!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:18:01.611Z",
+      "lastPlayedAt": "2026-12-30T21:18:01.611Z"
+    },
+    "antonin_edge::Trefa přímo do srdce národa! Tohle byla tutovka jak pátek po výplatě.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Trefa přímo do srdce národa! Tohle byla tutovka jak pátek po výplatě.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:18:03.641Z",
+      "lastPlayedAt": "2026-12-30T21:18:03.641Z"
+    },
+    "antonin_edge::Zlatá deska za čtení českých myšlenek patří Hani! Gratulace!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Zlatá deska za čtení českých myšlenek patří Hani! Gratulace!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:18:37.187Z",
+      "lastPlayedAt": "2026-12-30T21:18:37.187Z"
+    },
+    "tomi_mp3::Domácí mazlíček! Jedinej tvor, kterej tě miluje, i když se vrátíš ve čtyři ráno a zpíváš falešně.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Domácí mazlíček! Jedinej tvor, kterej tě miluje, i když se vrátíš ve čtyři ráno a zpíváš falešně.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:20:11.929Z",
+      "lastPlayedAt": "2026-12-30T21:20:11.929Z"
+    },
+    "tomi_mp3::Jaké zvíře si Češi nejčastěji pořizují domů?": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Jaké zvíře si Češi nejčastěji pořizují domů?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:20:11.935Z",
+      "lastPlayedAt": "2026-12-30T21:20:11.935Z"
+    },
+    "tomi_mp3::Pozor, ať vám u toho přemýšlení nezavaří hlava jak stará škodovka v kopci! Dolijte vodu, spusťte větrák a hrajeme!": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Pozor, ať vám u toho přemýšlení nezavaří hlava jak stará škodovka v kopci! Dolijte vodu, spusťte větrák a hrajeme!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:20:26.614Z",
+      "lastPlayedAt": "2026-12-30T21:20:26.614Z"
+    },
+    "tomi_mp3::Co si lidé nejčastěji řeknou v duchu v kabince při zkoušení oblečení?": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Co si lidé nejčastěji řeknou v duchu v kabince při zkoušení oblečení?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:20:26.619Z",
+      "lastPlayedAt": "2026-12-30T21:20:26.619Z"
+    },
+    "antonin_edge::Dva mozky, jeden nápad a nulový zisk! Příště si radši šeptejte jiné odpovědi.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Dva mozky, jeden nápad a nulový zisk! Příště si radši šeptejte jiné odpovědi.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:20:53.090Z",
+      "lastPlayedAt": "2026-12-30T21:20:53.090Z"
+    },
+    "antonin_edge::Au, Jiřina drží sérii 2 omylů!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Au, Jiřina drží sérii 2 omylů!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:22:02.138Z",
+      "lastPlayedAt": "2026-12-30T21:22:02.138Z"
+    },
+    "antonin_edge::Možná by to chtělo na chvilku vyměnit židli nebo si jen srovnat karmu.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Možná by to chtělo na chvilku vyměnit židli nebo si jen srovnat karmu.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:22:03.770Z",
+      "lastPlayedAt": "2026-12-30T21:22:03.770Z"
+    },
+    "tomi_mp3::Jestli vám to dneska nepůjde, nevadí, pořád můžete tvrdit, že cvičíte Stanislavského metodu jako Eva s Danielem. Jedeme dál!": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Jestli vám to dneska nepůjde, nevadí, pořád můžete tvrdit, že cvičíte Stanislavského metodu jako Eva s Danielem. Jedeme dál!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:22:14.172Z",
+      "lastPlayedAt": "2026-12-30T21:22:14.172Z"
+    },
+    "antonin_edge::Který český hrad nebo zámek je podle lidí nejznámější?": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Který český hrad nebo zámek je podle lidí nejznámější?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:22:16.337Z",
+      "lastPlayedAt": "2026-12-30T21:22:16.337Z"
+    },
+    "tomi_mp3::První příčka! Tomi Paci by vám za tohle věnoval autogram i mrknutí!": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "První příčka! Tomi Paci by vám za tohle věnoval autogram i mrknutí!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:22:43.695Z",
+      "lastPlayedAt": "2026-12-30T21:22:43.695Z"
+    },
+    "tomi_mp3::Pěkně jste to odhadli! Sice žádný ohňostroj nad Bruntálem, ale domácí pohoda z toho přímo sálá.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Pěkně jste to odhadli! Sice žádný ohňostroj nad Bruntálem, ale domácí pohoda z toho přímo sálá.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:23:13.718Z",
+      "lastPlayedAt": "2026-12-30T21:23:13.718Z"
+    },
+    "tomi_mp3::Nešetřete síly, na šetření je času dost až po hře.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Nešetřete síly, na šetření je času dost až po hře.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:23:42.500Z",
+      "lastPlayedAt": "2026-12-30T21:23:42.500Z"
+    },
+    "antonin_edge::Konec se blíží: 1!": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Konec se blíží: 1!",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:23:43.396Z",
+      "lastPlayedAt": "2026-12-30T21:23:43.396Z"
+    },
+    "tomi_mp3::Odměna po náročném dni! Zavřeš dveře od práce a celý svět ti konečně může být ukradený.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Odměna po náročném dni! Zavřeš dveře od práce a celý svět ti konečně může být ukradený.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:24:01.853Z",
+      "lastPlayedAt": "2026-12-30T21:24:01.853Z"
+    },
+    "tomi_mp3::Co vás spolehlivě potěší po náročném dni v práci?": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Co vás spolehlivě potěší po náročném dni v práci?",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:24:01.858Z",
+      "lastPlayedAt": "2026-12-30T21:24:01.858Z"
+    },
+    "tomi_mp3::Večeře! Jen si neobjednávej špagety s česnekem, pokud chceš i druhou pusu.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Večeře! Jen si neobjednávej špagety s česnekem, pokud chceš i druhou pusu.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:24:27.075Z",
+      "lastPlayedAt": "2026-12-30T21:24:27.075Z"
+    },
+    "tomi_mp3::Zlatá střední cesta? Kdepak, tohle byl rovnou vrchol hitparády! Berušky by nadšeně tleskaly křídly.": {
+      "voice": "tomi_mp3",
+      "preset": "tomi",
+      "source": "disk",
+      "text": "Zlatá střední cesta? Kdepak, tohle byl rovnou vrchol hitparády! Berušky by nadšeně tleskaly křídly.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:25:16.065Z",
+      "lastPlayedAt": "2026-12-30T21:25:16.065Z"
+    },
+    "antonin_edge::Takhle má vypadat poctivá česká bitva! Díky všem za odvahu a skvělé tipy.": {
+      "voice": "antonin_edge",
+      "preset": "tomi",
+      "source": "edge",
+      "text": "Takhle má vypadat poctivá česká bitva! Díky všem za odvahu a skvělé tipy.",
+      "count": 1,
+      "firstPlayedAt": "2026-12-30T21:25:47.966Z",
+      "lastPlayedAt": "2026-12-30T21:25:47.966Z"
+    }
+  }
+}

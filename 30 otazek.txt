@@ -1,0 +1,608 @@
+Vyplňto.cz — komplexní realizace online průzkumůVyplňto.cz logo
+Přihlášení do klientské sekce Nová registrace
+Úvod
+Dotazníky
+Výsledky
+Licence
+Jak na to
+Ceník
+Kontakt
+Vyplňto.cz > Průzkumy > Archiv výsledků > Co na to Češi
+
+Co na to Češi
+AI personalizace nabídky v e-shopech
+→ Všímáte si personalizovaných nabídek v e-shopech? Jak na Vás působí, když se Vám e-shop snaží doporučit něco, co si myslí, že opravdu potřebujete? ←
+(veřejné výsledky 31. 12. 2026)
+Základní údaje o provedeném průzkumu
+Autor průzkumu:	Lucie Bauerová
+Šetření:	28. 05. 2019 - 28. 05. 2019
+Počet respondentů:	160
+Počet otázek (max/průměr):	30 / 29.96
+Použité ochrany:	žádné
+Zobrazení otázek:	celý dotazník najednou
+Návratnost dotazníků:	26,1 %
+Návratnost dotazníků je dána poměrem vyplněných a zobrazených dotazníků. Jedná se o orientační údaj, který nebere v potaz ty oslovené respondenty, kteří ani nezobrazili úvodní text (neklikli na odkaz na dotazník).
+Průměrná doba vyplňování:	00.06:26
+Stáhnout surová data:	XLS XLSX CSV XHTML PDF-1 PDF-2 PDF-kódy
+Stáhnout grafy:	Všechny grafy
+odpovědi & grafy   segmentace     zdroje   dotazník   citovat
+Úvodní informace zveřejněné respondentům
+Připravuji hru na rodinnou oslavu ve stylu známého českého pořadu. Díky za odpovědi :)
+
+Odpovědi respondentů
+1. Co si myslíte, že znamená slovo "vošouch"?
+Povinná otázka, respondent musel napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+Bramborák	44	27,5 %	27,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+jídlo	14	8,75 %	8,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+nevím	11	6,88 %	6,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+úchyl	8	5 %	5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+brambor	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Divný člověk	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Naběračka	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+knedlik	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+milenec	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Brambora	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	66	41,25 %	41,25 %	 
+Graf
+
+2. Co vás jako první napadne při slově Plzeň?
+Povinná otázka, respondent musel napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+Pivo	137	85,63 %	85,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Město	5	3,13 %	3,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Fotbal	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+západ ČR	1	0,63 %	0,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+pivoooo	1	0,63 %	0,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Nářečí	1	0,63 %	0,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Hokej	1	0,63 %	0,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Skoro domov	1	0,63 %	0,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+z tama	1	0,63 %	0,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Město kultury	1	0,63 %	0,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	8	5 %	5 %	 
+Graf
+
+3. Co vám doma nikdy nechybí v lednici?
+Povinná otázka, respondent musel napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+Máslo	39	24,38 %	24,38 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+mléko	26	16,25 %	16,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+vejce	10	6,25 %	6,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Kečup	10	6,25 %	6,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+zelenina	9	5,63 %	5,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Sýr	9	5,63 %	5,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Pivo	7	4,38 %	4,38 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Jogurt	7	4,38 %	4,38 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Vajíčka	5	3,13 %	3,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+víno	5	3,13 %	3,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	33	20,63 %	20,63 %	 
+Graf
+
+4. Jakou činnost děti nejradši dělají před spaním?
+Povinná otázka, respondent musel napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+zlobí	24	15 %	15 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+poslouchají pohádku	12	7,5 %	7,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Koukají na pohádky	11	6,88 %	6,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Hrají si	10	6,25 %	6,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Poslouchají pohádky	7	4,38 %	4,38 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Čtení	7	4,38 %	4,38 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+pohádky	5	3,13 %	3,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+koukají na TV	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Koukají na televizi	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+čtou si	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	73	45,63 %	45,63 %	 
+Graf
+
+5. Jakou činností zaháníte depresi?
+Nepovinná otázka, respondent mohl napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+Sport	11	7,14 %	6,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+jídlo	10	6,49 %	6,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Spánek	10	6,49 %	6,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Jídlem	9	5,84 %	5,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Sportem	7	4,55 %	4,38 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Jezením	6	3,9 %	3,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+spánkem	6	3,9 %	3,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Úklid	4	2,6 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Hudbou	4	2,6 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+pitím	3	1,95 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	84	54,55 %	52,5 %	 
+Graf
+
+6. Čím otevřete víno, když nemáte vývrtku?
+Povinná otázka, respondent musel napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+nožem	30	18,75 %	18,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+vařečkou	23	14,38 %	14,38 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Klíčem	6	3,75 %	3,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Nozem	5	3,13 %	3,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Nůž	5	3,13 %	3,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Botou	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Ničím	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Nevím	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Vařečka	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Rukou	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	75	46,88 %	46,88 %	 
+Graf
+
+7. Jmenujte film, která zaručeně dávají každé Vánoce
+Nepovinná otázka, respondent mohl napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+Sám doma	33	20,63 %	20,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Tři oříšky pro Popelku	24	15 %	15 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Popelka	21	13,13 %	13,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Pelíšky	19	11,88 %	11,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+mrazík	17	10,63 %	10,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+láska nebeská	16	10 %	10 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Grinch	14	8,75 %	8,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+3 oříšky pro Popelku	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Tri orisky pro Popelku	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Anděl páně	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	8	5 %	5 %	 
+Graf
+
+8. K jaké věci byste se nikdy nepřiznali?
+Povinná otázka, respondent musel napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+Nevera	21	13,13 %	13,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+k nevěře	16	10 %	10 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Krádež	13	8,13 %	8,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+nevím	8	5 %	5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+k vraždě	7	4,38 %	4,38 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+vražda	6	3,75 %	3,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Ke krádeži	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Nevěře	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+k podvodu	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+K nevere	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	76	47,5 %	47,5 %	 
+Graf
+
+9. Jaký je váš nejhorší zlozvyk?
+Povinná otázka, respondent musel napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+Kousaní nehtů	39	24,38 %	24,38 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+kouření	13	8,13 %	8,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Lenost	6	3,75 %	3,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+prokrastinace	6	3,75 %	3,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Dloubání v nose	5	3,13 %	3,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Sladkosti	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+šťourání v nose	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Žádný	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Křupání kloubů	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Koureni	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	76	47,5 %	47,5 %	 
+Graf
+
+10. Jmenujte jednu aktivitu, která se dělá v létě?
+Povinná otázka, respondent musel napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+plavání	49	30,63 %	30,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Koupani	43	26,88 %	26,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+opalování	25	15,63 %	15,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Grilování	6	3,75 %	3,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+koupání v bazénu	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+stanování	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Cyklistika	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+jízda na kole	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Volejbal	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+opalování se	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	24	15 %	15 %	 
+Graf
+
+11. Co si nesmíte zapomenout, když zamíříte v zimě na hory?
+Povinná otázka, respondent musel napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+Lyže	72	45 %	45 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+teple oblečení	16	10 %	10 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Lyze	15	9,38 %	9,38 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Bundu	11	6,88 %	6,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+čepici	9	5,63 %	5,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Rukavice	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+boty	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Zimní oblečení	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Ponožky	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Snowboard	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	21	13,13 %	13,13 %	 
+Graf
+
+12. Jmenujte jednu věc, kterou byste nechtěli zažít na dovolené.
+Povinná otázka, respondent musel napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+okradení	7	4,38 %	4,38 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Krádež	6	3,75 %	3,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+teroristický útok	6	3,75 %	3,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Úraz	6	3,75 %	3,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+déšť	5	3,13 %	3,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+tsunami	5	3,13 %	3,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Únos	5	3,13 %	3,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Průjem	5	3,13 %	3,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+nemoc	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Kradez	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	107	66,88 %	66,88 %	 
+Graf
+
+13. Jmenujte něco, co by lékař mohl vytáhnout z pacienta
+Povinná otázka, respondent musel napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+Slepé střevo	9	5,63 %	5,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+klíště	6	3,75 %	3,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+tasemnice	6	3,75 %	3,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Dítě	6	3,75 %	3,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Tampon	6	3,75 %	3,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Tasemnici	6	3,75 %	3,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Nádor	5	3,13 %	3,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+zub	5	3,13 %	3,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Krev	5	3,13 %	3,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+střevo	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	102	63,75 %	63,75 %	 
+Graf
+
+14. Jmenujte typ spodního prádla
+Povinná otázka, respondent musel napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+tanga	48	30 %	30 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Kalhotky	47	29,38 %	29,38 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+podprsenka	29	18,13 %	18,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+brazilky	7	4,38 %	4,38 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Boxerky	5	3,13 %	3,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Trenky	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+slipy	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Poprsenka	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+košilka	1	0,63 %	0,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+spodky	1	0,63 %	0,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	14	8,75 %	8,75 %	 
+Graf
+
+15. Čeho nebo koho se nejvíce bojí malé děti?
+Povinná otázka, respondent musel napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+čerta	35	21,88 %	21,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+bubáka	20	12,5 %	12,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Čertů	16	10 %	10 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+čert	15	9,38 %	9,38 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+bubáků	11	6,88 %	6,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+strašidel	9	5,63 %	5,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Tmy	7	4,38 %	4,38 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Bubák	6	3,75 %	3,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Certa	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Klaunů	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	34	21,25 %	21,25 %	 
+Graf
+
+16. Při jakém povolání se používá služební odznak?
+Povinná otázka, respondent musel napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+policie	79	49,38 %	49,38 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Policista	53	33,13 %	33,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+policajt	9	5,63 %	5,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+revizor	5	3,13 %	3,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Voják	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+hasič	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Policie.	1	0,63 %	0,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Detektiv	1	0,63 %	0,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Policajti	1	0,63 %	0,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+u policie	1	0,63 %	0,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	4	2,5 %	2,5 %	 
+Graf
+
+17. Kam byste vzali protějšek na první rande?
+Povinná otázka, respondent musel napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+restaurace	26	16,25 %	16,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+kino	25	15,63 %	15,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+kavárna	13	8,13 %	8,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+do kina	11	6,88 %	6,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Do kavárny	10	6,25 %	6,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Do restaurace	9	5,63 %	5,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Na procházku	6	3,75 %	3,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Večeře	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+park	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Do parku	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	48	30 %	30 %	 
+Graf
+
+18. Jaká surovina je potřeba při přípravě chilli con carne?
+Povinná otázka, respondent musel napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+Fazole	74	46,25 %	46,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Chilli	40	25 %	25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+kukuřice	9	5,63 %	5,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+maso	8	5 %	5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+mleté maso	7	4,38 %	4,38 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+chili	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Kukurice	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Čokoláda	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+hovězí	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Kuře	1	0,63 %	0,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	12	7,5 %	7,5 %	 
+Graf
+
+19. Co je bílé?
+Povinná otázka, respondent musel napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+sníh	83	51,88 %	51,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Víno	19	11,88 %	11,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+mléko	6	3,75 %	3,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Zeď	6	3,75 %	3,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+papír	5	3,13 %	3,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+mraky	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+kun	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Mrak	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+prostěradlo	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Svatebni saty	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	27	16,88 %	16,88 %	 
+Graf
+
+20. Jmenujte něco, co ženy dělají, když chtějí svést muže
+Povinná otázka, respondent musel napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+Flirtují	16	10 %	10 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Hraji si s vlasy	12	7,5 %	7,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Usmívají se	10	6,25 %	6,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+svlékají se	6	3,75 %	3,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Mrkají	5	3,13 %	3,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Úsměv	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Striptýz	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Sexy prádlo	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Odhalují se	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+pěkně se obléknou	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	95	59,38 %	59,38 %	 
+Graf
+
+21. Co byste udělali jako první, kdybyste ztroskotali na pustém ostrově?
+Povinná otázka, respondent musel napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+Hledala vodu	5	3,13 %	3,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Našla vodu	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Prozkoumala bych ho	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Rozdělala oheň	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Průzkum okolí	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Ohen	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Pláč	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Volala o pomoc	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+rozbrečela bych se	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Postavila přístřešek	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	131	81,88 %	81,88 %	 
+Graf
+
+22. Z jakého důvodu byste dali v práci výpověď?
+Povinná otázka, respondent musel napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+Šikana	16	10 %	10 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Málo peněz	16	10 %	10 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+špatný kolektiv	9	5,63 %	5,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+malý plat	8	5 %	5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Nespokojenost	5	3,13 %	3,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Lepší nabídka	5	3,13 %	3,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Nizky plat	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+špatné vztahy	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Kolektiv	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+špatné pracovní podmínky	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	90	56,25 %	56,25 %	 
+Graf
+
+23. Za co může dítě ze školy přinést poznámku?
+Povinná otázka, respondent musel napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+Vyrušování	15	9,38 %	9,38 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Zlobení	8	5 %	5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Nevhodné chování	6	3,75 %	3,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Za vyrušování	6	3,75 %	3,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+chování	5	3,13 %	3,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Špatne chování	5	3,13 %	3,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Vyrusovani	5	3,13 %	3,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+za zlobení	5	3,13 %	3,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Drzost	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+zapomenutý úkol	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	98	61,25 %	61,25 %	 
+Graf
+
+24. Kam je nevhodné přijít v džínách?
+Povinná otázka, respondent musel napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+divadlo	55	34,38 %	34,38 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+do divadla	43	26,88 %	26,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Na svatbu	10	6,25 %	6,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Ples	10	6,25 %	6,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+svatba	5	3,13 %	3,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Pohřeb	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Na ples	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Na pohřeb	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Kostel	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Národní divadlo	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	23	14,38 %	14,38 %	 
+Graf
+
+25. Co máte na pracovním stole?
+Povinná otázka, respondent musel napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+počítač	39	24,38 %	24,38 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Notebook	18	11,25 %	11,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Bordel	13	8,13 %	8,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+propisku	7	4,38 %	4,38 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Tužky	7	4,38 %	4,38 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Pocitac	7	4,38 %	4,38 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Tužku	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Nepořádek	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+telefon	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Mobil	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	56	35 %	35 %	 
+Graf
+
+26. Jaké jídlo vaříte na Nový rok?
+Povinná otázka, respondent musel napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+čočku	52	32,5 %	32,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Čočka	20	12,5 %	12,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+cocku	8	5 %	5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+žádné	7	4,38 %	4,38 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Čočkovou polévku	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Chlebíčky	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Jednohubky	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Cokoliv	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Cocka	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+česnečku	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	55	34,38 %	34,38 %	 
+Graf
+
+27. Co si nejčastěji kupujete za odměnu?
+Povinná otázka, respondent musel napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+Oblečení	42	26,25 %	26,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+jídlo	23	14,38 %	14,38 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Čokoládu	12	7,5 %	7,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Obleceni	8	5 %	5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+boty	8	5 %	5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Sladkosti	7	4,38 %	4,38 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+víno	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Sladkost	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+kosmetiku	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Knihu	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	47	29,38 %	29,38 %	 
+Graf
+
+28. Co vám pomáhá na kocovinu?
+Povinná otázka, respondent musel napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+Spánek	23	14,38 %	14,38 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Voda	10	6,25 %	6,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Nic	10	6,25 %	6,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+česnečka	8	5 %	5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+vývar	6	3,75 %	3,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Brufen	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ibalgin	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Cola	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Pivo	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Spat	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	83	51,88 %	51,88 %	 
+Graf
+
+29. Jakou TV stanici sledujete nejčastěji?
+Povinná otázka, respondent musel napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+nova	50	31,25 %	31,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+prima cool	12	7,5 %	7,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Prima	9	5,63 %	5,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+žádnou	8	5 %	5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+HBO	6	3,75 %	3,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Prima comedy central	6	3,75 %	3,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Nova 2	5	3,13 %	3,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+čt sport	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+nemám TV	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+prima comedy	2	1,25 %	1,25 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	55	34,38 %	34,38 %	 
+Graf
+
+30. Kam byste nikdy nešli sami?
+Povinná otázka, respondent musel napsat odpověď vlastními slovy.
+
+Odpověď	Počet	Lokálně %	Globálně %	Akce
+Do lesa	16	10 %	10 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Do kina	9	5,63 %	5,63 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+v noci do lesa	7	4,38 %	4,38 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+na hřbitov	6	3,75 %	3,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Kino	6	3,75 %	3,75 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+na koncert	5	3,13 %	3,13 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+divadlo	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Les	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+Do divadla	4	2,5 %	2,5 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+do baru	3	1,88 %	1,88 %	Krátkodobě zobrazit jen respondenty s touto odpovědí   Krátkodobě odstranit respondenty s touto odpovědí
+ostatní odpovědi	96	60 %	60 %	 
+Graf
+
+SEGMENTACE RESPONDENTŮ A OVĚŘOVÁNÍ HYPOTÉZ BETA
+Pomocí tohoto nástroje můžete získat přepočítané výsledky pro jednotlivé segmenty respondentů a zjistit, zda se odpovědi určitého segmentu respondentů liší od „průměrného” respondenta. Funkce je v tomto momentě v testovacím režimu a zcela bez záruky, nepoužívejte ji jako jedinou metodu pro vyhodnocení hypotéz!
+
+Metodická část této funkce se teprve připravuje, časem přibude podpora také pro chybějící typy otázek. V případě, že objevíte nějakou chybu, neváhejte mě kontaktovat.
+
+Nebyly nalezeny žádné vhodné segmentační otázky.
+
+Citace
+Bauerová , L. – Co na to Češi (výsledky průzkumu), 2019. Dostupné online na https://co-na-to-cesi.vyplnto.cz.
+Licence Creative Commons   Výsledky průzkumu podléhají licenci Creative Commons Uveďte autora 3.0 Česko
+
+Poznámky:
+1) Globální procenta se počítají s ohledem na celkový počet respondentů, lokální četnost bere potaz pouze respondenty, kteří danou otázku zodpověděli.
+2) U otázek typu "seznam - alespoň jedna" si mohli respondenti zvolit více odpovědí, proto součet procent u jednotlivých odpovědí nemusí dát dohromady 100 %
+3) Na povinnou otázku musí respondent zodpovědět pouze v případě, kdy mu je zobrazena. Dotazník může obsahovat skoky mezi otázkami, takže lze na základě určitých odpovědí některé otázky přeskakovat.
+
+Zadavatelka průzkumu
+Lucie Bauerová
+
+Diskuse k tématu
+Jméno:
+
+Zpráva:
+
+ Poslat zprávu
+HTML značky nepovoleny.
+
+Šárka: chci hrat hru co na to cesi
+
+08. července 2025 v 14:56
+reagovat | smazat
+
+Petr Soukup : Dobrý den, že se nestydíte dát pana Petra Nečase do vysílání TV zloděje a lháře, který rozkládal naší republiku aby říkal co je pro nás nejlepší. Je to ostuda naší republiky. To už je moc jak Topolánek a spol.
+
+10. srpna 2022 v 20:18
+reagovat | smazat
+
+aneta musilová: dobrý den chtěla by sem si zahrát hru co na to češi
+
+16. března 2022 v 10:38
+reagovat | smazat
+
+Anna: Jhjjj
+
+05. srpna 2021 v 11:32
+reagovat | smazat
+
+Jura Jura: Nnn
+
+09. května 2021 v 14:32
+reagovat | smazat
+
+ne: anojcau
+
+15. února 2021 v 18:29
+reagovat | smazat
+
+ne: cau
+
+15. února 2021 v 18:29
+reagovat | smazat
+
+Nahoru Facebook RSS - aktuální průzkumy RSS - veřejné výsledky
+
+Obchodní podmínky Zásady zpracování osobních údajů Partneři Reference Pro školy Přihlášení respondentů StatistikyREST API
+© Marek Demčák 2008 - 2026

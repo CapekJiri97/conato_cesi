@@ -1,0 +1,1934 @@
+[
+  {
+    "id": "0aa457a0e3e306e5",
+    "category": "cb_generic_stealAttempt",
+    "priority": "steal",
+    "text": "Pozor, loupež století je tady! Tři křížky a soupeř má šanci shrábnout celý bank!",
+    "file": "0aa457a0e3e306e5.mp3"
+  },
+  {
+    "id": "0de9d244769881fa",
+    "category": "cb_generic_stealAttempt",
+    "priority": "steal",
+    "text": "Bacha přátelé! Jediná správná odpověď teď může obrátit celé kolo naruby!",
+    "file": "0de9d244769881fa.mp3"
+  },
+  {
+    "id": "0b5b83dfe6b6d51d",
+    "category": "cb_generic_stealAttempt",
+    "priority": "steal",
+    "text": "Tři křížky jak vysvědčení! Poraďte se dobře, teď jde o všechno!",
+    "file": "0b5b83dfe6b6d51d.mp3"
+  },
+  {
+    "id": "84bdff7d36511069",
+    "category": "cb_generic_stealAttempt",
+    "priority": "steal",
+    "text": "Nasadit rukavice, vytáhnout šperhák — přichází moment velké krádeže!",
+    "file": "84bdff7d36511069.mp3"
+  },
+  {
+    "id": "8179e41ef66ce346",
+    "category": "cb_generic_stealAttempt",
+    "priority": "steal",
+    "text": "Tohle je adrenalin jako před posledním refrenem! Jedna trefa a berete všechno!",
+    "file": "8179e41ef66ce346.mp3"
+  },
+  {
+    "id": "64a4917823b3a575",
+    "category": "cb_generic_stealAttempt",
+    "priority": "steal",
+    "text": "Šance na krádež! Tady stačí jediný přesný zásah a soupeř jde s nulou.",
+    "file": "64a4917823b3a575.mp3"
+  },
+  {
+    "id": "797dcb0c9ef7878f",
+    "category": "cb_generic_stealAttempt",
+    "priority": "steal",
+    "text": "Ticho ve studiu! Jeden jediný pokus rozhodne, komu spadne do klína celý bank.",
+    "file": "797dcb0c9ef7878f.mp3"
+  },
+  {
+    "id": "02837b43f2943ad4",
+    "category": "cb_generic_stealAttempt",
+    "priority": "steal",
+    "text": "Soupeř zaváhal třikrát — teď máte jejich body doslova na talíři!",
+    "file": "02837b43f2943ad4.mp3"
+  },
+  {
+    "id": "506430fdab2abdb1",
+    "category": "cb_generic_stealAttempt",
+    "priority": "steal",
+    "text": "Krádež na obzoru! Stačí i poslední skrytá drobnost na tabuli.",
+    "file": "506430fdab2abdb1.mp3"
+  },
+  {
+    "id": "477df826e04901f5",
+    "category": "cb_generic_stealAttempt",
+    "priority": "steal",
+    "text": "Napětí by se dalo krájet nožem! Zkusíte vykrást bank, nebo jim ho zachráníte?",
+    "file": "477df826e04901f5.mp3"
+  },
+  {
+    "id": "fa2c7fb031c0cd2f",
+    "category": "cb_generic_stealSuccess",
+    "priority": "steal",
+    "text": "Dokonalá loupež! Celý bank mění majitele a druhý tým jen bezmocně kouká!",
+    "file": "fa2c7fb031c0cd2f.mp3"
+  },
+  {
+    "id": "9ad9ffbe349d7b32",
+    "category": "cb_generic_stealSuccess",
+    "priority": "steal",
+    "text": "Krádež jako z filmu! Stačil jediný tip a všechno je rázem vaše!",
+    "file": "9ad9ffbe349d7b32.mp3"
+  },
+  {
+    "id": "6937f5dad6030d58",
+    "category": "cb_generic_stealSuccess",
+    "priority": "steal",
+    "text": "Bum! Takhle se vykrádá tabule — čistá práce bez jediné chyby!",
+    "file": "6937f5dad6030d58.mp3"
+  },
+  {
+    "id": "f64b9e176a8c7735",
+    "category": "cb_generic_stealSuccess",
+    "priority": "steal",
+    "text": "Neuvěřitelné! Vzali jste jim všechno jak výplatu v předvečer dovolené!",
+    "file": "f64b9e176a8c7735.mp3"
+  },
+  {
+    "id": "7ac2521a56a2b587",
+    "category": "cb_generic_stealSuccess",
+    "priority": "steal",
+    "text": "Zloději století! Bank je doma a soupeř má za celé kolo čistou nulu!",
+    "file": "7ac2521a56a2b587.mp3"
+  },
+  {
+    "id": "21fd25f9a2a61e59",
+    "category": "cb_generic_stealSuccess",
+    "priority": "steal",
+    "text": "Parádní rána pod pás! Jeden přesný úder a celý balík bodů je fuč!",
+    "file": "21fd25f9a2a61e59.mp3"
+  },
+  {
+    "id": "38909ae1d0a35a5b",
+    "category": "cb_generic_stealSuccess",
+    "priority": "steal",
+    "text": "Tomu říkám chladná hlava! Krádež vyšla na sto procent!",
+    "file": "38909ae1d0a35a5b.mp3"
+  },
+  {
+    "id": "8ee43dc38a368310",
+    "category": "cb_generic_stealSuccess",
+    "priority": "steal",
+    "text": "Tomi Paci žasne! Takhle elegantní krádež jsem neviděl od roku osmdesát sedm!",
+    "file": "8ee43dc38a368310.mp3"
+  },
+  {
+    "id": "194f52dffe922a9d",
+    "category": "cb_generic_stealFailed",
+    "priority": "steal",
+    "text": "Krádež zkrachovala! Obránci si mohou zhluboka vydechnout, bank zůstává doma!",
+    "file": "194f52dffe922a9d.mp3"
+  },
+  {
+    "id": "34a2fcc31ee566e1",
+    "category": "cb_generic_stealFailed",
+    "priority": "steal",
+    "text": "Těsně vedle! Zlodějům spadl pytel na zem a body zůstávají původnímu týmu!",
+    "file": "34a2fcc31ee566e1.mp3"
+  },
+  {
+    "id": "1f889dd8e58010c6",
+    "category": "cb_generic_stealFailed",
+    "priority": "steal",
+    "text": "Tentokrát nic! Obrana vydržela a celý bank se sype zachráncům!",
+    "file": "1f889dd8e58010c6.mp3"
+  },
+  {
+    "id": "d1e76186092ffb37",
+    "category": "cb_generic_stealFailed",
+    "priority": "steal",
+    "text": "Škoda, ale takový je život! Kradoucí tým odchází s prázdnou.",
+    "file": "d1e76186092ffb37.mp3"
+  },
+  {
+    "id": "4c7533b26bdf9d12",
+    "category": "cb_generic_stealFailed",
+    "priority": "steal",
+    "text": "Neprošlo to! Obránci teď slaví jako by vyhráli mistrovství.",
+    "file": "4c7533b26bdf9d12.mp3"
+  },
+  {
+    "id": "7396e81b1bc0c902",
+    "category": "cb_generic_stealFailed",
+    "priority": "steal",
+    "text": "Dveře k trezoru zůstaly zamčené! Všechny body si nechává hrající tým.",
+    "file": "7396e81b1bc0c902.mp3"
+  },
+  {
+    "id": "79c787c7cc095209",
+    "category": "cb_generic_stealFailed",
+    "priority": "steal",
+    "text": "Zásah do prázdna — velká šance na krádež právě vypršela!",
+    "file": "79c787c7cc095209.mp3"
+  },
+  {
+    "id": "7252622cd13d46ae",
+    "category": "cb_generic_stealFailed",
+    "priority": "steal",
+    "text": "Pořádná úleva na jedné straně a zklamání na druhé. Obrana slavila úspěch!",
+    "file": "7252622cd13d46ae.mp3"
+  },
+  {
+    "id": "b65349c52a00240d",
+    "category": "cb_generic_stealBoardCleared",
+    "priority": "steal",
+    "text": "Čistá práce! Vyčistili jste celou tabuli a berete plný bank bez jediné krádeže!",
+    "file": "b65349c52a00240d.mp3"
+  },
+  {
+    "id": "24f69e1e442dce3d",
+    "category": "cb_generic_stealBoardCleared",
+    "priority": "steal",
+    "text": "Bez ztráty kytičky! Všechny odpovědi jsou venku a body jdou zaslouženě vám!",
+    "file": "24f69e1e442dce3d.mp3"
+  },
+  {
+    "id": "260e2a758c617d60",
+    "category": "cb_generic_stealBoardCleared",
+    "priority": "steal",
+    "text": "Totální dominance! Tabule je prázdná a soupeř ani nedostal šanci zaklepat!",
+    "file": "260e2a758c617d60.mp3"
+  },
+  {
+    "id": "48c5eb483f8d6b52",
+    "category": "cb_generic_stealBoardCleared",
+    "priority": "steal",
+    "text": "Smekám paruku! Takhle soustředěně vyčistit tabuli chce skutečnou týmovou chemii.",
+    "file": "48c5eb483f8d6b52.mp3"
+  },
+  {
+    "id": "92b1d7196d24a82d",
+    "category": "cb_generic_stealBoardCleared",
+    "priority": "steal",
+    "text": "Masakr na tabuli! Poslední políčko padlo a celý bank putuje přímo k vám!",
+    "file": "92b1d7196d24a82d.mp3"
+  },
+  {
+    "id": "edb05008bd699d96",
+    "category": "cb_generic_stealBoardCleared",
+    "priority": "steal",
+    "text": "Vymalováno! Nikdo si neškrtl, všechny tipy sedly jak hrnec na pokličku.",
+    "file": "edb05008bd699d96.mp3"
+  },
+  {
+    "id": "ebc327b3e86c18b8",
+    "category": "cb_generic_stealBoardCleared",
+    "priority": "steal",
+    "text": "Dokonalé kolo! Od první do poslední odpovědi jste jeli jako dobře namazaný stroj.",
+    "file": "ebc327b3e86c18b8.mp3"
+  },
+  {
+    "id": "9482f762cc9b43ff",
+    "category": "cb_generic_stealBoardCleared",
+    "priority": "steal",
+    "text": "Tohle bylo profesionální! Tabule komplet odhalena a nula pro soupeře!",
+    "file": "9482f762cc9b43ff.mp3"
+  },
+  {
+    "id": "df2161effe120a7b",
+    "category": "cb_mod_opener_intro",
+    "priority": "modular",
+    "text": "Pozor, další kolo startuje!",
+    "file": "df2161effe120a7b.mp3"
+  },
+  {
+    "id": "c62e8c405dff285e",
+    "category": "cb_mod_opener_intro",
+    "priority": "modular",
+    "text": "Nalaďte hlavy na českou vlnu!",
+    "file": "c62e8c405dff285e.mp3"
+  },
+  {
+    "id": "e49acf86965dbf65",
+    "category": "cb_mod_opener_intro",
+    "priority": "modular",
+    "text": "Tak se předveďte, přátelé!",
+    "file": "e49acf86965dbf65.mp3"
+  },
+  {
+    "id": "e3fc16f608597fb0",
+    "category": "cb_mod_opener_intro",
+    "priority": "modular",
+    "text": "Nové zadání je na stole!",
+    "file": "e3fc16f608597fb0.mp3"
+  },
+  {
+    "id": "93f4f517888e14b6",
+    "category": "cb_mod_opener_intro",
+    "priority": "modular",
+    "text": "Hluboký nádech a jedeme!",
+    "file": "93f4f517888e14b6.mp3"
+  },
+  {
+    "id": "d3d0953f741125b9",
+    "category": "cb_mod_opener_intro",
+    "priority": "modular",
+    "text": "Teď se ukáže pravda!",
+    "file": "d3d0953f741125b9.mp3"
+  },
+  {
+    "id": "553731d4bb03446b",
+    "category": "cb_mod_opener_intro",
+    "priority": "modular",
+    "text": "Máme tu čerstvou otázku!",
+    "file": "553731d4bb03446b.mp3"
+  },
+  {
+    "id": "9358785ca1744759",
+    "category": "cb_mod_opener_intro",
+    "priority": "modular",
+    "text": "Už vám začínají tikat vteřiny!",
+    "file": "9358785ca1744759.mp3"
+  },
+  {
+    "id": "df2a69d25ab0d77b",
+    "category": "cb_mod_opener_hit",
+    "priority": "modular",
+    "text": "Výborně, to je zásah!",
+    "file": "df2a69d25ab0d77b.mp3"
+  },
+  {
+    "id": "e52b008121e8e5bd",
+    "category": "cb_mod_opener_hit",
+    "priority": "modular",
+    "text": "Je to tam, bodíky cinkají!",
+    "file": "e52b008121e8e5bd.mp3"
+  },
+  {
+    "id": "dab4dff1f1e9b29f",
+    "category": "cb_mod_opener_hit",
+    "priority": "modular",
+    "text": "Skvělý čuch, přátelé!",
+    "file": "dab4dff1f1e9b29f.mp3"
+  },
+  {
+    "id": "16bc26cc5ef3eb9c",
+    "category": "cb_mod_opener_hit",
+    "priority": "modular",
+    "text": "Bum, tabule se otočila!",
+    "file": "16bc26cc5ef3eb9c.mp3"
+  },
+  {
+    "id": "b3adc3145f67cd3b",
+    "category": "cb_mod_opener_hit",
+    "priority": "modular",
+    "text": "Takhle se mi to líbí!",
+    "file": "b3adc3145f67cd3b.mp3"
+  },
+  {
+    "id": "c31ec97a31d859ff",
+    "category": "cb_mod_opener_hit",
+    "priority": "modular",
+    "text": "Čistá trefa do černého!",
+    "file": "c31ec97a31d859ff.mp3"
+  },
+  {
+    "id": "ca8d11ad3e81132e",
+    "category": "cb_mod_opener_hit",
+    "priority": "modular",
+    "text": "Krásně odhadnuto!",
+    "file": "ca8d11ad3e81132e.mp3"
+  },
+  {
+    "id": "c72953b92b7912cc",
+    "category": "cb_mod_opener_hit",
+    "priority": "modular",
+    "text": "No pane jo, tohle sedlo!",
+    "file": "c72953b92b7912cc.mp3"
+  },
+  {
+    "id": "75b9a181049cec0f",
+    "category": "cb_mod_opener_miss",
+    "priority": "modular",
+    "text": "Auč, tohle bylo vedle!",
+    "file": "75b9a181049cec0f.mp3"
+  },
+  {
+    "id": "e6ffc6a6fa762fde",
+    "category": "cb_mod_opener_miss",
+    "priority": "modular",
+    "text": "Nula bodů, milí přátelé!",
+    "file": "e6ffc6a6fa762fde.mp3"
+  },
+  {
+    "id": "2f319bf7b7742c6e",
+    "category": "cb_mod_opener_miss",
+    "priority": "modular",
+    "text": "Tabule zůstala potichu.",
+    "file": "2f319bf7b7742c6e.mp3"
+  },
+  {
+    "id": "8ea6573d5da7ff38",
+    "category": "cb_mod_opener_miss",
+    "priority": "modular",
+    "text": "Tohle bohužel neprošlo.",
+    "file": "8ea6573d5da7ff38.mp3"
+  },
+  {
+    "id": "bac591c8d8abdd07",
+    "category": "cb_mod_opener_miss",
+    "priority": "modular",
+    "text": "Tak tudy cesta nevede.",
+    "file": "bac591c8d8abdd07.mp3"
+  },
+  {
+    "id": "ff36a50ed05d0380",
+    "category": "cb_mod_opener_miss",
+    "priority": "modular",
+    "text": "Dobrá snaha, ale prázdno!",
+    "file": "ff36a50ed05d0380.mp3"
+  },
+  {
+    "id": "37d6209501273c0b",
+    "category": "cb_mod_opener_miss",
+    "priority": "modular",
+    "text": "Mimo tabuli jak můj bývalý manažer!",
+    "file": "37d6209501273c0b.mp3"
+  },
+  {
+    "id": "8f02dee40d09d668",
+    "category": "cb_mod_opener_miss",
+    "priority": "modular",
+    "text": "Tenhle tip si dáme jen do archivu.",
+    "file": "8f02dee40d09d668.mp3"
+  },
+  {
+    "id": "def9e619d00d37b1",
+    "category": "cb_mod_opener_steal",
+    "priority": "modular",
+    "text": "Pozor, tři křížky jsou tady!",
+    "file": "def9e619d00d37b1.mp3"
+  },
+  {
+    "id": "4565aac0215265e0",
+    "category": "cb_mod_opener_steal",
+    "priority": "modular",
+    "text": "Přichází velký moment krádeže!",
+    "file": "4565aac0215265e0.mp3"
+  },
+  {
+    "id": "59d4dd1c4f24271f",
+    "category": "cb_mod_opener_steal",
+    "priority": "modular",
+    "text": "Ticho v místnosti, jde o všechno!",
+    "file": "59d4dd1c4f24271f.mp3"
+  },
+  {
+    "id": "80e45bbce5723995",
+    "category": "cb_mod_opener_steal",
+    "priority": "modular",
+    "text": "Loupež století je na spadnutí!",
+    "file": "80e45bbce5723995.mp3"
+  },
+  {
+    "id": "9592d7b56d86563f",
+    "category": "cb_mod_opener_steal",
+    "priority": "modular",
+    "text": "Teď stačí jediný přesný tip!",
+    "file": "9592d7b56d86563f.mp3"
+  },
+  {
+    "id": "7660dd94c4d2c17b",
+    "category": "cb_mod_opener_steal",
+    "priority": "modular",
+    "text": "Soupeř udělal třetí chybu!",
+    "file": "7660dd94c4d2c17b.mp3"
+  },
+  {
+    "id": "062e57051af1d23d",
+    "category": "cb_mod_opener_steal",
+    "priority": "modular",
+    "text": "Celý bank je teď ve hře!",
+    "file": "062e57051af1d23d.mp3"
+  },
+  {
+    "id": "dbe5dad01bde5722",
+    "category": "cb_mod_opener_steal",
+    "priority": "modular",
+    "text": "Šperháky připraveny, jde se krást!",
+    "file": "dbe5dad01bde5722.mp3"
+  },
+  {
+    "id": "91398c57b3bc0264",
+    "category": "cb_mod_closer_intro",
+    "priority": "modular",
+    "text": "Ozzák už drží palce za pultem.",
+    "file": "91398c57b3bc0264.mp3"
+  },
+  {
+    "id": "2921cfb7ecf9e250",
+    "category": "cb_mod_closer_intro",
+    "priority": "modular",
+    "text": "Ať to cinká víc než moje kytara v osmdesátých letech!",
+    "file": "2921cfb7ecf9e250.mp3"
+  },
+  {
+    "id": "64642d1c90e108c0",
+    "category": "cb_mod_closer_intro",
+    "priority": "modular",
+    "text": "Napište první poctivou věc, co vás napadne.",
+    "file": "64642d1c90e108c0.mp3"
+  },
+  {
+    "id": "e2e75b9354322ca3",
+    "category": "cb_mod_closer_intro",
+    "priority": "modular",
+    "text": "Iva říkala, že tohle by dal i náš kocour.",
+    "file": "e2e75b9354322ca3.mp3"
+  },
+  {
+    "id": "c389f4316440bc5f",
+    "category": "cb_mod_closer_intro",
+    "priority": "modular",
+    "text": "Tady se nehraje na slušnost, ale na stovku Čechů.",
+    "file": "c389f4316440bc5f.mp3"
+  },
+  {
+    "id": "662d9beb63ccb24a",
+    "category": "cb_mod_closer_intro",
+    "priority": "modular",
+    "text": "Kdo zaváhá, ten sbírá drobky ze stolu.",
+    "file": "662d9beb63ccb24a.mp3"
+  },
+  {
+    "id": "6681a1b2de6d91f3",
+    "category": "cb_mod_closer_intro",
+    "priority": "modular",
+    "text": "Přemýšlejte rychleji než Lexa nad křížovkou.",
+    "file": "6681a1b2de6d91f3.mp3"
+  },
+  {
+    "id": "020c161c31dad537",
+    "category": "cb_mod_closer_intro",
+    "priority": "modular",
+    "text": "Tomi Paci pozorně sleduje každý váš tah.",
+    "file": "020c161c31dad537.mp3"
+  },
+  {
+    "id": "3c069c4a1ab2ec98",
+    "category": "cb_mod_closer_hit",
+    "priority": "modular",
+    "text": "Takovou jistotu naposledy měly moje vlasy pod lakem.",
+    "file": "3c069c4a1ab2ec98.mp3"
+  },
+  {
+    "id": "b7c81c6aa6f04356",
+    "category": "cb_mod_closer_hit",
+    "priority": "modular",
+    "text": "Soupeři teď nervózně bubnují prsty do stolu.",
+    "file": "b7c81c6aa6f04356.mp3"
+  },
+  {
+    "id": "0f69d4d021a0320d",
+    "category": "cb_mod_closer_hit",
+    "priority": "modular",
+    "text": "Tohle by se líbilo i porotě na hudebních cenách.",
+    "file": "0f69d4d021a0320d.mp3"
+  },
+  {
+    "id": "c4812a62323cdba4",
+    "category": "cb_mod_closer_hit",
+    "priority": "modular",
+    "text": "Zasloužený potlesk a body bezpečně v kapse.",
+    "file": "c4812a62323cdba4.mp3"
+  },
+  {
+    "id": "7ecad24f8f69ffc4",
+    "category": "cb_mod_closer_hit",
+    "priority": "modular",
+    "text": "Takhle se buduje respekt v celém obýváku.",
+    "file": "7ecad24f8f69ffc4.mp3"
+  },
+  {
+    "id": "8f450a76939f9ca1",
+    "category": "cb_mod_closer_hit",
+    "priority": "modular",
+    "text": "Tomi Paci si tohle zapisuje do svého památníku.",
+    "file": "8f450a76939f9ca1.mp3"
+  },
+  {
+    "id": "43c8e506922eb9eb",
+    "category": "cb_mod_closer_hit",
+    "priority": "modular",
+    "text": "Čistá práce jako vyleštěné zrcadlo před koncertem.",
+    "file": "43c8e506922eb9eb.mp3"
+  },
+  {
+    "id": "ae857b53d54dacd9",
+    "category": "cb_mod_closer_hit",
+    "priority": "modular",
+    "text": "Konečně někdo, kdo rozumí české nátuře!",
+    "file": "ae857b53d54dacd9.mp3"
+  },
+  {
+    "id": "c8e0d24a2e140942",
+    "category": "cb_mod_closer_miss",
+    "priority": "modular",
+    "text": "Příště to určitě trefíte blíž k terči.",
+    "file": "c8e0d24a2e140942.mp3"
+  },
+  {
+    "id": "c0b11a7a07bea144",
+    "category": "cb_mod_closer_miss",
+    "priority": "modular",
+    "text": "Naštěstí tu máme další pokusy a pevné nervy.",
+    "file": "c0b11a7a07bea144.mp3"
+  },
+  {
+    "id": "fba9909c9a0dcd16",
+    "category": "cb_mod_closer_miss",
+    "priority": "modular",
+    "text": "Zbytek místnosti se aspoň upřímně pobavil.",
+    "file": "fba9909c9a0dcd16.mp3"
+  },
+  {
+    "id": "99b49199d295bbe4",
+    "category": "cb_mod_closer_miss",
+    "priority": "modular",
+    "text": "Nevadí, i mistr se občas netrefí do noty.",
+    "file": "99b49199d295bbe4.mp3"
+  },
+  {
+    "id": "7c7762e5ba8c3095",
+    "category": "cb_mod_closer_miss",
+    "priority": "modular",
+    "text": "Stovka Čechů zkrátka myslela úplně jinak.",
+    "file": "7c7762e5ba8c3095.mp3"
+  },
+  {
+    "id": "0275bcecd82ed47a",
+    "category": "cb_mod_closer_miss",
+    "priority": "modular",
+    "text": "Hodíme to za hlavu a soustředíme se na další tip.",
+    "file": "0275bcecd82ed47a.mp3"
+  },
+  {
+    "id": "7f7cddb772e32fa7",
+    "category": "cb_mod_closer_miss",
+    "priority": "modular",
+    "text": "Tenhle pokus se ztratil někde mezi židlemi.",
+    "file": "7f7cddb772e32fa7.mp3"
+  },
+  {
+    "id": "9a36c47e13133835",
+    "category": "cb_mod_closer_miss",
+    "priority": "modular",
+    "text": "U mě máte bod za odvahu, u tabule bohužel nulu.",
+    "file": "9a36c47e13133835.mp3"
+  },
+  {
+    "id": "d46033188bbe47a2",
+    "category": "cb_mod_closer_steal",
+    "priority": "modular",
+    "text": "Poraďte se dobře, druhá šance nebude.",
+    "file": "d46033188bbe47a2.mp3"
+  },
+  {
+    "id": "c7445c6aef0c007b",
+    "category": "cb_mod_closer_steal",
+    "priority": "modular",
+    "text": "Stačí i ten poslední schovaný řádek na tabuli.",
+    "file": "c7445c6aef0c007b.mp3"
+  },
+  {
+    "id": "db0cd18140c64b64",
+    "category": "cb_mod_closer_steal",
+    "priority": "modular",
+    "text": "Buď se slaví krádež, nebo obrovská úleva obrany.",
+    "file": "db0cd18140c64b64.mp3"
+  },
+  {
+    "id": "6d31a40222e7ebf3",
+    "category": "cb_mod_closer_steal",
+    "priority": "modular",
+    "text": "Držím vám palce pevněji než mikrofon při baladě.",
+    "file": "6d31a40222e7ebf3.mp3"
+  },
+  {
+    "id": "3b8a68051de4b339",
+    "category": "cb_mod_closer_steal",
+    "priority": "modular",
+    "text": "Jediná správná věc teď přepíše celé skóre kola.",
+    "file": "3b8a68051de4b339.mp3"
+  },
+  {
+    "id": "badf9a7714fdefa7",
+    "category": "cb_mod_closer_steal",
+    "priority": "modular",
+    "text": "Žádný tlak, dívají se jen všichni u stolu.",
+    "file": "badf9a7714fdefa7.mp3"
+  },
+  {
+    "id": "ca30324e1c48f8bd",
+    "category": "cb_mod_closer_steal",
+    "priority": "modular",
+    "text": "Tenhle okamžik si budete pamatovat celý večer.",
+    "file": "ca30324e1c48f8bd.mp3"
+  },
+  {
+    "id": "4ff4afbb150e72c2",
+    "category": "cb_mod_closer_steal",
+    "priority": "modular",
+    "text": "Tak vytaste svůj nejlepší trumf!",
+    "file": "4ff4afbb150e72c2.mp3"
+  },
+  {
+    "id": "81f8174b5368e998",
+    "category": "cb_generic_intro",
+    "priority": "core_new",
+    "text": "Pozor přátelé, další kolo startuje rychleji než Ozzák pro pivo na konci směny!",
+    "file": "81f8174b5368e998.mp3"
+  },
+  {
+    "id": "7b37ac437bde6ae9",
+    "category": "cb_generic_intro",
+    "priority": "core_new",
+    "text": "Už se to rozjíždí jako moje turné po okresních kulturních domech. Jedeme další otázku!",
+    "file": "7b37ac437bde6ae9.mp3"
+  },
+  {
+    "id": "5b0cb08889989434",
+    "category": "cb_generic_intro",
+    "priority": "core_new",
+    "text": "Tomi Paci upravuje ofinu a tabule je hladová po vašich nápadech. Startujeme!",
+    "file": "5b0cb08889989434.mp3"
+  },
+  {
+    "id": "b95206fd0d812d2d",
+    "category": "cb_generic_intro",
+    "priority": "core_new",
+    "text": "Zapomeňte na starosti i na složenky — teď jde čistě o český selský rozum!",
+    "file": "b95206fd0d812d2d.mp3"
+  },
+  {
+    "id": "090d7c2affebd8f9",
+    "category": "cb_generic_intro",
+    "priority": "core_new",
+    "text": "Další zadání je venku! Kdo ho rozlouskne rychleji než Iva domácí úkol z matiky?",
+    "file": "090d7c2affebd8f9.mp3"
+  },
+  {
+    "id": "ae156cc37f49d504",
+    "category": "cb_generic_intro",
+    "priority": "core_new",
+    "text": "Rozsviťte reflektory, nalaďte mozkové závity a dejte do toho všechno!",
+    "file": "ae156cc37f49d504.mp3"
+  },
+  {
+    "id": "9a7544697f3a7c0b",
+    "category": "cb_generic_intro",
+    "priority": "core_new",
+    "text": "Nová otázka klepe na dveře! Jestli to nebude tutovka, sním svůj podpisový plakát.",
+    "file": "9a7544697f3a7c0b.mp3"
+  },
+  {
+    "id": "4d9a2ed665231de2",
+    "category": "cb_generic_intro",
+    "priority": "core_new",
+    "text": "Soustředění jak před trestným kopem v devadesáté minutě. Jdeme tipovat!",
+    "file": "4d9a2ed665231de2.mp3"
+  },
+  {
+    "id": "8205f73d1f6ccfe1",
+    "category": "cb_generic_intro",
+    "priority": "core_new",
+    "text": "Někdo si dává kafe, někdo si dává další otázku — tak neváhejte a pište!",
+    "file": "8205f73d1f6ccfe1.mp3"
+  },
+  {
+    "id": "42374aee4b87639e",
+    "category": "cb_generic_intro",
+    "priority": "core_new",
+    "text": "Kolo se roztáčí! A pamatujte, i špatný tip pobaví zbytek místnosti.",
+    "file": "42374aee4b87639e.mp3"
+  },
+  {
+    "id": "b28d61ac8cd6eb9a",
+    "category": "cb_generic_correctTop",
+    "priority": "core_new",
+    "text": "Přesně do černého! Tohle je nejčistší zásah od mého hitu z osmdesátek.",
+    "file": "b28d61ac8cd6eb9a.mp3"
+  },
+  {
+    "id": "fb288bd19a66c607",
+    "category": "cb_generic_correctTop",
+    "priority": "core_new",
+    "text": "Bomba! Vrchol tabule je váš a celý sál uznale kýve hlavou.",
+    "file": "fb288bd19a66c607.mp3"
+  },
+  {
+    "id": "d30e5c211095668d",
+    "category": "cb_generic_correctTop",
+    "priority": "core_new",
+    "text": "Trefa na první dobrou! Takhle přesně myslí stovka poctivých Čechů.",
+    "file": "d30e5c211095668d.mp3"
+  },
+  {
+    "id": "4d4b58fe8b31e03c",
+    "category": "cb_generic_correctTop",
+    "priority": "core_new",
+    "text": "Královská odpověď! Jednička svítí jasněji než moje bílé kozačky.",
+    "file": "4d4b58fe8b31e03c.mp3"
+  },
+  {
+    "id": "767482ef4c82686d",
+    "category": "cb_generic_correctTop",
+    "priority": "core_new",
+    "text": "Naprosto bezchybné! Kdybych měl zlatou desku navíc, hned vám ji podám.",
+    "file": "767482ef4c82686d.mp3"
+  },
+  {
+    "id": "901c67958c8c5b50",
+    "category": "cb_generic_correctTop",
+    "priority": "core_new",
+    "text": "To byla tutovka jak pátek večer v hospodě! Skvělý čuch.",
+    "file": "901c67958c8c5b50.mp3"
+  },
+  {
+    "id": "54c559723facff29",
+    "category": "cb_generic_correctTop",
+    "priority": "core_new",
+    "text": "Čistá jednička! Soupeři teď jen potichu hledí do zdi.",
+    "file": "54c559723facff29.mp3"
+  },
+  {
+    "id": "dcbf0dfa4c1f3dba",
+    "category": "cb_generic_correctTop",
+    "priority": "core_new",
+    "text": "Takhle se čte česká duše! Top odpověď je bezpečně doma.",
+    "file": "dcbf0dfa4c1f3dba.mp3"
+  },
+  {
+    "id": "55c1e5c985cd7444",
+    "category": "cb_generic_correctMid",
+    "priority": "core_new",
+    "text": "Pěkná práce! Body naskakují jak lístky v tiskárně.",
+    "file": "55c1e5c985cd7444.mp3"
+  },
+  {
+    "id": "03fec74a42fdbd9c",
+    "category": "cb_generic_correctMid",
+    "priority": "core_new",
+    "text": "Je to tam! Sice ne úplně na špičce, ale pořád poctivý kus koláče.",
+    "file": "03fec74a42fdbd9c.mp3"
+  },
+  {
+    "id": "43001beb6c4bde95",
+    "category": "cb_generic_correctMid",
+    "priority": "core_new",
+    "text": "Dobře ty! Tabule se otočila a úsměv se rozlévá po tváři.",
+    "file": "43001beb6c4bde95.mp3"
+  },
+  {
+    "id": "135ec57e0f08fa3e",
+    "category": "cb_generic_correctMid",
+    "priority": "core_new",
+    "text": "Slušný zásah! Krok po kroku se z toho dá postavit pěkný náskok.",
+    "file": "135ec57e0f08fa3e.mp3"
+  },
+  {
+    "id": "33e16b0748358dda",
+    "category": "cb_generic_correctMid",
+    "priority": "core_new",
+    "text": "Správně! Tomi Paci dává palec nahoru a píše plusové body.",
+    "file": "33e16b0748358dda.mp3"
+  },
+  {
+    "id": "9cbebe78f453134f",
+    "category": "cb_generic_correctMid",
+    "priority": "core_new",
+    "text": "Šikovný tip! Část Čechů s vámi naprosto souhlasí.",
+    "file": "9cbebe78f453134f.mp3"
+  },
+  {
+    "id": "eee0dbee53f157c1",
+    "category": "cb_generic_correctMid",
+    "priority": "core_new",
+    "text": "Pořádně zabojováno — další položka na tabuli je odhalená.",
+    "file": "eee0dbee53f157c1.mp3"
+  },
+  {
+    "id": "04ccf7106938b7d3",
+    "category": "cb_generic_correctMid",
+    "priority": "core_new",
+    "text": "Body jsou doma! Každý kousek skóre se na konci počítá.",
+    "file": "04ccf7106938b7d3.mp3"
+  },
+  {
+    "id": "f6112b8d3f9ebc76",
+    "category": "cb_generic_correctRare",
+    "priority": "core_new",
+    "text": "Cože?! Takovou raritu vyhrabat ze dna tabule — klobouk dolů!",
+    "file": "f6112b8d3f9ebc76.mp3"
+  },
+  {
+    "id": "7a8e42f5c532bccb",
+    "category": "cb_generic_correctRare",
+    "priority": "core_new",
+    "text": "Tomu říkám čuch! Tuhle odpověď by si netroufl napsat ani můj zvukař.",
+    "file": "7a8e42f5c532bccb.mp3"
+  },
+  {
+    "id": "9921c82ae84579aa",
+    "category": "cb_generic_correctRare",
+    "priority": "core_new",
+    "text": "Malé body, ale velká paráda! Trefit spodní patro chce opravdový talent.",
+    "file": "9921c82ae84579aa.mp3"
+  },
+  {
+    "id": "9bd4df85a607e545",
+    "category": "cb_generic_correctRare",
+    "priority": "core_new",
+    "text": "Nečekaný zásah! Na tabuli se rozsvítilo něco, co skoro nikdo nečekal.",
+    "file": "9bd4df85a607e545.mp3"
+  },
+  {
+    "id": "85022c435228e26a",
+    "category": "cb_generic_correctRare",
+    "priority": "core_new",
+    "text": "Zázrak u stolu! Vy jste normálně uhodli i tu nejskrytější poznámku.",
+    "file": "85022c435228e26a.mp3"
+  },
+  {
+    "id": "b9f59544c2f7f776",
+    "category": "cb_generic_correctRare",
+    "priority": "core_new",
+    "text": "Bravo! Tohle je ten druh tipu, u kterého ostatní nevěřícně kroutí hlavou.",
+    "file": "b9f59544c2f7f776.mp3"
+  },
+  {
+    "id": "b3ac5add92cd582c",
+    "category": "cb_generic_correctRare",
+    "priority": "core_new",
+    "text": "Nenápadná perla z posledního řádku je venku! Krásný postřeh.",
+    "file": "b3ac5add92cd582c.mp3"
+  },
+  {
+    "id": "bf6d1ba54c041420",
+    "category": "cb_generic_correctRare",
+    "priority": "core_new",
+    "text": "Špica! I těch pár Čechů, co to řeklo, by vám teď zatleskalo.",
+    "file": "bf6d1ba54c041420.mp3"
+  },
+  {
+    "id": "1046dc029acca8e8",
+    "category": "cb_generic_missGeneric",
+    "priority": "core_new",
+    "text": "Tenhle tip letěl okolo tabule rychleji než Lexův zdravý rozum.",
+    "file": "1046dc029acca8e8.mp3"
+  },
+  {
+    "id": "25b52490c695f84b",
+    "category": "cb_generic_missGeneric",
+    "priority": "core_new",
+    "text": "Nula bodů! Tolik neměl ani můj první singl v okresní hitparádě.",
+    "file": "25b52490c695f84b.mp3"
+  },
+  {
+    "id": "7d988c4f39e66372",
+    "category": "cb_generic_missGeneric",
+    "priority": "core_new",
+    "text": "Hezká fantazie, ale stovka Čechů tohle fakt neřekla.",
+    "file": "7d988c4f39e66372.mp3"
+  },
+  {
+    "id": "e72470662d6993ec",
+    "category": "cb_generic_missGeneric",
+    "priority": "core_new",
+    "text": "Mimo tabuli! Tohle by nevyžehlila ani moje bývalá manažerka přes telefon.",
+    "file": "e72470662d6993ec.mp3"
+  },
+  {
+    "id": "d37f6148fb879a7b",
+    "category": "cb_generic_missGeneric",
+    "priority": "core_new",
+    "text": "Vedle jak ta jedle na Vánoce v obýváku! Zkuste to příště víc při zemi.",
+    "file": "d37f6148fb879a7b.mp3"
+  },
+  {
+    "id": "b0a7563a6a436b6d",
+    "category": "cb_generic_missGeneric",
+    "priority": "core_new",
+    "text": "No tak to byl výstřel do tmy. Naštěstí se tu nic nerozbilo.",
+    "file": "b0a7563a6a436b6d.mp3"
+  },
+  {
+    "id": "44f25e6deafb4ee3",
+    "category": "cb_generic_missGeneric",
+    "priority": "core_new",
+    "text": "Tabule zůstala chladná jak zimní rampa u Ozzáka v krámě.",
+    "file": "44f25e6deafb4ee3.mp3"
+  },
+  {
+    "id": "3739ae6341bda176",
+    "category": "cb_generic_missGeneric",
+    "priority": "core_new",
+    "text": "Snaha se cení, body bohužel ne. Jedeme dál!",
+    "file": "3739ae6341bda176.mp3"
+  },
+  {
+    "id": "ff1b8475090af4bd",
+    "category": "cb_generic_missGeneric",
+    "priority": "core_new",
+    "text": "Tady se nám odpověď úplně vyhnula obloukem. Příště to vyjde!",
+    "file": "ff1b8475090af4bd.mp3"
+  },
+  {
+    "id": "1c8dff79a0e1c525",
+    "category": "cb_generic_missGeneric",
+    "priority": "core_new",
+    "text": "Prázdná síť! Brankář se ani nemusel pohnout z místa.",
+    "file": "1c8dff79a0e1c525.mp3"
+  },
+  {
+    "id": "b8af164bb4d78b2e",
+    "category": "cb_generic_roundEnd",
+    "priority": "core_new",
+    "text": "Další kolo je v suchu! Koukněte, kdo si teď suverénně hlídá čelo.",
+    "file": "b8af164bb4d78b2e.mp3"
+  },
+  {
+    "id": "84fdc1132b39aa83",
+    "category": "cb_generic_roundEnd",
+    "priority": "core_new",
+    "text": "Tak tohle kolo stálo za to! Pořadí se přelévá jak pivo do půllitru.",
+    "file": "84fdc1132b39aa83.mp3"
+  },
+  {
+    "id": "80eedc612722824e",
+    "category": "cb_generic_roundEnd",
+    "priority": "core_new",
+    "text": "Pauza na nádech a kontrolu tabulky — za chvilku zase přitvrdíme!",
+    "file": "80eedc612722824e.mp3"
+  },
+  {
+    "id": "28c19a0a1f06694e",
+    "category": "cb_generic_roundEnd",
+    "priority": "core_new",
+    "text": "Kolo uzavřeno! Někteří září jak neon nad hospodou, jiní sbírají síly.",
+    "file": "28c19a0a1f06694e.mp3"
+  },
+  {
+    "id": "1c84d40891be5d09",
+    "category": "cb_generic_roundEnd",
+    "priority": "core_new",
+    "text": "Podívejme se na skóre! Tady to ještě může pěkně zatočit.",
+    "file": "1c84d40891be5d09.mp3"
+  },
+  {
+    "id": "9838719d65967bc1",
+    "category": "cb_generic_roundEnd",
+    "priority": "core_new",
+    "text": "Slušná podívaná! Otázka hotová, nervy zatím jen mírně pocuchané.",
+    "file": "9838719d65967bc1.mp3"
+  },
+  {
+    "id": "78252e1d8e7b4787",
+    "category": "cb_generic_roundEnd",
+    "priority": "core_new",
+    "text": "Tabule se vypnula, aplaus dozněl — mrkněte na průběžné výsledky.",
+    "file": "78252e1d8e7b4787.mp3"
+  },
+  {
+    "id": "cfd7c676099944a0",
+    "category": "cb_generic_roundEnd",
+    "priority": "core_new",
+    "text": "Další díl našeho dramatu je u konce! Kdo je teď v trháku?",
+    "file": "cfd7c676099944a0.mp3"
+  },
+  {
+    "id": "bc67e1f917bed8e2",
+    "category": "cb_generic_roundEnd",
+    "priority": "core_new",
+    "text": "Takhle napínavé to nebylo ani při volbě nového plakátu nad postel.",
+    "file": "bc67e1f917bed8e2.mp3"
+  },
+  {
+    "id": "7325937cf450d7db",
+    "category": "cb_generic_roundEnd",
+    "priority": "core_new",
+    "text": "Kolo končí a tabulka mluví jasně — někdo se směje, někdo počítá.",
+    "file": "7325937cf450d7db.mp3"
+  },
+  {
+    "id": "2ecbda687f95f411",
+    "category": "cb_generic_gameOver",
+    "priority": "core_new",
+    "text": "A je dobojováno! Tomi Paci smeká paruku před všemi hráči u stolu.",
+    "file": "2ecbda687f95f411.mp3"
+  },
+  {
+    "id": "ae19e3e0be86f9a5",
+    "category": "cb_generic_gameOver",
+    "priority": "core_new",
+    "text": "Konec zápasu! Vítězi gratuluju a poražení si zaslouží alespoň teplý čaj.",
+    "file": "ae19e3e0be86f9a5.mp3"
+  },
+  {
+    "id": "1c92ea8f2741eba5",
+    "category": "cb_generic_gameOver",
+    "priority": "core_new",
+    "text": "Závěrečný hvizd! Děkuju za parádní show, bylo to lepší než můj návrat na pódium.",
+    "file": "1c92ea8f2741eba5.mp3"
+  },
+  {
+    "id": "ad9733a8306ccd39",
+    "category": "cb_generic_gameOver",
+    "priority": "core_new",
+    "text": "Opona klesá a tabule jde spát! Výsledky už nikdo nesmaže.",
+    "file": "ad9733a8306ccd39.mp3"
+  },
+  {
+    "id": "25612130a0ce77b0",
+    "category": "cb_generic_gameOver",
+    "priority": "core_new",
+    "text": "Hotovo, vymalováno, spočítáno! Tady má vítěz plné právo si zazpívat vítězný refrén.",
+    "file": "25612130a0ce77b0.mp3"
+  },
+  {
+    "id": "da15093f58947a18",
+    "category": "cb_generic_gameOver",
+    "priority": "core_new",
+    "text": "Takhle má vypadat poctivá česká bitva! Díky všem za odvahu a skvělé tipy.",
+    "file": "da15093f58947a18.mp3"
+  },
+  {
+    "id": "c03e2eb1fe16ea55",
+    "category": "cb_generic_gameOver",
+    "priority": "core_new",
+    "text": "Poslední bod započítán! Gratulace šampionům a čest všem, co to nevzdali.",
+    "file": "c03e2eb1fe16ea55.mp3"
+  },
+  {
+    "id": "5acf7567709a2392",
+    "category": "cb_generic_gameOver",
+    "priority": "core_new",
+    "text": "Konečná stanice! Vystupovat, potlesk a kdo prohrál, ten dneska nosí občerstvení.",
+    "file": "5acf7567709a2392.mp3"
+  },
+  {
+    "id": "078d0398d6ce4007",
+    "category": "cb_generic_gameOver",
+    "priority": "core_new",
+    "text": "Dámy a pánové, finální výsledky jsou na stole — historie si tohle bude pamatovat!",
+    "file": "078d0398d6ce4007.mp3"
+  },
+  {
+    "id": "882957e6b3a476c5",
+    "category": "cb_generic_gameOver",
+    "priority": "core_new",
+    "text": "Svetla zhasínají, ale sláva vítěze svítí dál. Skvělá hra, přátelé!",
+    "file": "882957e6b3a476c5.mp3"
+  },
+  {
+    "id": "c5d2851a480d0b5c",
+    "category": "question_q601",
+    "priority": "questions_new_25",
+    "text": "Který řetězec supermarketů navštěvují Češi nejčastěji?",
+    "file": "c5d2851a480d0b5c.mp3"
+  },
+  {
+    "id": "77e3eee5e9448d0d",
+    "category": "question_q602",
+    "priority": "questions_new_25",
+    "text": "Který cizí jazyk ovládají Češi podle průzkumů nejčastěji?",
+    "file": "77e3eee5e9448d0d.mp3"
+  },
+  {
+    "id": "963c7920c4d7f750",
+    "category": "question_q603",
+    "priority": "questions_new_25",
+    "text": "Jaký druh masa jedí Češi podle statistik nejvíce?",
+    "file": "963c7920c4d7f750.mp3"
+  },
+  {
+    "id": "a20cae49e85e4426",
+    "category": "question_q604",
+    "priority": "questions_new_25",
+    "text": "Kterou banku používají Češi nejčastěji jako svou hlavní?",
+    "file": "a20cae49e85e4426.mp3"
+  },
+  {
+    "id": "dea8b2dfe1bf551e",
+    "category": "question_q605",
+    "priority": "questions_new_25",
+    "text": "Který druh ořechů mají Češi nejraději?",
+    "file": "dea8b2dfe1bf551e.mp3"
+  },
+  {
+    "id": "1852d8594af0e32e",
+    "category": "question_q606",
+    "priority": "questions_new_25",
+    "text": "Které základní koření nesmí chybět v české kuchyni?",
+    "file": "1852d8594af0e32e.mp3"
+  },
+  {
+    "id": "a930078ca6fb6aa9",
+    "category": "question_q607",
+    "priority": "questions_new_25",
+    "text": "Kterou lesní houbu sbírají Češi nejraději?",
+    "file": "a930078ca6fb6aa9.mp3"
+  },
+  {
+    "id": "224b930745a1a28c",
+    "category": "question_q608",
+    "priority": "questions_new_25",
+    "text": "Kterou značku českého piva mají lidé podle anket nejraději?",
+    "file": "224b930745a1a28c.mp3"
+  },
+  {
+    "id": "bb9fa3892ff93db0",
+    "category": "question_q609",
+    "priority": "questions_new_25",
+    "text": "Který český hrad nebo zámek je podle lidí nejznámější?",
+    "file": "bb9fa3892ff93db0.mp3"
+  },
+  {
+    "id": "f696728db9c7d368",
+    "category": "question_q610",
+    "priority": "questions_new_25",
+    "text": "Který předmět ve škole měli Češi nejraději?",
+    "file": "f696728db9c7d368.mp3"
+  },
+  {
+    "id": "71154bf33921c43e",
+    "category": "question_q611",
+    "priority": "questions_new_25",
+    "text": "Který předmět ve škole měli lidé naopak nejméně rádi?",
+    "file": "71154bf33921c43e.mp3"
+  },
+  {
+    "id": "6f067c086992fdbd",
+    "category": "question_q612",
+    "priority": "questions_new_25",
+    "text": "Kterou aplikaci nebo službu používají Češi nejčastěji na psaní zpráv?",
+    "file": "6f067c086992fdbd.mp3"
+  },
+  {
+    "id": "30f5d6a3837da6ba",
+    "category": "question_q613",
+    "priority": "questions_new_25",
+    "text": "Který mléčný výrobek (kromě mléka a másla) jedí Češi nejčastěji?",
+    "file": "30f5d6a3837da6ba.mp3"
+  },
+  {
+    "id": "52424bf2e2212853",
+    "category": "question_q614",
+    "priority": "questions_new_25",
+    "text": "Jakou barvu očí považují lidé za nejběžnější nebo nejhezčí?",
+    "file": "52424bf2e2212853.mp3"
+  },
+  {
+    "id": "0088c088e331c536",
+    "category": "question_q615",
+    "priority": "questions_new_25",
+    "text": "Kterou barvu oblečení mají Češi ve skříni nejčastěji?",
+    "file": "0088c088e331c536.mp3"
+  },
+  {
+    "id": "91be4e3d40ba222e",
+    "category": "question_q616",
+    "priority": "questions_new_25",
+    "text": "Na který hudební nástroj by se lidé nejraději naučili hrát?",
+    "file": "91be4e3d40ba222e.mp3"
+  },
+  {
+    "id": "7c6043421b070a90",
+    "category": "question_q617",
+    "priority": "questions_new_25",
+    "text": "Který zimní sport provozují Češi na horách nejčastěji?",
+    "file": "7c6043421b070a90.mp3"
+  },
+  {
+    "id": "ed25fc76414eedec",
+    "category": "question_q618",
+    "priority": "questions_new_25",
+    "text": "Kterou část těla si lidé při sportu nebo doma nejčastěji zraní?",
+    "file": "ed25fc76414eedec.mp3"
+  },
+  {
+    "id": "7cd6c5b9b99efb77",
+    "category": "question_q619",
+    "priority": "questions_new_25",
+    "text": "Který den v týdnu mají Češi podle anket nejraději?",
+    "file": "7cd6c5b9b99efb77.mp3"
+  },
+  {
+    "id": "e616cfd06abd4354",
+    "category": "question_q620",
+    "priority": "questions_new_25",
+    "text": "Kterou českou zoologickou zahradu navštěvují lidé nejčastěji?",
+    "file": "e616cfd06abd4354.mp3"
+  },
+  {
+    "id": "236c958e6e7e4e28",
+    "category": "question_q621",
+    "priority": "questions_new_25",
+    "text": "Kterou rybu jedí Češi v průběhu roku nejčastěji?",
+    "file": "236c958e6e7e4e28.mp3"
+  },
+  {
+    "id": "794efb9dd13a5a01",
+    "category": "question_q622",
+    "priority": "questions_new_25",
+    "text": "Která klasická česká omáčka je podle anket nejoblíbenější?",
+    "file": "794efb9dd13a5a01.mp3"
+  },
+  {
+    "id": "841a5c4806cc537e",
+    "category": "question_q623",
+    "priority": "questions_new_25",
+    "text": "Kterou značku mobilního telefonu používají Češi nejčastěji?",
+    "file": "841a5c4806cc537e.mp3"
+  },
+  {
+    "id": "c21dc43fc65870a1",
+    "category": "question_q624",
+    "priority": "questions_new_25",
+    "text": "Jak Češi nejčastěji platí při běžném nákupu v obchodě?",
+    "file": "c21dc43fc65870a1.mp3"
+  },
+  {
+    "id": "8f8894b91514c213",
+    "category": "question_q625",
+    "priority": "questions_new_25",
+    "text": "Jaký druh čaje pijí Češi doma nejčastěji?",
+    "file": "8f8894b91514c213.mp3"
+  },
+  {
+    "id": "14b001303201ca45",
+    "category": "question_q501",
+    "priority": "questions_missing",
+    "text": "Který druh vánočního cukroví mizí z českých stolů jako úplně první?",
+    "file": "14b001303201ca45.mp3"
+  },
+  {
+    "id": "fa1b20bedeca9dd8",
+    "category": "question_q502",
+    "priority": "questions_missing",
+    "text": "Kdy Češi podle průzkumů nejčastěji začínají nakupovat vánoční dárky?",
+    "file": "fa1b20bedeca9dd8.mp3"
+  },
+  {
+    "id": "84f5b99042018650",
+    "category": "question_q503",
+    "priority": "questions_missing",
+    "text": "Jaký vánoční stromeček má doma většina českých rodin?",
+    "file": "84f5b99042018650.mp3"
+  },
+  {
+    "id": "3316fd8b43f07017",
+    "category": "question_q504",
+    "priority": "questions_missing",
+    "text": "Kterou štědrovečerní tradici dodržuje nejvíce českých domácností?",
+    "file": "3316fd8b43f07017.mp3"
+  },
+  {
+    "id": "b305bcb5d822dc24",
+    "category": "question_q505",
+    "priority": "questions_missing",
+    "text": "Jaký nevhodný vánoční dárek dostali Češi nejčastěji?",
+    "file": "b305bcb5d822dc24.mp3"
+  },
+  {
+    "id": "68d5ca7459b5962c",
+    "category": "question_q506",
+    "priority": "questions_missing",
+    "text": "Co nesmí chybět na českém velikonočním stole?",
+    "file": "68d5ca7459b5962c.mp3"
+  },
+  {
+    "id": "f0999fb8872d4a14",
+    "category": "question_q507",
+    "priority": "questions_missing",
+    "text": "Jak Češi nejčastěji tráví Silvestra a příchod Nového roku?",
+    "file": "f0999fb8872d4a14.mp3"
+  },
+  {
+    "id": "df21bd5fc103f2cd",
+    "category": "question_q508",
+    "priority": "questions_missing",
+    "text": "Co Češi nejčastěji dávají k svátku nebo narozeninám na poslední chvíli?",
+    "file": "df21bd5fc103f2cd.mp3"
+  },
+  {
+    "id": "b7d77a2e5e6b64b8",
+    "category": "question_q509",
+    "priority": "questions_missing",
+    "text": "Která česká pohádka patří podle diváckých anket k nejoblíbenějším hned po Popelce?",
+    "file": "b7d77a2e5e6b64b8.mp3"
+  },
+  {
+    "id": "36adddc77b9ed17a",
+    "category": "question_q510",
+    "priority": "questions_missing",
+    "text": "Jaké novoroční předsevzetí si Češi dávají nejčastěji?",
+    "file": "36adddc77b9ed17a.mp3"
+  },
+  {
+    "id": "20226e333fd02a24",
+    "category": "question_q511",
+    "priority": "questions_missing",
+    "text": "Podle čeho si Češi nejčastěji vybírají restauraci na pracovní oběd?",
+    "file": "20226e333fd02a24.mp3"
+  },
+  {
+    "id": "4f78e5eb75a8685c",
+    "category": "question_q512",
+    "priority": "questions_missing",
+    "text": "Kterou polévku mají Češi v hospodách a jídelnách nejraději?",
+    "file": "4f78e5eb75a8685c.mp3"
+  },
+  {
+    "id": "1c552ee81be7cff5",
+    "category": "question_q513",
+    "priority": "questions_missing",
+    "text": "Jakou přílohu si Češi nejčastěji objednávají v restauraci?",
+    "file": "1c552ee81be7cff5.mp3"
+  },
+  {
+    "id": "d4f7d4b50d4cf0ae",
+    "category": "question_q514",
+    "priority": "questions_missing",
+    "text": "Jakou chuťovku si Češi nejraději dávají k pivu v hospodě?",
+    "file": "d4f7d4b50d4cf0ae.mp3"
+  },
+  {
+    "id": "09e27bb7e1ef9d78",
+    "category": "question_q515",
+    "priority": "questions_missing",
+    "text": "Jaký druh kávy pijí Češi doma nejčastěji?",
+    "file": "09e27bb7e1ef9d78.mp3"
+  },
+  {
+    "id": "c11be95dd7b24209",
+    "category": "question_q516",
+    "priority": "questions_missing",
+    "text": "Co Češi nejčastěji nakupují v supermarketech výhradně ve slevě?",
+    "file": "c11be95dd7b24209.mp3"
+  },
+  {
+    "id": "8e101e8a5c249ee9",
+    "category": "question_q517",
+    "priority": "questions_missing",
+    "text": "Kterou sladkou klasiku mají Češi nejraději jako hlavní jídlo?",
+    "file": "8e101e8a5c249ee9.mp3"
+  },
+  {
+    "id": "61cf8abfd863e95e",
+    "category": "question_q518",
+    "priority": "questions_missing",
+    "text": "Co si Češi nejčastěji kupují v pekárně po cestě do práce nebo školy?",
+    "file": "61cf8abfd863e95e.mp3"
+  },
+  {
+    "id": "bd21cadef7b88184",
+    "category": "question_q519",
+    "priority": "questions_missing",
+    "text": "Který druh ovoce jedí Češi podle statistik nejčastěji?",
+    "file": "bd21cadef7b88184.mp3"
+  },
+  {
+    "id": "5a833950bfd1a6d1",
+    "category": "question_q520",
+    "priority": "questions_missing",
+    "text": "Kterou zeleninu Češi podle statistik spotřebují nejvíce?",
+    "file": "5a833950bfd1a6d1.mp3"
+  },
+  {
+    "id": "f9d50ca540d5d8ff",
+    "category": "question_q521",
+    "priority": "questions_missing",
+    "text": "Která příchuť zmrzliny vyhrává u Čechů v létě?",
+    "file": "f9d50ca540d5d8ff.mp3"
+  },
+  {
+    "id": "7147dcea9c6e8c9a",
+    "category": "question_q523",
+    "priority": "questions_missing",
+    "text": "Co nesmí chybět na letní grilovačce na české zahradě?",
+    "file": "7147dcea9c6e8c9a.mp3"
+  },
+  {
+    "id": "8fd8cc79b45a595d",
+    "category": "question_q525",
+    "priority": "questions_missing",
+    "text": "Jakou svačinu nosí čeští školáci nejčastěji z domova?",
+    "file": "8fd8cc79b45a595d.mp3"
+  },
+  {
+    "id": "f316141e45ac0c38",
+    "category": "question_q526",
+    "priority": "questions_missing",
+    "text": "Co Češi nejčastěji vyhazují z lednice jako prošlé?",
+    "file": "f316141e45ac0c38.mp3"
+  },
+  {
+    "id": "212861e23ff01320",
+    "category": "question_q527",
+    "priority": "questions_missing",
+    "text": "Kterou zahraniční zemi volí Češi pro letní dovolenou nejčastěji?",
+    "file": "212861e23ff01320.mp3"
+  },
+  {
+    "id": "487c6d55c56465dd",
+    "category": "question_q528",
+    "priority": "questions_missing",
+    "text": "Které české hory navštěvují turisté podle statistik nejčastěji?",
+    "file": "487c6d55c56465dd.mp3"
+  },
+  {
+    "id": "56124bf5c1716dbe",
+    "category": "question_q529",
+    "priority": "questions_missing",
+    "text": "Jakou věc si Češi nejčastěji zapomenou sbalit na dovolenou?",
+    "file": "56124bf5c1716dbe.mp3"
+  },
+  {
+    "id": "e852bf62cb7582a0",
+    "category": "question_q530",
+    "priority": "questions_missing",
+    "text": "Co nejčastěji rozčiluje české řidiče na silnicích?",
+    "file": "e852bf62cb7582a0.mp3"
+  },
+  {
+    "id": "8cc79a06794ee3db",
+    "category": "question_q531",
+    "priority": "questions_missing",
+    "text": "Kterou značku auta mají Češi podle registru vozidel nejčastěji?",
+    "file": "8cc79a06794ee3db.mp3"
+  },
+  {
+    "id": "22354f8619b5514e",
+    "category": "question_q532",
+    "priority": "questions_missing",
+    "text": "Co dělají děti v autě na dlouhé cestě k moři?",
+    "file": "22354f8619b5514e.mp3"
+  },
+  {
+    "id": "124b75a062191c8b",
+    "category": "question_q533",
+    "priority": "questions_missing",
+    "text": "Který způsob dopravy do práce využívají Češi nejčastěji?",
+    "file": "124b75a062191c8b.mp3"
+  },
+  {
+    "id": "11f2e583682d8d9f",
+    "category": "question_q534",
+    "priority": "questions_missing",
+    "text": "Podle čeho si Češi vybírají hotel nebo ubytování na dovolenou?",
+    "file": "11f2e583682d8d9f.mp3"
+  },
+  {
+    "id": "dcf791a810cf79e3",
+    "category": "question_q535",
+    "priority": "questions_missing",
+    "text": "Co nesmí chybět v kufru auta českého řidiče?",
+    "file": "dcf791a810cf79e3.mp3"
+  },
+  {
+    "id": "2de6ef7484d820cf",
+    "category": "question_q536",
+    "priority": "questions_missing",
+    "text": "Kam Češi nejčastěji vyrážejí na jednodenní víkendový výlet?",
+    "file": "2de6ef7484d820cf.mp3"
+  },
+  {
+    "id": "65c27f9611104bc4",
+    "category": "question_q537",
+    "priority": "questions_missing",
+    "text": "Kterou domácí práci Češi podle průzkumů nesnášejí ze všeho nejvíc?",
+    "file": "65c27f9611104bc4.mp3"
+  },
+  {
+    "id": "d55e4fb7139ea120",
+    "category": "question_q539",
+    "priority": "questions_missing",
+    "text": "Na co si Češi podle bankovních průzkumů nejčastěji berou půjčku?",
+    "file": "d55e4fb7139ea120.mp3"
+  },
+  {
+    "id": "a08b1c3c5764ec2f",
+    "category": "question_q540",
+    "priority": "questions_missing",
+    "text": "Jak Češi nejčastěji ukládají své finanční úspory?",
+    "file": "a08b1c3c5764ec2f.mp3"
+  },
+  {
+    "id": "2853d371135ebfb2",
+    "category": "question_q541",
+    "priority": "questions_missing",
+    "text": "Co nejčastěji způsobuje spory mezi sousedy v českých domech?",
+    "file": "2853d371135ebfb2.mp3"
+  },
+  {
+    "id": "7d52400cd82e583e",
+    "category": "question_q542",
+    "priority": "questions_missing",
+    "text": "Jakého domácího mazlíčka mají Češi doma nejčastěji?",
+    "file": "7d52400cd82e583e.mp3"
+  },
+  {
+    "id": "c2ddeb72d7b106cf",
+    "category": "question_q543",
+    "priority": "questions_missing",
+    "text": "Kterou věc Češi doma hledají nejčastěji, když spěchají ven?",
+    "file": "c2ddeb72d7b106cf.mp3"
+  },
+  {
+    "id": "fc671588762657dc",
+    "category": "question_q544",
+    "priority": "questions_missing",
+    "text": "Jaký spotřebič v české kuchyni běží téměř každý den?",
+    "file": "fc671588762657dc.mp3"
+  },
+  {
+    "id": "0117cdd63f90c9d9",
+    "category": "question_q545",
+    "priority": "questions_missing",
+    "text": "Jakou věc mají Češi nejčastěji schovanou pro jistotu ve sklepě nebo na půdě?",
+    "file": "0117cdd63f90c9d9.mp3"
+  },
+  {
+    "id": "85166998ebc4e2e7",
+    "category": "question_q547",
+    "priority": "questions_missing",
+    "text": "Co lidé nejčastěji zapomínají vypnout nebo zavřít, když odcházejí z bytu?",
+    "file": "85166998ebc4e2e7.mp3"
+  },
+  {
+    "id": "36babf065d40334e",
+    "category": "question_q548",
+    "priority": "questions_missing",
+    "text": "Kterou květinu pěstují Češi na parapetu nebo balkoně nejčastěji?",
+    "file": "36babf065d40334e.mp3"
+  },
+  {
+    "id": "1cd1304e56f0f4d4",
+    "category": "question_q549",
+    "priority": "questions_missing",
+    "text": "Co Češi nejčastěji dělají ve volném čase po práci?",
+    "file": "1cd1304e56f0f4d4.mp3"
+  },
+  {
+    "id": "a7e1582646203897",
+    "category": "question_q552",
+    "priority": "questions_missing",
+    "text": "Čeho se lidé nejčastěji bojí u zubaře?",
+    "file": "a7e1582646203897.mp3"
+  },
+  {
+    "id": "8801e3134da4bc42",
+    "category": "question_q553",
+    "priority": "questions_missing",
+    "text": "Jaký důvod uvádějí Češi nejčastěji, když chtějí změnit práci?",
+    "file": "8801e3134da4bc42.mp3"
+  },
+  {
+    "id": "716669969205fdbf",
+    "category": "question_q554",
+    "priority": "questions_missing",
+    "text": "Který firemní benefit oceňují čeští zaměstnanci nejvíce?",
+    "file": "716669969205fdbf.mp3"
+  },
+  {
+    "id": "647f4581b3d4c04a",
+    "category": "question_q555",
+    "priority": "questions_missing",
+    "text": "Na co si děti v české škole nejčastěji stěžují?",
+    "file": "647f4581b3d4c04a.mp3"
+  },
+  {
+    "id": "7fa3aa970207f7e0",
+    "category": "question_q556",
+    "priority": "questions_missing",
+    "text": "Kterou školní pomůcku děti nejčastěji ztrácejí?",
+    "file": "7fa3aa970207f7e0.mp3"
+  },
+  {
+    "id": "22bd90732b58e4b3",
+    "category": "question_q558",
+    "priority": "questions_missing",
+    "text": "Jaký hudební žánr poslouchají Češi podle průzkumů nejčastěji?",
+    "file": "22bd90732b58e4b3.mp3"
+  },
+  {
+    "id": "df1b248a21a62ac4",
+    "category": "question_q559",
+    "priority": "questions_missing",
+    "text": "Které české město (kromě Prahy) by lidé doporučili turistům ze zahraničí?",
+    "file": "df1b248a21a62ac4.mp3"
+  },
+  {
+    "id": "8f53ce90ba4ed6e9",
+    "category": "question_q561",
+    "priority": "questions_missing",
+    "text": "Co lidé nejčastěji ztratí nebo zapomenou v MHD či ve vlaku?",
+    "file": "8f53ce90ba4ed6e9.mp3"
+  },
+  {
+    "id": "aa47967e4358de06",
+    "category": "question_q562",
+    "priority": "questions_missing",
+    "text": "Kterou vlastnost Češi podle průzkumů nejvíc oceňují na dobrém příteli?",
+    "file": "aa47967e4358de06.mp3"
+  },
+  {
+    "id": "3cffe7b30252eef3",
+    "category": "question_q563",
+    "priority": "questions_missing",
+    "text": "Co je podle Čechů nejčastějším důvodem hádky v partnerském vztahu?",
+    "file": "3cffe7b30252eef3.mp3"
+  },
+  {
+    "id": "21b39bad8841a69b",
+    "category": "question_q564",
+    "priority": "questions_missing",
+    "text": "Co člověk dělá, když mu dojde toaletní papír na veřejném WC?",
+    "file": "21b39bad8841a69b.mp3"
+  },
+  {
+    "id": "ea6950ddcc3d5d56",
+    "category": "question_q565",
+    "priority": "questions_missing",
+    "text": "Jaké zvíře nejčastěji uvidíte v české pohádce?",
+    "file": "ea6950ddcc3d5d56.mp3"
+  },
+  {
+    "id": "6663b990dfd7d0c8",
+    "category": "question_q567",
+    "priority": "questions_missing",
+    "text": "Co nesmí chybět v dámské kabelce?",
+    "file": "6663b990dfd7d0c8.mp3"
+  },
+  {
+    "id": "80f2c87da7f32ee0",
+    "category": "question_q568",
+    "priority": "questions_missing",
+    "text": "Co lidé dělají, když stojí v dlouhé frontě u pokladny?",
+    "file": "80f2c87da7f32ee0.mp3"
+  },
+  {
+    "id": "3e9bc64dca5f5f9a",
+    "category": "question_q569",
+    "priority": "questions_missing",
+    "text": "Co člověk dělá, když se spálí od sluníčka na dovolené?",
+    "file": "3e9bc64dca5f5f9a.mp3"
+  },
+  {
+    "id": "21057437bcbecdf1",
+    "category": "question_q571",
+    "priority": "questions_missing",
+    "text": "Co lidé nejčastěji dělají, když jim ujede autobus nebo vlak před nosem?",
+    "file": "21057437bcbecdf1.mp3"
+  },
+  {
+    "id": "1a6c9ea63c7cea88",
+    "category": "question_q572",
+    "priority": "questions_missing",
+    "text": "Co si lidé nejčastěji dávají na pizzu nebo těstoviny navrch?",
+    "file": "1a6c9ea63c7cea88.mp3"
+  },
+  {
+    "id": "63ede65d53833767",
+    "category": "question_q573",
+    "priority": "questions_missing",
+    "text": "Kterou věc lidé nejčastěji odkládají až na zítra?",
+    "file": "63ede65d53833767.mp3"
+  },
+  {
+    "id": "746f643060f2f103",
+    "category": "question_q574",
+    "priority": "questions_missing",
+    "text": "Jaké místo si lidé nejčastěji vybírají na první rande?",
+    "file": "746f643060f2f103.mp3"
+  },
+  {
+    "id": "2ddbd40b44b10920",
+    "category": "question_q575",
+    "priority": "questions_missing",
+    "text": "Co nesmí chybět na dětské narozeninové oslavě?",
+    "file": "2ddbd40b44b10920.mp3"
+  },
+  {
+    "id": "4e88a337a6803d09",
+    "category": "question_q576",
+    "priority": "questions_missing",
+    "text": "Kterou pohádkovou postavu zná v Česku úplně každé dítě?",
+    "file": "4e88a337a6803d09.mp3"
+  },
+  {
+    "id": "230fe1cf0b440231",
+    "category": "question_q577",
+    "priority": "questions_missing",
+    "text": "Co lidé dělají, když najdou na ulici cizí peněženku?",
+    "file": "230fe1cf0b440231.mp3"
+  },
+  {
+    "id": "d01080144faaa155",
+    "category": "question_q578",
+    "priority": "questions_missing",
+    "text": "Jaké jídlo si Češi nejčastěji vaří, když mají málo času?",
+    "file": "d01080144faaa155.mp3"
+  },
+  {
+    "id": "870c19d199999c79",
+    "category": "question_q579",
+    "priority": "questions_missing",
+    "text": "Co si lidé nejčastěji kupují v kině před začátkem filmu?",
+    "file": "870c19d199999c79.mp3"
+  },
+  {
+    "id": "5e181a7899be9cdb",
+    "category": "question_q580",
+    "priority": "questions_missing",
+    "text": "Kterou stolní nebo karetní hru hrají Češi na chatě nejčastěji?",
+    "file": "5e181a7899be9cdb.mp3"
+  },
+  {
+    "id": "15de57eea3df3d47",
+    "category": "question_q582",
+    "priority": "questions_missing",
+    "text": "Co podle Čechů nesmí chybět v dobré hospodě?",
+    "file": "15de57eea3df3d47.mp3"
+  },
+  {
+    "id": "324060dd65874a93",
+    "category": "question_q583",
+    "priority": "questions_missing",
+    "text": "Jaký dárek si přejí děti pod stromeček nejčastěji?",
+    "file": "324060dd65874a93.mp3"
+  },
+  {
+    "id": "6972f91cae72d2a4",
+    "category": "question_q584",
+    "priority": "questions_missing",
+    "text": "Co lidé dělají, když vypadne v celém domě elektřina?",
+    "file": "6972f91cae72d2a4.mp3"
+  },
+  {
+    "id": "83b38f3324c5e777",
+    "category": "question_q585",
+    "priority": "questions_missing",
+    "text": "Jaké povolání chtěli lidé dělat nejčastěji, když byli malí?",
+    "file": "83b38f3324c5e777.mp3"
+  },
+  {
+    "id": "aff557cfb160c19b",
+    "category": "question_q586",
+    "priority": "questions_missing",
+    "text": "Kterou věc si lidé nejčastěji kupují v lékárně bez předpisu?",
+    "file": "aff557cfb160c19b.mp3"
+  },
+  {
+    "id": "04cc5a04b234fd17",
+    "category": "question_q587",
+    "priority": "questions_missing",
+    "text": "Co nejvíc vadí lidem v hotelovém pokoji?",
+    "file": "04cc5a04b234fd17.mp3"
+  },
+  {
+    "id": "c08098452330a85e",
+    "category": "question_q588",
+    "priority": "questions_missing",
+    "text": "Která česká řeka napadne lidi jako úplně první?",
+    "file": "c08098452330a85e.mp3"
+  },
+  {
+    "id": "10ca4552ac914e64",
+    "category": "question_q589",
+    "priority": "questions_missing",
+    "text": "Jaký druh pečiva kupují Češi v obchodě nejčastěji?",
+    "file": "10ca4552ac914e64.mp3"
+  },
+  {
+    "id": "96432031f933ee01",
+    "category": "question_q590",
+    "priority": "questions_missing",
+    "text": "Co lidé dělají na prvního máje?",
+    "file": "96432031f933ee01.mp3"
+  },
+  {
+    "id": "4eb788cb051c3393",
+    "category": "question_q591",
+    "priority": "questions_missing",
+    "text": "Který měsíc v roce mají Češi podle anket nejraději?",
+    "file": "4eb788cb051c3393.mp3"
+  },
+  {
+    "id": "5d6d5e9091c1425e",
+    "category": "question_q592",
+    "priority": "questions_missing",
+    "text": "Který měsíc v roce naopak Češi mají nejméně rádi?",
+    "file": "5d6d5e9091c1425e.mp3"
+  },
+  {
+    "id": "9cbdecbad3f306c0",
+    "category": "question_q593",
+    "priority": "questions_missing",
+    "text": "Co nesmí chybět v ideální nedělní rodinné kuchyni?",
+    "file": "9cbdecbad3f306c0.mp3"
+  },
+  {
+    "id": "d97957eed51aa2b2",
+    "category": "question_q594",
+    "priority": "questions_missing",
+    "text": "Jaké zvíře lidé nejčastěji potkají v českém lese?",
+    "file": "d97957eed51aa2b2.mp3"
+  },
+  {
+    "id": "31cf7ca22cfcf5b8",
+    "category": "question_q595",
+    "priority": "questions_missing",
+    "text": "Co lidé dělají, když najdou doma velkého pavouka?",
+    "file": "31cf7ca22cfcf5b8.mp3"
+  },
+  {
+    "id": "e425b593f78ba00b",
+    "category": "question_q596",
+    "priority": "questions_missing",
+    "text": "Jakou přísadu si Češi nejčastěji dávají do čaje?",
+    "file": "e425b593f78ba00b.mp3"
+  },
+  {
+    "id": "8343037c7fbe2ac6",
+    "category": "question_q597",
+    "priority": "questions_missing",
+    "text": "Co lidé nejčastěji zkontrolují, než usnou v posteli?",
+    "file": "8343037c7fbe2ac6.mp3"
+  },
+  {
+    "id": "fa77527573dc1c40",
+    "category": "question_q598",
+    "priority": "questions_missing",
+    "text": "Kterou barvu auta považují Češi za nejpraktičtější?",
+    "file": "fa77527573dc1c40.mp3"
+  },
+  {
+    "id": "0e70c8445c94cd58",
+    "category": "question_q599",
+    "priority": "questions_missing",
+    "text": "Co si lidé nejčastěji objednávají domů rozvozem jídla?",
+    "file": "0e70c8445c94cd58.mp3"
+  },
+  {
+    "id": "8eab451aeb121244",
+    "category": "question_q600",
+    "priority": "questions_missing",
+    "text": "Jaké místo v bytě se podle lidí uklízí nejhůř?",
+    "file": "8eab451aeb121244.mp3"
+  }
+]
