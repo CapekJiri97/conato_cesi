@@ -138,6 +138,7 @@ test('Face-off #1 instant win, rebuttal win/loss, and double-miss sudden death',
 test('Play/Pass swaps teams, 3 strikes lead to successful steal vs failed steal, and round end rotates captains', () => {
   // Successful steal after pass (official Albi example!)
   const engine = new GameEngine(sampleQuestions, { shuffle: false, buzzDelayMs: 0 });
+  engine.updateSettings({ finalMultiplier: 1 });
   const { b1, b2, r1, r2 } = setupTwoTeams(engine);
   engine.startGame();
 
@@ -205,6 +206,7 @@ test('Play/Pass swaps teams, 3 strikes lead to successful steal vs failed steal,
 
 test('Team play board clear awards full bank and Host override converts 3rd strike into hit', () => {
   const engine = new GameEngine(sampleQuestions, { shuffle: false, buzzDelayMs: 0 });
+  engine.updateSettings({ finalMultiplier: 1 });
   const { b1, b2, r1, r2 } = setupTwoTeams(engine);
   engine.startGame();
   engine.buzzFaceoff(b1.id);
@@ -233,6 +235,7 @@ test('Team play board clear awards full bank and Host override converts 3rd stri
 
 test('Disconnect mid-round reassigns active captain/speaker automatically', () => {
   const engine = new GameEngine(sampleQuestions, { shuffle: false, buzzDelayMs: 0 });
+  engine.updateSettings({ finalMultiplier: 1 });
   const { b1, b2, r1 } = setupTwoTeams(engine);
   engine.startGame();
   assert.equal(engine.steal.captains['team-blue'], b1.id);
@@ -521,7 +524,7 @@ test('End-to-end Socket.IO flow in Steal mode', async () => {
 
   try {
     await emitAck(host, 'host:join');
-    await emitAck(host, 'host:updateSettings', { mode: 'steal', totalRounds: 1 });
+    await emitAck(host, 'host:updateSettings', { mode: 'steal', totalRounds: 1, finalMultiplier: 1 });
     await emitAck(blue, 'player:join', { name: 'Modrý', teamId: 'team-blue' });
     await emitAck(red, 'player:join', { name: 'Červený', teamId: 'team-red' });
 

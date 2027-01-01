@@ -611,9 +611,30 @@ el('onnxProfileGroup')?.addEventListener('click', (e) => {
 });
 
 // ==================== LOBBY CONTROLS ====================
-let currentOnnxProfile = 'base';
+let currentOnnxProfile = 'bge-m3';
 
 const LOBBY_PRESETS = {
+  default: {
+    label: 'Základní',
+    onnxProfile: 'bge-m3',
+    patch: {
+      answerSeconds: 30,
+      totalRounds: 5,
+      maxSubRounds: 3,
+      powerUpsEnabled: true,
+      singlePowerUpPerTurn: true,
+      penultimateMultiplier: 1,
+      finalMultiplier: 2,
+      familyOnly: false,
+      playedOnly: false,
+      testMode: false,
+      quipFrequency: 'always',
+      detailHintMode: 'text',
+      selectedTags: [],
+      selectedSources: [],
+      questionPack: 'all',
+    },
+  },
   quick: {
     label: 'Rychlá párty',
     patch: {
@@ -886,6 +907,11 @@ el('presetGroup')?.addEventListener('click', (e) => {
   const preset = LOBBY_PRESETS[btn.dataset.preset];
   if (!preset) return;
   sendSettings(preset.patch);
+  if (preset.onnxProfile && !IS_SPECTATOR_TV) {
+    socket.emit('host:setOnnxProfile', { profileId: preset.onnxProfile }, (res) => {
+      if (res && res.status) applyMatcherStatusUI(res.status);
+    });
+  }
 });
 el('stealModeSingleBtn')?.addEventListener('click', () => sendSettings({ stealAnswerMode: 'single' }));
 el('stealModeVoteBtn')?.addEventListener('click', () => sendSettings({ stealAnswerMode: 'vote' }));
@@ -1645,11 +1671,9 @@ function playStepSound(step) {
     return;
   }
   if (Array.isArray(step.tookLeadActors) && step.tookLeadActors.length > 0) {
-    sound.playLeadChange();
-    sound.playEventMusic('lead_change');
+    if (!sound.playEventMusic('lead_change')) sound.playLeadChange();
   } else if (step.items.some((i) => i.streakBonus > 0)) {
-    sound.playStreak();
-    sound.playEventMusic('big_streak');
+    if (!sound.playEventMusic('big_streak')) sound.playStreak();
   } else if (step.collision) {
     sound.playCollision();
   } else if (step.rank === 1) {
@@ -2664,13 +2688,12 @@ function renderStealPanel(state) {
     } else if (t === 'hit') {
       sound.playFlip();
     } else if (t === 'strike' || t === 'miss' || t === 'timeout' || t === 'false_start') {
-      sound.playStrike();
-      if (t === 'strike' && s.lastAction.strikes >= (s.maxStrikes || 3)) {
-        sound.playEventMusic('three_strikes');
+      const isThirdStrike = t === 'strike' && s.lastAction.strikes >= (s.maxStrikes || 3);
+      if (!(isThirdStrike && sound.playEventMusic('three_strikes'))) {
+        sound.playStrike();
       }
     } else if (t === 'steal_hit') {
-      sound.playStealSuccess();
-      sound.playEventMusic('board_cleared');
+      if (!sound.playEventMusic('board_cleared')) sound.playStealSuccess();
     } else if (t === 'steal_miss') {
       sound.playStealFail();
       sound.playEventMusic('all_missed');
@@ -3267,8 +3290,7 @@ function handlePhaseTransition(state) {
         }
       }
     } else if (state.phase === 'GAME_OVER') {
-      sound.playFanfare();
-      sound.playEventMusic('board_cleared');
+      if (!sound.playEventMusic('board_cleared')) sound.playFanfare();
       gameOverOutroTimer = setTimeout(() => {
         if (currentState?.phase === 'GAME_OVER') {
           sound.playEventMusic('game_over');

@@ -75,26 +75,18 @@ const TEST_QUESTIONS = [
 ];
 
 const PLAYER_COLORS = [
-  '#22d3ee', // cyan
-  '#fb7185', // rose
-  '#34d399', // emerald
-  '#fbbf24', // amber
-  '#c084fc', // purple
-  '#fb923c', // orange
-  '#38bdf8', // sky
-  '#a3e635', // lime
-  '#f472b6', // pink
-  '#2dd4bf', // teal
-  '#818cf8', // indigo
-  '#f87171', // coral
-  '#eab308', // gold
-  '#4ade80', // green
-  '#60a5fa', // blue
-  '#e879f9', // fuchsia
-  '#f59e0b', // honey
-  '#ec4899', // magenta
-  '#14b8a6', // aqua
-  '#ef4444', // red
+  '#ff3b30', // červená
+  '#ff8c00', // oranžová
+  '#ffe600', // žlutá
+  '#a3e635', // limetková
+  '#16a34a', // zelená
+  '#00e5ff', // tyrkysová
+  '#2563eb', // modrá
+  '#7c3aed', // fialová
+  '#ff2e93', // růžová
+  '#f8fafc', // bílá
+  '#c28b59', // karamelová / hnědá
+  '#94a3b8', // stříbrná
 ];
 
 const PHASES = {
@@ -239,7 +231,7 @@ class GameEngine {
       stealAnswerMode: 'single', // 'single' | 'vote' | 'captain_pick'
       answerSeconds: 30,
       votingSeconds: 20,
-      totalRounds: Math.min(10, questions.length),
+      totalRounds: Math.min(5, questions.length),
       maxSubRounds: MAX_SUB_ROUNDS,
       teamCount: 2,
       noRepeat: true,
@@ -249,12 +241,12 @@ class GameEngine {
       selectedTags: [], // [] = all topics
       selectedSources: [], // [] = all sources
       questionPack: 'all', // 'all' | 'with_quips' | 'without_quips'
-      quipFrequency: 'normal', // 'off' | 'low' | 'normal' | 'always'
+      quipFrequency: 'always', // 'off' | 'low' | 'normal' | 'always'
       detailHintMode: 'text', // 'off' | 'text' | 'scale' | 'both'
       powerUpsEnabled: true,
-      singlePowerUpPerTurn: false,
+      singlePowerUpPerTurn: true,
       penultimateMultiplier: 1, // 1..3
-      finalMultiplier: 1, // 1..3
+      finalMultiplier: 2, // 1..3
     };
     this.teamMeta = TEAM_DEFS.map((t) => ({ ...t }));
 

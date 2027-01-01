@@ -100,7 +100,7 @@ const ONNX_PROFILES = {
   },
 };
 
-const DEFAULT_ONNX_PROFILE = 'base';
+const DEFAULT_ONNX_PROFILE = 'bge-m3';
 const DEFAULT_ONNX_MODEL = ONNX_PROFILES[DEFAULT_ONNX_PROFILE].model;
 
 function resolveOnnxProfile(profileOrModel) {

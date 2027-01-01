@@ -138,11 +138,12 @@
             <div class="preset-bar">
               <div class="setting-label" style="margin-bottom: 6px;">
                 <span>⚡ Rychlé předvolby</span>
-                <span id="presetActiveLabel" class="setting-val" style="font-size: 0.78rem; color: var(--muted);">Klasika</span>
+                <span id="presetActiveLabel" class="setting-val" style="font-size: 0.78rem; color: var(--muted);">Základní</span>
               </div>
               <div id="presetGroup" class="preset-grid" role="group" aria-label="Rychlé předvolby nastavení">
+                <button type="button" class="preset-btn active" data-preset="default" data-tooltip="5 otázek, 30 s, poslední kolo 2×, Tomi Paci pořád, nejlepší model BGE-M3, max 1 bonus na odpověď">⭐ Základní</button>
                 <button type="button" class="preset-btn" data-preset="quick" data-tooltip="6 kol, 25 s, 2 pokusy, bonusy zapnuty, finále 2×">⚡ Rychlá párty</button>
-                <button type="button" class="preset-btn active" data-preset="classic" data-tooltip="10 kol, 30 s, 3 pokusy, bonusy zapnuty, vyvážený standard">🏆 Klasika</button>
+                <button type="button" class="preset-btn" data-preset="classic" data-tooltip="10 kol, 30 s, 3 pokusy, bonusy zapnuty, vyvážený standard">🏆 Klasika</button>
                 <button type="button" class="preset-btn" data-preset="family" data-tooltip="Rodinný režim bez 18+, 8 kol, 35 s, obě nápovědy detailu, finále 2×">👨‍👩‍👧‍👦 Rodina</button>
                 <button type="button" class="preset-btn" data-preset="tvshow" data-tooltip="12 kol, 30 s, závěr 2×/3×, Tomi Paci pořád, max 1 bonus">📺 TV Show</button>
                 <button type="button" class="preset-btn" data-preset="hardcore" data-tooltip="10 kol, 20 s, 2 pokusy, bez bonusů, bez nápovědy detailu, závěr 2×/3×">💀 Hardcore</button>
@@ -153,7 +154,7 @@
               <details id="accBasic" class="settings-accordion">
                 <summary class="settings-accordion-summary">
                   <span class="accordion-title"><span class="accordion-chevron" aria-hidden="true">▸</span> ⚙️ Základní hra &amp; čas</span>
-                  <span id="accBasicSummary" class="accordion-summary-val">10 kol • 30 s • 3 pokusy</span>
+                  <span id="accBasicSummary" class="accordion-summary-val">5 kol • 30 s • 3 pokusy</span>
                 </summary>
                 <div class="settings-accordion-body">
                   <div class="settings-grid">
@@ -187,9 +188,9 @@
                     <div class="setting-group">
                       <div class="setting-label">
                         <span data-tooltip="Počet otázek v jedné hře — zadej číslo ručně">Počet kol (otázek)</span>
-                        <span id="roundsVal" class="setting-val">10</span>
+                        <span id="roundsVal" class="setting-val">5</span>
                       </div>
-                      <input id="roundsInput" class="number-input" type="number" min="1" max="586" step="1" value="10" inputmode="numeric" />
+                      <input id="roundsInput" class="number-input" type="number" min="1" max="586" step="1" value="5" inputmode="numeric" />
                     </div>
 
                     <div class="setting-group">
@@ -206,12 +207,12 @@
               <details id="accBonuses" class="settings-accordion">
                 <summary class="settings-accordion-summary">
                   <span class="accordion-title"><span class="accordion-chevron" aria-hidden="true">▸</span> ⚡ Bonusy &amp; závěrečné násobiče</span>
-                  <span id="accBonusesSummary" class="accordion-summary-val">Bonusy ZAP • 1× / 1×</span>
+                  <span id="accBonusesSummary" class="accordion-summary-val">Bonusy (max 1) • Závěr 1×/2×</span>
                 </summary>
                 <div class="settings-accordion-body">
                   <div class="toggle-row">
                     <button id="powerUpsEnabledBtn" class="toggle-chip active" type="button" data-tooltip="Zapne nebo vypne všechny bonusy (Žolík ×2, Štít, Nápověda)">⚡ Bonusy zapnuty</button>
-                    <button id="singlePowerUpBtn" class="toggle-chip" type="button" data-tooltip="Zakáže použít více než jeden bonus na stejnou odpověď/kolo">1️⃣ Max 1 bonus na odpověď</button>
+                    <button id="singlePowerUpBtn" class="toggle-chip active" type="button" data-tooltip="Zakáže použít více než jeden bonus na stejnou odpověď/kolo">1️⃣ Max 1 bonus na odpověď</button>
                   </div>
 
                   <div class="setting-group" id="endgameMultGroup">
@@ -220,8 +221,8 @@
                       <span id="endgameMultNote" class="setting-val" style="font-size: 0.76rem; color: var(--muted);">Žolík ×2 přidá +1× (2×→3×, 3×→4×)</span>
                     </div>
                     <div class="segmented" role="group" aria-label="Předvolby násobičů závěrečných kol" style="margin-bottom: 6px;">
-                      <button type="button" data-mult-preset="1-1" class="active">1× Vypnuto</button>
-                      <button type="button" data-mult-preset="1-2">Poslední 2×</button>
+                      <button type="button" data-mult-preset="1-1">1× Vypnuto</button>
+                      <button type="button" data-mult-preset="1-2" class="active">Poslední 2×</button>
                       <button type="button" data-mult-preset="2-3">Předposl. 2× / Posl. 3×</button>
                     </div>
                     <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center; font-size:0.84rem;">
@@ -237,7 +238,7 @@
                         <span>Poslední:</span>
                         <select id="finalMultSelect" class="ip-select">
                           <option value="1">1×</option>
-                          <option value="2">2×</option>
+                          <option value="2" selected>2×</option>
                           <option value="3">3×</option>
                         </select>
                       </label>
@@ -280,7 +281,7 @@
               <details id="accModerator" class="settings-accordion">
                 <summary class="settings-accordion-summary">
                   <span class="accordion-title"><span class="accordion-chevron" aria-hidden="true">▸</span> 🎙️ Moderátor, nápovědy &amp; AI</span>
-                  <span id="accModeratorSummary" class="accordion-summary-val">Tomi: Často • Tip: Popis</span>
+                  <span id="accModeratorSummary" class="accordion-summary-val">Tomi: Pořád • Tip: Popis • BGE-M3</span>
                 </summary>
                 <div class="settings-accordion-body">
                   <div class="setting-group" id="quipFreqGroup">
@@ -290,8 +291,8 @@
                     <div class="segmented" role="group" aria-label="Četnost komentářů Tomiho Paciho">
                       <button type="button" data-quip-freq="off" data-tooltip="Žádné automatické hlášky Tomiho Paciho">🔇 Vypnuto</button>
                       <button type="button" data-quip-freq="low" data-tooltip="Jen občasná hláška u nejvýraznějších momentů">🤏 Málo</button>
-                      <button type="button" data-quip-freq="normal" class="active" data-tooltip="Vyvážený standardní počet hlášek">🎙️ Často</button>
-                      <button type="button" data-quip-freq="always" data-tooltip="Maximální hláškování na každé kolo a tip">🔥 Pořád</button>
+                      <button type="button" data-quip-freq="normal" data-tooltip="Vyvážený standardní počet hlášek">🎙️ Často</button>
+                      <button type="button" data-quip-freq="always" class="active" data-tooltip="Maximální hláškování na každé kolo a tip">🔥 Pořád</button>
                     </div>
                   </div>
 
@@ -313,8 +314,8 @@
                     </div>
                     <div id="onnxProfileGroup" class="segmented" role="group" aria-label="Lokální ONNX model">
                       <button id="onnxSmallBtn" type="button" data-onnx-profile="small" data-tooltip="Nejrychlejší (~8 ms, 118 MB) — ideální pro slabší PC nebo velkou skupinu">⚡ E5-Small</button>
-                      <button id="onnxBaseBtn" type="button" class="active" data-onnx-profile="base" data-tooltip="Vyvážený (~13 ms, 280 MB) — lepší čeština, pořád bleskový">⚖️ E5-Base</button>
-                      <button id="onnxBgeBtn" type="button" data-onnx-profile="bge-m3" data-tooltip="Nejpřesnější (~24 ms, 570 MB) — nejlepší rozlišení českých nuancí">🧠 BGE-M3</button>
+                      <button id="onnxBaseBtn" type="button" data-onnx-profile="base" data-tooltip="Vyvážený (~13 ms, 280 MB) — lepší čeština, pořád bleskový">⚖️ E5-Base</button>
+                      <button id="onnxBgeBtn" type="button" class="active" data-onnx-profile="bge-m3" data-tooltip="Nejpřesnější (~24 ms, 570 MB) — nejlepší rozlišení českých nuancí">🧠 BGE-M3</button>
                     </div>
                   </div>
 

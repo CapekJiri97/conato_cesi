@@ -42,7 +42,7 @@ test('Softened collision formula gives 75% / 60% / 50%', () => {
 
 test('Solo mode: hit, softened 2/3-way collision, host override, scoreHistory, game over', () => {
   const engine = new GameEngine(sampleQuestions, { shuffle: false });
-  engine.updateSettings({ mode: 'solo', totalRounds: 2, answerSeconds: 25, doubleFinal: false });
+  engine.updateSettings({ mode: 'solo', totalRounds: 2, answerSeconds: 25, finalMultiplier: 1 });
 
   const p1 = engine.joinPlayer({ name: 'Eva', socketId: 's1' }).player;
   const p2 = engine.joinPlayer({ name: 'Jan', socketId: 's2' }).player;
@@ -195,7 +195,7 @@ test('Skip-question voting: majority pass reveals remaining, majority reject cle
 
 test('Team mode: skips voting when teams agree, votes when proposals differ, softened collision', () => {
   const engine = new GameEngine(sampleQuestions, { shuffle: false });
-  engine.updateSettings({ mode: 'teams', teamCount: 2, totalRounds: 1, noRepeat: false });
+  engine.updateSettings({ mode: 'teams', teamCount: 2, totalRounds: 1, noRepeat: false, finalMultiplier: 1 });
 
   const a1 = engine.joinPlayer({ name: 'A1', socketId: 's1', teamId: 'team-blue' }).player;
   const a2 = engine.joinPlayer({ name: 'A2', socketId: 's2', teamId: 'team-blue' }).player;
@@ -233,7 +233,7 @@ test('Team mode: skips voting when teams agree, votes when proposals differ, sof
 
 test('Joker ×2 doubles points and final round is normal (no doubleFinal)', () => {
   const engine = new GameEngine(sampleQuestions, { shuffle: false });
-  engine.updateSettings({ mode: 'solo', totalRounds: 2 });
+  engine.updateSettings({ mode: 'solo', totalRounds: 2, finalMultiplier: 1 });
   const p1 = engine.joinPlayer({ name: 'Eva', socketId: 's1' }).player;
   const p2 = engine.joinPlayer({ name: 'Jan', socketId: 's2' }).player;
   engine.startGame();
@@ -374,6 +374,7 @@ test('Matonoha per-answer popup quips appear at most once per evaluation with ~6
   assert.equal(Object.keys(engineHit.getHostState().evaluation.stepQuips).length, 1);
 
   const engineSkip = new GameEngine(manyPopups, { shuffle: false, rng: () => 0.9 });
+  engineSkip.updateSettings({ quipFrequency: 'normal' });
   const b1 = engineSkip.joinPlayer({ name: 'A', socketId: 's1' }).player;
   const b2 = engineSkip.joinPlayer({ name: 'B', socketId: 's2' }).player;
   const b3 = engineSkip.joinPlayer({ name: 'C', socketId: 's3' }).player;
@@ -590,7 +591,7 @@ test('Universal vote-to-continue requires >51% majority, toggles, and resets on 
 test('Weighted probabilistic team voting draws proportionally to votes (e.g. 3:2:1 -> 50% / 33% / 17%)', () => {
   function runWithRoll(rollValue) {
     const engine = new GameEngine(sampleQuestions, { shuffle: false, rng: () => rollValue });
-    engine.updateSettings({ mode: 'teams', teamCount: 2, totalRounds: 1 });
+    engine.updateSettings({ mode: 'teams', teamCount: 2, totalRounds: 1, singlePowerUpPerTurn: false });
     const members = [];
     for (let i = 0; i < 6; i++) {
       members.push(
@@ -633,7 +634,7 @@ test('Weighted probabilistic team voting draws proportionally to votes (e.g. 3:2
 
 test('Team power-up voting requires Ano/Ne majority, preserves availability on reject, and holds joker/shield into TEAM_VOTING', () => {
   const engine = new GameEngine(sampleQuestions, { shuffle: false, rng: () => 0 });
-  engine.updateSettings({ mode: 'teams', teamCount: 2, totalRounds: 1 });
+  engine.updateSettings({ mode: 'teams', teamCount: 2, totalRounds: 1, finalMultiplier: 1, singlePowerUpPerTurn: false });
   const a1 = engine.joinPlayer({ name: 'A1', socketId: 's1', teamId: 'team-blue' }).player;
   const a2 = engine.joinPlayer({ name: 'A2', socketId: 's2', teamId: 'team-blue' }).player;
   const a3 = engine.joinPlayer({ name: 'A3', socketId: 's3', teamId: 'team-blue' }).player;
@@ -836,17 +837,26 @@ test('streak awards +5 on 3rd hit and every subsequent hit (4x, 5x...), and sele
   assert.equal(item4.streakBonus, 5);
 });
 
-test('powerUpsEnabled, singlePowerUpPerTurn, endgame multipliers (no Joker stacking), 20 unique colors, updateTeam', () => {
+test('powerUpsEnabled, singlePowerUpPerTurn, endgame multipliers, 12 distinct colors, updateTeam', () => {
   const { PLAYER_COLORS } = require('../server/gameEngine');
-  assert.equal(PLAYER_COLORS.length, 20);
+  const { DEFAULT_ONNX_PROFILE } = require('../server/semanticMatcher');
+  assert.equal(PLAYER_COLORS.length, 12);
+  assert.equal(new Set(PLAYER_COLORS).size, 12);
+  assert.equal(DEFAULT_ONNX_PROFILE, 'bge-m3');
 
   const engine = new GameEngine(sampleQuestions, { shuffle: false });
+  assert.equal(engine.settings.answerSeconds, 30);
+  assert.equal(engine.settings.finalMultiplier, 2);
+  assert.equal(engine.settings.quipFrequency, 'always');
+  assert.equal(engine.settings.powerUpsEnabled, true);
+  assert.equal(engine.settings.singlePowerUpPerTurn, true);
+
   const p1 = engine.joinPlayer({ name: 'Eva', socketId: 's1', color: PLAYER_COLORS[5] }).player;
   const p2 = engine.joinPlayer({ name: 'Jan', socketId: 's2', color: PLAYER_COLORS[5] }).player;
   assert.equal(p1.color, PLAYER_COLORS[5]);
   assert.notEqual(p2.color, p1.color); // unique color enforced!
   assert.equal(engine.setPlayerColor(p2.id, p1.color).ok, false);
-  assert.equal(engine.setPlayerColor(p2.id, PLAYER_COLORS[12]).ok, true);
+  assert.equal(engine.setPlayerColor(p2.id, PLAYER_COLORS[11]).ok, true);
 
   // Team customization
   const upd = engine.updateTeam('team-blue', { name: 'Rychlíci', color: '#112233' });
